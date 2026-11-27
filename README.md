@@ -8,7 +8,7 @@ recommends a design for an expected proof volume.
 This repository holds the code of EvoZK and the data behind the results of the paper:
 
 > K. T. Vo and T.-A. Nguyen-Hoang. *EvoZK: A lifecycle-cost framework for zero-knowledge verification of evolving
-> data standards on blockchain.* Manuscript under review, 2026.
+> data standards on blockchain networks.* Manuscript under review, 2026.
 
 ## Contents
 
