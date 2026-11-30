@@ -1,0 +1,698 @@
+[
+ {
+  "i": 1,
+  "repo": "anon-aadhaar/anon-aadhaar",
+  "sha": "1cff096c1e4379f2aba55f68902b9c18c7e35f4a",
+  "date": "2024-01-19",
+  "subject": "remove selector",
+  "url": "https://github.com/anon-aadhaar/anon-aadhaar/commit/1cff096c1e4379f2aba55f68902b9c18c7e35f4a"
+ },
+ {
+  "i": 2,
+  "repo": "anon-aadhaar/anon-aadhaar",
+  "sha": "d12ce20b2efbe35c804df71d13dfe4478785eae3",
+  "date": "2024-02-21",
+  "subject": "add qr extractor",
+  "url": "https://github.com/anon-aadhaar/anon-aadhaar/commit/d12ce20b2efbe35c804df71d13dfe4478785eae3"
+ },
+ {
+  "i": 3,
+  "repo": "anon-aadhaar/anon-aadhaar",
+  "sha": "9c78801f2de07d8441aeb89ee2884cd59a50457e",
+  "date": "2024-02-24",
+  "subject": "add nonPadded data length for photo extraction",
+  "url": "https://github.com/anon-aadhaar/anon-aadhaar/commit/9c78801f2de07d8441aeb89ee2884cd59a50457e"
+ },
+ {
+  "i": 4,
+  "repo": "anon-aadhaar/anon-aadhaar",
+  "sha": "2f29c115d996ec3edb04fbc007778c1ca5dd21e6",
+  "date": "2024-05-30",
+  "subject": "chore: update pragma to 2.1.9",
+  "url": "https://github.com/anon-aadhaar/anon-aadhaar/commit/2f29c115d996ec3edb04fbc007778c1ca5dd21e6"
+ },
+ {
+  "i": 5,
+  "repo": "google/longfellow-zk",
+  "sha": "635407ed5a0e59be3b44c5353f7358631d4a153d",
+  "date": "2026-10-13",
+  "subject": "Free the verifier's decompressed circuit early",
+  "url": "https://github.com/google/longfellow-zk/commit/635407ed5a0e59be3b44c5353f7358631d4a153d"
+ },
+ {
+  "i": 6,
+  "repo": "google/longfellow-zk",
+  "sha": "d08f055594307a303fb8a4b099d7d58036e47eec",
+  "date": "2026-11-28",
+  "subject": "Port zk_spec_test to standard C++ and re-enable in CMake",
+  "url": "https://github.com/google/longfellow-zk/commit/d08f055594307a303fb8a4b099d7d58036e47eec"
+ },
+ {
+  "i": 7,
+  "repo": "iden3/circuits",
+  "sha": "53fc7b065c5c1e07842566b38397a694b0dc5b83",
+  "date": "2020-03-26",
+  "subject": "Claim swap bytes for go-iden3-core compatibility",
+  "url": "https://github.com/iden3/circuits/commit/53fc7b065c5c1e07842566b38397a694b0dc5b83"
+ },
+ {
+  "i": 8,
+  "repo": "iden3/circuits",
+  "sha": "6e1cf4983f3c7c1329517d17ada60b0f6739edd9",
+  "date": "2020-04-07",
+  "subject": "Update idState circuit design & impl",
+  "url": "https://github.com/iden3/circuits/commit/6e1cf4983f3c7c1329517d17ada60b0f6739edd9"
+ },
+ {
+  "i": 9,
+  "repo": "iden3/circuits",
+  "sha": "8398fbdc13b86f8899cde356113b2ad5624b12ee",
+  "date": "2020-05-14",
+  "subject": "Add build instructions + credentialDemoWrapper",
+  "url": "https://github.com/iden3/circuits/commit/8398fbdc13b86f8899cde356113b2ad5624b12ee"
+ },
+ {
+  "i": 10,
+  "repo": "iden3/circuits",
+  "sha": "1f1dff510d055e0f69b1f2a8194f108129c488be",
+  "date": "2021-10-11",
+  "subject": "Change auth claim verification function VerifyClaimKeyBBJJ=>VerifyClaimKeyBBJJinClaimsTreeRoot",
+  "url": "https://github.com/iden3/circuits/commit/1f1dff510d055e0f69b1f2a8194f108129c488be"
+ },
+ {
+  "i": 11,
+  "repo": "iden3/circuits",
+  "sha": "d22546211110980da5c476704e79369155b09b57",
+  "date": "2021-10-15",
+  "subject": "add birthdate params",
+  "url": "https://github.com/iden3/circuits/commit/d22546211110980da5c476704e79369155b09b57"
+ },
+ {
+  "i": 12,
+  "repo": "iden3/circuits",
+  "sha": "38aada33c72721158815a32844a88bb340402bc4",
+  "date": "2021-11-22",
+  "subject": "simple query template with some tests",
+  "url": "https://github.com/iden3/circuits/commit/38aada33c72721158815a32844a88bb340402bc4"
+ },
+ {
+  "i": 13,
+  "repo": "iden3/circuits",
+  "sha": "c039eebe01adf8214947eb527b9b1f9bd1b8c800",
+  "date": "2021-12-06",
+  "subject": "added verifyExpirationTime and getClaimExpiration  templates",
+  "url": "https://github.com/iden3/circuits/commit/c039eebe01adf8214947eb527b9b1f9bd1b8c800"
+ },
+ {
+  "i": 14,
+  "repo": "iden3/circuits",
+  "sha": "1cc4c96467d925ab49e2940c3a5f025c79a7953f",
+  "date": "2021-12-14",
+  "subject": "Change credentialAtomicQuery. Verify query out inside circuit. Change test vectors",
+  "url": "https://github.com/iden3/circuits/commit/1cc4c96467d925ab49e2940c3a5f025c79a7953f"
+ },
+ {
+  "i": 15,
+  "repo": "iden3/circuits",
+  "sha": "3190660be6efc5e4118a1be27280fa66613e16e4",
+  "date": "2021-12-15",
+  "subject": "fix formatting",
+  "url": "https://github.com/iden3/circuits/commit/3190660be6efc5e4118a1be27280fa66613e16e4"
+ },
+ {
+  "i": 16,
+  "repo": "iden3/circuits",
+  "sha": "d3fb6fa7454da646bb4e516f4358f774c5cd834e",
+  "date": "2021-12-15",
+  "subject": "swap claim schema",
+  "url": "https://github.com/iden3/circuits/commit/d3fb6fa7454da646bb4e516f4358f774c5cd834e"
+ },
+ {
+  "i": 17,
+  "repo": "iden3/circuits",
+  "sha": "acac64c24d5f252a2bc513bc6a6e3274ff3af0ef",
+  "date": "2022-02-04",
+  "subject": "IDEN-149 Remove obsolete and anyway broken VerifyClaimKeyBBJJinIdState temlate and kycBySignatures.circom which depends on it",
+  "url": "https://github.com/iden3/circuits/commit/acac64c24d5f252a2bc513bc6a6e3274ff3af0ef"
+ },
+ {
+  "i": 18,
+  "repo": "iden3/circuits",
+  "sha": "10cefe6ab12a56576db8e6dbbe52bc33114ea4ec",
+  "date": "2022-02-07",
+  "subject": "Rename CredentialAttrQuery to CredentialAtomicQueryMTP Fix value size",
+  "url": "https://github.com/iden3/circuits/commit/10cefe6ab12a56576db8e6dbbe52bc33114ea4ec"
+ },
+ {
+  "i": 19,
+  "repo": "iden3/circuits",
+  "sha": "6c6f23186cb9babbb2aa7e839d36ef77a6baddd3",
+  "date": "2022-02-19",
+  "subject": "IDEN-149 Add file for credentialAtomicQueryMTPWithRelay.circom circuit",
+  "url": "https://github.com/iden3/circuits/commit/6c6f23186cb9babbb2aa7e839d36ef77a6baddd3"
+ },
+ {
+  "i": 20,
+  "repo": "iden3/circuits",
+  "sha": "75af44d4b756b7df492eb01c9cf8259a082d467a",
+  "date": "2022-02-28",
+  "subject": "IDEN-149 Update relay circuits naming",
+  "url": "https://github.com/iden3/circuits/commit/75af44d4b756b7df492eb01c9cf8259a082d467a"
+ },
+ {
+  "i": 21,
+  "repo": "iden3/circuits",
+  "sha": "a8381ebaf8751bad7b3267a9e3d7ccc9a4b87ce3",
+  "date": "2022-03-11",
+  "subject": "update tests",
+  "url": "https://github.com/iden3/circuits/commit/a8381ebaf8751bad7b3267a9e3d7ccc9a4b87ce3"
+ },
+ {
+  "i": 22,
+  "repo": "iden3/circuits",
+  "sha": "8aaddb1de0d92047a35cabd4fff4a73a8a772fb3",
+  "date": "2022-03-29",
+  "subject": "Switch to verifyIdenStateMatchesRoots template to check identity state",
+  "url": "https://github.com/iden3/circuits/commit/8aaddb1de0d92047a35cabd4fff4a73a8a772fb3"
+ },
+ {
+  "i": 23,
+  "repo": "iden3/circuits",
+  "sha": "1d561a9c43b5a516e5cdaba5d63bb59e74f07544",
+  "date": "2022-04-05",
+  "subject": "Rename issuerClaimSchema to claimSchema",
+  "url": "https://github.com/iden3/circuits/commit/1d561a9c43b5a516e5cdaba5d63bb59e74f07544"
+ },
+ {
+  "i": 24,
+  "repo": "iden3/circuits",
+  "sha": "faaaa379477ed28b6fb0db203e89cd474f9eb7c3",
+  "date": "2022-04-05",
+  "subject": "Move all utils template to claimUtils.circom and treeUtils.circom",
+  "url": "https://github.com/iden3/circuits/commit/faaaa379477ed28b6fb0db203e89cd474f9eb7c3"
+ },
+ {
+  "i": 25,
+  "repo": "iden3/circuits",
+  "sha": "6fe6c998d836e9d5a394fe6df598bf707f348453",
+  "date": "2022-04-11",
+  "subject": "rename issuerClaimSchema to claimSchema",
+  "url": "https://github.com/iden3/circuits/commit/6fe6c998d836e9d5a394fe6df598bf707f348453"
+ },
+ {
+  "i": 26,
+  "repo": "iden3/circuits",
+  "sha": "346c7e81653bf7ef37f16649a835ab8991cc1b3a",
+  "date": "2022-04-25",
+  "subject": "IDEN-263 Add IsOldStateGenesis check for stateTransition circuit",
+  "url": "https://github.com/iden3/circuits/commit/346c7e81653bf7ef37f16649a835ab8991cc1b3a"
+ },
+ {
+  "i": 27,
+  "repo": "iden3/circuits",
+  "sha": "1ea6bc05148fc35cb80b3a01ab46e15a2434c5da",
+  "date": "2022-04-26",
+  "subject": "Feature/core update (#33)",
+  "url": "https://github.com/iden3/circuits/commit/1ea6bc05148fc35cb80b3a01ab46e15a2434c5da"
+ },
+ {
+  "i": 28,
+  "repo": "iden3/circuits",
+  "sha": "0a9d15a51797943b5b507e32d25fc6f56cd6f2f2",
+  "date": "2022-05-09",
+  "subject": "IDEN-291 refactor getClaimSubjectOtherIden (#36)",
+  "url": "https://github.com/iden3/circuits/commit/0a9d15a51797943b5b507e32d25fc6f56cd6f2f2"
+ },
+ {
+  "i": 29,
+  "repo": "iden3/circuits",
+  "sha": "e202bcbac035eab1e3cc31f7a84dabf23d51e5f9",
+  "date": "2022-07-27",
+  "subject": "IDEN-486 Fix credentialAtomicQuerySigOnChainSmt.circom",
+  "url": "https://github.com/iden3/circuits/commit/e202bcbac035eab1e3cc31f7a84dabf23d51e5f9"
+ },
+ {
+  "i": 30,
+  "repo": "iden3/circuits",
+  "sha": "09da9f4b40901fbb8759a182b12fbdbc7d97a243",
+  "date": "2022-09-23",
+  "subject": "IDEN-486 Fix main component for credentialAtomicQuerySigOnChainSmt, add constraints check to relevant tests",
+  "url": "https://github.com/iden3/circuits/commit/09da9f4b40901fbb8759a182b12fbdbc7d97a243"
+ },
+ {
+  "i": 31,
+  "repo": "iden3/circuits",
+  "sha": "9e0a89ca350ff3828d96e2d15308715499d3b1b4",
+  "date": "2022-10-10",
+  "subject": "IDEN-563 refactor jsonldQuery circuit to use Query circuit instead of copy-paste",
+  "url": "https://github.com/iden3/circuits/commit/9e0a89ca350ff3828d96e2d15308715499d3b1b4"
+ },
+ {
+  "i": 32,
+  "repo": "iden3/circuits",
+  "sha": "b1c41c69660b83d3dad2f381ef149e6cc144a317",
+  "date": "2022-10-10",
+  "subject": "[WIP] add function for trasformation id+salt to new id, checksum added, type from original id add to new id",
+  "url": "https://github.com/iden3/circuits/commit/b1c41c69660b83d3dad2f381ef149e6cc144a317"
+ },
+ {
+  "i": 33,
+  "repo": "iden3/circuits",
+  "sha": "608eabbaffd09b9cb957e4c2301218dcc98960dd",
+  "date": "2022-11-01",
+  "subject": "New templates getClaimMerklizeRoot, getMerklizeLocation",
+  "url": "https://github.com/iden3/circuits/commit/608eabbaffd09b9cb957e4c2301218dcc98960dd"
+ },
+ {
+  "i": 34,
+  "repo": "iden3/circuits",
+  "sha": "d8f0b5387c85859fd071dc6a4da0bb5328317ceb",
+  "date": "2022-11-01",
+  "subject": "Update credentialAtomicQuerySigOffChain. Add merkileze and non merkilezed data verification",
+  "url": "https://github.com/iden3/circuits/commit/d8f0b5387c85859fd071dc6a4da0bb5328317ceb"
+ },
+ {
+  "i": 35,
+  "repo": "iden3/circuits",
+  "sha": "4212c8da5afdc811a575a620fe6ad9eb8a5c3ab0",
+  "date": "2022-11-02",
+  "subject": "expose claimPathNotExists, for non inclusion verification",
+  "url": "https://github.com/iden3/circuits/commit/4212c8da5afdc811a575a620fe6ad9eb8a5c3ab0"
+ },
+ {
+  "i": 36,
+  "repo": "iden3/circuits",
+  "sha": "452db96f57004a269906246a6b723cf7c6572a84",
+  "date": "2022-11-11",
+  "subject": "Feature/off chain external auth (#49)",
+  "url": "https://github.com/iden3/circuits/commit/452db96f57004a269906246a6b723cf7c6572a84"
+ },
+ {
+  "i": 37,
+  "repo": "iden3/circuits",
+  "sha": "09e8c169ba3348948d827bc9307036ce245f211e",
+  "date": "2022-12-06",
+  "subject": "change field name nonce to profileNonce",
+  "url": "https://github.com/iden3/circuits/commit/09e8c169ba3348948d827bc9307036ce245f211e"
+ },
+ {
+  "i": 38,
+  "repo": "iden3/circuits",
+  "sha": "a41ad3227e76fa0ed982db92698e8c512021507b",
+  "date": "2022-12-18",
+  "subject": "feat: update tempaltes' sig input parameter",
+  "url": "https://github.com/iden3/circuits/commit/a41ad3227e76fa0ed982db92698e8c512021507b"
+ },
+ {
+  "i": 39,
+  "repo": "iden3/circuits",
+  "sha": "121b5ca6b709555f0aa23716b1fb8fc32365d664",
+  "date": "2023-01-04",
+  "subject": "Add check for existence of auth claim in newUserState in stateTransition. Updated tests and test vector generator.",
+  "url": "https://github.com/iden3/circuits/commit/121b5ca6b709555f0aa23716b1fb8fc32365d664"
+ },
+ {
+  "i": 40,
+  "repo": "iden3/circuits",
+  "sha": "c8e08ce8df5f12eb95cc4397142ae36115c68367",
+  "date": "2023-01-04",
+  "subject": "fix: update sybil util inner function naming",
+  "url": "https://github.com/iden3/circuits/commit/c8e08ce8df5f12eb95cc4397142ae36115c68367"
+ },
+ {
+  "i": 41,
+  "repo": "iden3/circuits",
+  "sha": "e897133a8c1f231267825d3bc5c70add0296a549",
+  "date": "2023-01-05",
+  "subject": "fix: update functions name",
+  "url": "https://github.com/iden3/circuits/commit/e897133a8c1f231267825d3bc5c70add0296a549"
+ },
+ {
+  "i": 42,
+  "repo": "iden3/circuits",
+  "sha": "772222bb0c6886cdee361f902321dfd361314236",
+  "date": "2023-09-28",
+  "subject": "Use one instance of verifyClaimIssuance for sig and mtp flows. Economy: 11378 constraints",
+  "url": "https://github.com/iden3/circuits/commit/772222bb0c6886cdee361f902321dfd361314236"
+ },
+ {
+  "i": 43,
+  "repo": "iden3/circuits",
+  "sha": "e35247dbe270bb39674f4107b983d96b9f1d3699",
+  "date": "2023-09-28",
+  "subject": "Implement selective disclosure, nullify, lte, gte and between operators (#101)",
+  "url": "https://github.com/iden3/circuits/commit/e35247dbe270bb39674f4107b983d96b9f1d3699"
+ },
+ {
+  "i": 44,
+  "repo": "iden3/circuits",
+  "sha": "62b65d3cca3c07efc8269f8da56b21fa7dec650a",
+  "date": "2026-01-15",
+  "subject": "Circuits with different tree sizes for the trusted setup ceremony (#137)",
+  "url": "https://github.com/iden3/circuits/commit/62b65d3cca3c07efc8269f8da56b21fa7dec650a"
+ },
+ {
+  "i": 45,
+  "repo": "rarimo/passport-zk-circuits",
+  "sha": "be620c3394dd118e27743bdffd2f1d6f147c66d5",
+  "date": "2024-01-25",
+  "subject": "Updated birthday data location",
+  "url": "https://github.com/rarimo/passport-zk-circuits/commit/be620c3394dd118e27743bdffd2f1d6f147c66d5"
+ },
+ {
+  "i": 46,
+  "repo": "rarimo/passport-zk-circuits",
+  "sha": "6ee1b9d2c34b7aa295dcada160702eb9a2204361",
+  "date": "2024-04-18",
+  "subject": "Add encoded date comparison",
+  "url": "https://github.com/rarimo/passport-zk-circuits/commit/6ee1b9d2c34b7aa295dcada160702eb9a2204361"
+ },
+ {
+  "i": 47,
+  "repo": "rarimo/passport-zk-circuits",
+  "sha": "88223471b2da2d39f4f9a8a7998e249bc8e4efa4",
+  "date": "2024-08-28",
+  "subject": "Add passport verification builder template",
+  "url": "https://github.com/rarimo/passport-zk-circuits/commit/88223471b2da2d39f4f9a8a7998e249bc8e4efa4"
+ },
+ {
+  "i": 48,
+  "repo": "rarimo/passport-zk-circuits",
+  "sha": "1f6a610fb8866fedabd5fa3c80530305a8cd3e46",
+  "date": "2024-10-09",
+  "subject": "Major fixes, change tests for new arch, remove outdated files",
+  "url": "https://github.com/rarimo/passport-zk-circuits/commit/1f6a610fb8866fedabd5fa3c80530305a8cd3e46"
+ },
+ {
+  "i": 49,
+  "repo": "rarimo/passport-zk-circuits",
+  "sha": "bbbe14c71c08be20a55f29bb2159261f0b32be0f",
+  "date": "2025-01-27",
+  "subject": "check Rest < 10 with rigorous bit-length-check",
+  "url": "https://github.com/rarimo/passport-zk-circuits/commit/bbbe14c71c08be20a55f29bb2159261f0b32be0f"
+ },
+ {
+  "i": 50,
+  "repo": "selfxyz/self",
+  "sha": "cda2b7552da479d6231105d1881ed4524913c474",
+  "date": "2024-05-14",
+  "subject": "import binary-merkle-root.circom instead of copying it",
+  "url": "https://github.com/selfxyz/self/commit/cda2b7552da479d6231105d1881ed4524913c474"
+ },
+ {
+  "i": 51,
+  "repo": "selfxyz/self",
+  "sha": "ea36c775f14dcfbf923271617bd9c1db5016da67",
+  "date": "2024-06-18",
+  "subject": "fix pkcs#1 padding in rsa for sha1",
+  "url": "https://github.com/selfxyz/self/commit/ea36c775f14dcfbf923271617bd9c1db5016da67"
+ },
+ {
+  "i": 52,
+  "repo": "selfxyz/self",
+  "sha": "5a773a4db3da4100805cf97441f1b0c517e6fae9",
+  "date": "2024-06-20",
+  "subject": "refactor some code, generate dsc verification inputs in app, update dsc.circom and tests",
+  "url": "https://github.com/selfxyz/self/commit/5a773a4db3da4100805cf97441f1b0c517e6fae9"
+ },
+ {
+  "i": 53,
+  "repo": "selfxyz/self",
+  "sha": "e31a9589a429cbbc3f43925966c5b19ac60fb875",
+  "date": "2024-08-20",
+  "subject": "update n and k",
+  "url": "https://github.com/selfxyz/self/commit/e31a9589a429cbbc3f43925966c5b19ac60fb875"
+ },
+ {
+  "i": 54,
+  "repo": "selfxyz/self",
+  "sha": "cad4f370884b4409271210ce108c652664560f69",
+  "date": "2024-09-13",
+  "subject": "implement new rsapss template",
+  "url": "https://github.com/selfxyz/self/commit/cad4f370884b4409271210ce108c652664560f69"
+ },
+ {
+  "i": 55,
+  "repo": "selfxyz/self",
+  "sha": "9883afc1c44350f5642601da345feb494595262e",
+  "date": "2024-09-17",
+  "subject": "move passport date templates",
+  "url": "https://github.com/selfxyz/self/commit/9883afc1c44350f5642601da345feb494595262e"
+ },
+ {
+  "i": 56,
+  "repo": "selfxyz/self",
+  "sha": "f3d85c9595788b0a3045ff35f17bc53276a62b80",
+  "date": "2024-09-17",
+  "subject": "add bigInt/bytes/array/functions templates",
+  "url": "https://github.com/selfxyz/self/commit/f3d85c9595788b0a3045ff35f17bc53276a62b80"
+ },
+ {
+  "i": 57,
+  "repo": "selfxyz/self",
+  "sha": "3404f8b9083f57fcc38afacd5b58d99585cb648e",
+  "date": "2024-09-20",
+  "subject": "update register circuit",
+  "url": "https://github.com/selfxyz/self/commit/3404f8b9083f57fcc38afacd5b58d99585cb648e"
+ },
+ {
+  "i": 58,
+  "repo": "selfxyz/self",
+  "sha": "ba4e99461f8a35297b76855cd3c0ebc7a131ce62",
+  "date": "2024-10-02",
+  "subject": "update smt check to return 0 instead of creating a constraint",
+  "url": "https://github.com/selfxyz/self/commit/ba4e99461f8a35297b76855cd3c0ebc7a131ce62"
+ },
+ {
+  "i": 59,
+  "repo": "selfxyz/self",
+  "sha": "fd1c288944b566b242eeb00b8df5667979793da6",
+  "date": "2024-12-12",
+  "subject": "apply rarimo padding",
+  "url": "https://github.com/selfxyz/self/commit/fd1c288944b566b242eeb00b8df5667979793da6"
+ },
+ {
+  "i": 60,
+  "repo": "selfxyz/self",
+  "sha": "85ad6bdd0af917ddb00d3e1bb4f0cf83647c3c5b",
+  "date": "2024-12-15",
+  "subject": "update import from secp256r1Verifier to local circomlib",
+  "url": "https://github.com/selfxyz/self/commit/85ad6bdd0af917ddb00d3e1bb4f0cf83647c3c5b"
+ },
+ {
+  "i": 61,
+  "repo": "selfxyz/self",
+  "sha": "153414c82ba5bfc3e74f1f7140becf0ad4eceb40",
+  "date": "2025-02-13",
+  "subject": "Add AssertBytes template to validate byte inputs in CustomHasher circuit (#51)",
+  "url": "https://github.com/selfxyz/self/commit/153414c82ba5bfc3e74f1f7140becf0ad4eceb40"
+ },
+ {
+  "i": 62,
+  "repo": "zkemail/zk-email-verify",
+  "sha": "721ea9add229c9f3c5d26335845f1acec8a9a2db",
+  "date": "2022-07-21",
+  "subject": "added input length",
+  "url": "https://github.com/zkemail/zk-email-verify/commit/721ea9add229c9f3c5d26335845f1acec8a9a2db"
+ },
+ {
+  "i": 63,
+  "repo": "zkemail/zk-email-verify",
+  "sha": "461faf29d392ea779815b5034d702c3c5fb24129",
+  "date": "2022-07-22",
+  "subject": "added example files and small updates to frontend, finished compiling 512 circuit without regex",
+  "url": "https://github.com/zkemail/zk-email-verify/commit/461faf29d392ea779815b5034d702c3c5fb24129"
+ },
+ {
+  "i": 64,
+  "repo": "zkemail/zk-email-verify",
+  "sha": "5df6085f680b0707b44817837154353a6fa882e4",
+  "date": "2023-03-31",
+  "subject": "squashed more circom bugs, added inspect error, upgraded version so wasm is faster",
+  "url": "https://github.com/zkemail/zk-email-verify/commit/5df6085f680b0707b44817837154353a6fa882e4"
+ },
+ {
+  "i": 65,
+  "repo": "zkemail/zk-email-verify",
+  "sha": "43cce14d917745b10e41834ebd0021ddeca224cb",
+  "date": "2023-08-11",
+  "subject": "chore: make sha output signal; update circuit pkg version",
+  "url": "https://github.com/zkemail/zk-email-verify/commit/43cce14d917745b10e41834ebd0021ddeca224cb"
+ },
+ {
+  "i": 66,
+  "repo": "zkemail/zk-email-verify",
+  "sha": "b14e346772f860d626bd303af33830a184ed668a",
+  "date": "2024-03-30",
+  "subject": "circuit: update VarShiftLeft",
+  "url": "https://github.com/zkemail/zk-email-verify/commit/b14e346772f860d626bd303af33830a184ed668a"
+ },
+ {
+  "i": 67,
+  "repo": "zkemail/zk-email-verify",
+  "sha": "b40c74896cf44d5e030582ecd7929412875a1087",
+  "date": "2024-03-30",
+  "subject": "circuit: remove unused templates",
+  "url": "https://github.com/zkemail/zk-email-verify/commit/b40c74896cf44d5e030582ecd7929412875a1087"
+ },
+ {
+  "i": 68,
+  "repo": "zkemail/zk-email-verify",
+  "sha": "a5b53401aea3654a2e168391e136ae50ff011277",
+  "date": "2024-04-01",
+  "subject": "circuit: use SubArraySelector in ByteSubArrayToInts",
+  "url": "https://github.com/zkemail/zk-email-verify/commit/a5b53401aea3654a2e168391e136ae50ff011277"
+ },
+ {
+  "i": 69,
+  "repo": "zkemail/zk-email-verify",
+  "sha": "5e7a5f80f10e4d0faea545f461940299291f363f",
+  "date": "2024-05-16",
+  "subject": "circuit: remove unused templates",
+  "url": "https://github.com/zkemail/zk-email-verify/commit/5e7a5f80f10e4d0faea545f461940299291f363f"
+ },
+ {
+  "i": 70,
+  "repo": "zkemail/zk-email-verify",
+  "sha": "933a23f73fe13c715a15c769a6105454a6b9de2e",
+  "date": "2024-07-09",
+  "subject": "feat: added remove soft line breaks template",
+  "url": "https://github.com/zkemail/zk-email-verify/commit/933a23f73fe13c715a15c769a6105454a6b9de2e"
+ },
+ {
+  "i": 71,
+  "repo": "zkemail/zk-email-verify",
+  "sha": "b9008c4660d3c28b7687064f882c8ed6ced198f1",
+  "date": "2024-08-01",
+  "subject": "test: added tests for substring-match template",
+  "url": "https://github.com/zkemail/zk-email-verify/commit/b9008c4660d3c28b7687064f882c8ed6ced198f1"
+ },
+ {
+  "i": 72,
+  "repo": "zkemail/zk-email-verify",
+  "sha": "05ac39baa97bdc08b4ed6cf762b1e6d0e6919f6e",
+  "date": "2024-09-06",
+  "subject": "feat: added header masking",
+  "url": "https://github.com/zkemail/zk-email-verify/commit/05ac39baa97bdc08b4ed6cf762b1e6d0e6919f6e"
+ },
+ {
+  "i": 73,
+  "repo": "zkemail/zk-email-verify",
+  "sha": "acae1e36dc5594a51680de35fa97e408c5508417",
+  "date": "2024-09-12",
+  "subject": "feat: added CountSubstringOccurences template",
+  "url": "https://github.com/zkemail/zk-email-verify/commit/acae1e36dc5594a51680de35fa97e408c5508417"
+ },
+ {
+  "i": 74,
+  "repo": "zkpassport/circuits",
+  "sha": "0709714266b0329cb7d80f20894a5b0980f268bf",
+  "date": "2025-01-17",
+  "subject": "Implement compute_merkle_root using poseidon2 hash func (#19)",
+  "url": "https://github.com/zkpassport/circuits/commit/0709714266b0329cb7d80f20894a5b0980f268bf"
+ },
+ {
+  "i": 75,
+  "repo": "zkpassport/circuits",
+  "sha": "93994af4095bc857f4f5812c52b47cfaa8256fb8",
+  "date": "2025-04-04",
+  "subject": "Multiple salts (#41)",
+  "url": "https://github.com/zkpassport/circuits/commit/93994af4095bc857f4f5812c52b47cfaa8256fb8"
+ },
+ {
+  "i": 76,
+  "repo": "zkpassport/circuits",
+  "sha": "cc9bde7ca50dbad5933ba2df2f2c57b2ec16ffd6",
+  "date": "2025-06-01",
+  "subject": "SHA-1 support (#62)",
+  "url": "https://github.com/zkpassport/circuits/commit/cc9bde7ca50dbad5933ba2df2f2c57b2ec16ffd6"
+ },
+ {
+  "i": 77,
+  "repo": "zkpassport/circuits",
+  "sha": "1ace61faa7210969b3e472fff8aa865d20589db2",
+  "date": "2025-07-15",
+  "subject": "style: Update circuit builder code gen and run nargo fmt over circuits (#69)",
+  "url": "https://github.com/zkpassport/circuits/commit/1ace61faa7210969b3e472fff8aa865d20589db2"
+ },
+ {
+  "i": 78,
+  "repo": "zkpassport/circuits",
+  "sha": "32b7ec24b631760024ff990a3bedb9387f32e205",
+  "date": "2025-08-23",
+  "subject": "feat: Use brillig to parse ASN.1 and determine tbs and signed_attr length (#85)",
+  "url": "https://github.com/zkpassport/circuits/commit/32b7ec24b631760024ff990a3bedb9387f32e205"
+ },
+ {
+  "i": 79,
+  "repo": "zkpassport/circuits",
+  "sha": "b16ffb3674f4b2b67a3506a7d2d1acab608ad8cc",
+  "date": "2025-08-26",
+  "subject": "feat: Custom epoch for birthdate circuit range dates (#87)",
+  "url": "https://github.com/zkpassport/circuits/commit/b16ffb3674f4b2b67a3506a7d2d1acab608ad8cc"
+ },
+ {
+  "i": 80,
+  "repo": "zkpassport/circuits",
+  "sha": "3e6ac0277625e8d5ecf2f426ffab7624d27e255b",
+  "date": "2025-09-24",
+  "subject": "feat: Nullifier types (#101)",
+  "url": "https://github.com/zkpassport/circuits/commit/3e6ac0277625e8d5ecf2f426ffab7624d27e255b"
+ },
+ {
+  "i": 81,
+  "repo": "zkpassport/circuits",
+  "sha": "09a20470213b87c3f656df627b0a0cecc1b86f3b",
+  "date": "2025-10-10",
+  "subject": "chore: Update to Barretenberg 2.0.3 and Noir 1.0.0 beta 14 (#107)",
+  "url": "https://github.com/zkpassport/circuits/commit/09a20470213b87c3f656df627b0a0cecc1b86f3b"
+ },
+ {
+  "i": 82,
+  "repo": "zkpassport/circuits",
+  "sha": "db5a63cabd4f62540bad00f8af547acb81d61348",
+  "date": "2025-10-14",
+  "subject": "feat: Verify integrity token for FaceMatch on Android (#109)",
+  "url": "https://github.com/zkpassport/circuits/commit/db5a63cabd4f62540bad00f8af547acb81d61348"
+ },
+ {
+  "i": 83,
+  "repo": "zkpassport/circuits",
+  "sha": "7ad26e05b52e177812645236026f1afcb98fa401",
+  "date": "2025-10-28",
+  "subject": "chore: Encode committed inputs length directly into parameter commitments (#114)",
+  "url": "https://github.com/zkpassport/circuits/commit/7ad26e05b52e177812645236026f1afcb98fa401"
+ },
+ {
+  "i": 84,
+  "repo": "zkpassport/circuits",
+  "sha": "47d43c630b1b7dfd86619ae39b5ff91c47019fad",
+  "date": "2026-01-06",
+  "subject": "feat: Support new Google ECDSA P384 key attestation root public key (#126)",
+  "url": "https://github.com/zkpassport/circuits/commit/47d43c630b1b7dfd86619ae39b5ff91c47019fad"
+ },
+ {
+  "i": 85,
+  "repo": "zkpassport/circuits",
+  "sha": "58bea37b4fc9039ddc6a509f08525ce3b075ecdf",
+  "date": "2026-04-28",
+  "subject": "feat: New certificate root format (#137)",
+  "url": "https://github.com/zkpassport/circuits/commit/58bea37b4fc9039ddc6a509f08525ce3b075ecdf"
+ },
+ {
+  "i": 86,
+  "repo": "zkpassport/circuits",
+  "sha": "6b2a940dab2d45d3c9994da02ffd23bd991e0004",
+  "date": "2026-04-30",
+  "subject": "feat(utils): Use v1 registry format (#140)",
+  "url": "https://github.com/zkpassport/circuits/commit/6b2a940dab2d45d3c9994da02ffd23bd991e0004"
+ },
+ {
+  "i": 87,
+  "repo": "zkpassport/circuits",
+  "sha": "2aa52e0cf1339e778c606e0f19a28fe8ce390807",
+  "date": "2026-09-15",
+  "subject": "feat: Add DG1 and country-list validation checks (#155)",
+  "url": "https://github.com/zkpassport/circuits/commit/2aa52e0cf1339e778c606e0f19a28fe8ce390807"
+ }
+]

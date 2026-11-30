@@ -1,0 +1,3 @@
+H-P1 (residual certified-wrong upper 95 % Wilson < 1 %): supported (0/900, upper 0.425 %)
+H-P2 (review load upper 95 % Wilson < 10 %): supported (46/900, upper 6.75 %)
+extractions 900 of 900 expected; http errors excluded 0

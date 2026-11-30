@@ -1,29 +1,37 @@
 # EvoZK
 
-EvoZK is a framework that makes schema evolution an input to the design of blockchain zero-knowledge (ZK) verifiers.
-Its impact analyser derives, from two versions of a data standard, what each verifier design must regenerate
-(circuit, keys and verifier contract). Its design planner prices that choice over a standard's lifecycle and
-recommends a design for an expected proof volume.
+EvoZK is a change impact analysis for zero-knowledge (ZK) verifiers on blockchain, whose circuit, keys and verifier
+contract cannot be patched once deployed. Its impact analyser derives, from two versions of a data standard, which
+verifier designs a release breaks and what each must regenerate. Its design planner prices that choice over a
+standard's history and recommends a design for an expected proof volume.
 
 This repository holds the code of EvoZK and the data behind the results of the paper:
 
-> K. T. Vo and T.-A. Nguyen-Hoang. *EvoZK: A lifecycle-cost framework for zero-knowledge verification of evolving
-> data standards on blockchain networks.* Manuscript under review, 2026.
+> K. T. Vo and T.-A. Nguyen-Hoang. *EvoZK: Design-Aware Change Impact Analysis for Unpatchable Zero-Knowledge
+> Verifiers under Evolving Data Standards.* Manuscript under review, 2026.
+
+The paper answers three sub-questions. SQ1 asks whether version labels tell when a release breaks a verifier,
+SQ2 which design keeps a verifier through releases at the lowest cost, and SQ3 what cost is left to the adapter that
+turns documents into records. The data folders keep the names of the experiments that produced them.
 
 ## Contents
 
 | Folder | What it holds | Paper |
 |---|---|---|
-| `circuits/` | Circom circuits of the five designs (A0-tight, A0-pad, PX, MR, A1) as measured | Sections 4.4, 5.3, 6.2 |
-| `evozk/analyser/` | Impact analyser (Algorithm 1) | Section 5.1 |
-| `evozk/planner/` | Design planner and lifecycle model (Algorithm 2) | Section 5.2 |
-| `data/rq1_proving/` | Per-cell proving and setup times, contrasts and claim outcomes, circuit sizes | RQ1, Section 7.1 |
-| `data/gas/` | Deployment and verification gas per design and backend | Section 7.1 |
-| `data/rq2_evolution/` | Path inventories of every standard version, statement policies, replay results | RQ2, Section 7.2 |
-| `data/analyser_tests/` | Synthetic test suite of the analyser and its agreement on real releases | Section 7.2 |
-| `data/rq3_llm/` | Extraction outcomes of the deterministic and LLM adapters | RQ3, Section 7.3 |
+| `circuits/` | Circom circuits of the five designs (A0-tight, A0-pad, PX, MR, A1) as measured | Section 3.2, SQ2 |
+| `evozk/analyser/` | Impact analyser (Algorithm 1) | Section 3.3, SQ1 |
+| `evozk/planner/` | Design planner and lifecycle model (Algorithm 2) | Section 3.4, SQ2 |
+| `data/rq2_evolution/` | Path inventories of every standard version, statement policies, replay results | SQ1, Section 5.1 |
+| `data/analyser_tests/` | Synthetic test suite of the analyser and its agreement on real releases | SQ1, Section 5.1 |
+| `data/mining/` | Mining of seven deployed verifier projects: protocol, screened and coded commits, blind second coding | SQ1, Section 5.1 |
+| `data/rq1_proving/` | Per-cell proving and setup times, contrasts and claim outcomes, circuit sizes | SQ2, Section 5.2 |
+| `data/gas/` | Deployment and verification gas per design and backend | SQ2 |
+| `data/governance/` | Contributor time of published circuit-specific setup ceremonies, the scale of a regeneration's cost | SQ2, Section 5.2 |
+| `data/rq3_llm/` | Extraction outcomes of the deterministic and LLM adapters, checks before commitment and their pre-specified confirmation | SQ3, Section 5.3 |
+| `analysis/` | Analysis code of the mining study, the checks before commitment and the ceremony scale, as run | Sections 4 and 5 |
 
-`circuits/README.md` and `data/README.md` describe the files in detail.
+`circuits/README.md`, `data/README.md` and `analysis/README.md` describe the files in detail. Every pre-specified
+protocol is published with the SHA-256 hash that was recorded before its data were collected.
 
 ## Requirements
 
@@ -32,5 +40,5 @@ The analyser and the planner are Python 3 packages; the lifecycle model also use
 
 ## License
 
-Code (`circuits/`, `evozk/`): MIT, see `LICENSE`.
+Code (`circuits/`, `evozk/`, `analysis/`): MIT, see `LICENSE`.
 Data (`data/`): CC BY 4.0, see `LICENSE-DATA.md`.

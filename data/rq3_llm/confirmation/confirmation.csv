@@ -1,0 +1,8 @@
+domain,version,n,cw_before,cw_after,routed,correct_lost,cwr_before,cwr_after,routed_r
+fhir_imm,v1,150,18,0,19,1,46,3,67
+fhir_imm,v2,150,9,0,10,1,48,1,80
+ukob_txn,v1,150,2,0,2,0,40,9,93
+ukob_txn,v2,150,2,0,2,0,37,10,73
+ob3,v1,150,8,0,10,2,42,34,20
+ob3,v2,150,1,0,3,2,30,28,15
+pooled,all,900,40,0,46,6,243,85,348

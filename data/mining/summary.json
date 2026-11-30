@@ -1,0 +1,69 @@
+{
+ "per_repo": {
+  "iden3_circuits": {
+   "circuit_commits": 313,
+   "candidates": 160,
+   "OTH": 83,
+   "STM": 59,
+   "FMT": 18
+  },
+  "anon-aadhaar_anon-aadhaar": {
+   "circuit_commits": 111,
+   "candidates": 26,
+   "OTH": 17,
+   "STM": 7,
+   "FMT": 2
+  },
+  "selfxyz_self": {
+   "circuit_commits": 333,
+   "candidates": 81,
+   "FMT": 7,
+   "STM": 11,
+   "OTH": 51,
+   "CRY": 12
+  },
+  "zkpassport_circuits": {
+   "circuit_commits": 98,
+   "candidates": 75,
+   "STM": 22,
+   "OTH": 33,
+   "CRY": 19,
+   "FMT": 1
+  },
+  "rarimo_passport-zk-circuits": {
+   "circuit_commits": 131,
+   "candidates": 29,
+   "OTH": 13,
+   "CRY": 9,
+   "STM": 6,
+   "FMT": 1
+  },
+  "zkemail_zk-email-verify": {
+   "circuit_commits": 217,
+   "candidates": 58,
+   "OTH": 49,
+   "STM": 8,
+   "FMT": 1
+  },
+  "google_longfellow-zk": {
+   "circuit_commits": 31,
+   "candidates": 4,
+   "OTH": 4
+  }
+ },
+ "fmt_groups": 18,
+ "fmt_commits": 30,
+ "fmt_groups_by_fixed": {
+  "layout": 10,
+  "identifier": 6,
+  "fields": 2
+ },
+ "systems_with_fmt": 6,
+ "systems_screened": 7,
+ "agreement": "18/18",
+ "iden3_user_schema_commits": 35,
+ "iden3_user_schema_files": 33,
+ "iden3_core_schema_commits": 29,
+ "iden3_circuit_files_naming_user_schemas": 0,
+ "iden3_identifier_groups": 6
+}

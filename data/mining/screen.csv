@@ -1,0 +1,1235 @@
+repo,sha,date,subject,n_files,candidate,keywords
+iden3_circuits,360715607a240041f49eb46c543fc450051c4cb7,2026-01-16,rename linkedMultiQuery10.circom to linkedMultiQuery10 as base (#142),4,0,
+iden3_circuits,62b65d3cca3c07efc8269f8da56b21fa7dec650a,2026-01-15,Circuits with different tree sizes for the trusted setup ceremony (#137),15,1,credential
+iden3_circuits,ab9d53f5a1d2e6e496bab2dcd110e9dc7ce2bf4d,2025-01-22,add binary tag for compilation (#138),1,0,
+iden3_circuits,d0d2073cebf041f92f354c00c1d58ee6b2ddef62,2024-04-17,Rename authV2 circuit to authV3 (#133),4,1,v2
+iden3_circuits,a135e48646311d77f96604cf8ce4b8d1d59956bb,2024-04-17,Audit fixes (#131),9,0,
+iden3_circuits,7a1e04de3e5f3a9f0cfb27a43c9f41c986c1b9ed,2024-03-11,Tags and fixes (#126),15,1,date
+iden3_circuits,b7003892a57cc6431cf28ae3011b54569520cd20,2024-02-29,remove valueArraySize from multiQuery10 outputs (#128),1,0,
+iden3_circuits,1907e1864fd83d044cc24ff5fcd4ecac0ec0d493,2024-02-28,Fix/claim path not exists (#127),1,1,claim
+iden3_circuits,a1de18609fbceac440ab09e027b74f51ced4b364,2024-02-23,fix order,2,0,
+iden3_circuits,f3e767221c93ce9fcc55cc36e06b030f834dc023,2024-02-23,fix arr size and op 12,1,0,
+iden3_circuits,a83b3d28f7c0e5fc981a7ce90bdffd8a6f45f5ff,2024-02-23,fix onchain,2,0,
+iden3_circuits,ef8e4945210665117666f5e14ebada264e5eb858,2024-02-23,exists with true/false,6,0,
+iden3_circuits,71eddfcf123e707e4a22d26313149733c7026385,2024-02-23,changes,10,0,
+iden3_circuits,7acf9f7f790d8e09acbb95b881844d215abbd436,2024-02-23,add valueArraySize public input to linkedMultiQuery,3,0,
+iden3_circuits,693de6b34c940172a12dd09afbd323f4754b03ee,2024-02-22,fix assert,2,0,
+iden3_circuits,643b91384d7bdc6d416dbe97e75bea2bfe28baa6,2024-02-21,add comment,1,0,
+iden3_circuits,f675c8a95eb298dd2c48351faadcd01778ebe091,2024-02-21,add not between tests,1,0,
+iden3_circuits,a89f08b0cfd6b1d09d4c67b6b682b691a743ea8f,2024-02-21,fix comment,1,0,
+iden3_circuits,28a4519b8210375ebf44a98c0fd69766fa64e464,2024-02-21,fixes,4,0,
+iden3_circuits,ef664573507e4b7a9cf35a80a4dba615a5235714,2024-02-21,add InWithStopIndx template,4,1,template
+iden3_circuits,c989579553a7b31e5d1a7b01c94856ac37b4f24d,2024-02-20,fix NOOP for v3 circuit,1,0,
+iden3_circuits,dcf3429c860b74c947a8b30fd052d78f335e4046,2024-02-16,add value arr size to query hash and check in nin not zero size arr,3,0,
+iden3_circuits,0b2e988b87e06661ea8349a20c4a48c24e03dce1,2024-02-15,add valueArraySize input to v3 circuits,6,0,
+iden3_circuits,44d399f4a71cda87a082549602c83e05020a51a6,2024-01-26,"Remove instantiations of unused circuits: linkedNullifier.circom, linkedMultiQuery3.circom",2,0,
+iden3_circuits,57b4e1de204e4ed0258fb361073cf80b35ce2a1a,2024-01-05,"Check profileNonce=0 when authChecked=0. Do not check issuer non rev state when isRevocationChecked=0 and proofType is MTP. Non-linear constraints: V3: 56215, V3OnChain: 107779.",2,0,
+iden3_circuits,f6cfc9d317bf508cb67fbeedd1fc5278e586c385,2023-12-18,Fix comment,1,0,
+iden3_circuits,d89acca83ef252efac517e53a43f32664821ea94,2023-12-18,add enabled one to ProcessQueryWithModifiers in v3,1,0,
+iden3_circuits,df8f208d1418eccde38a4dbefdd6a60f5b1d11ab,2023-12-12,zero circuitQueryHash if enabled 0,1,0,
+iden3_circuits,fca9c923a2cb7cd33b9b4e7b3c892c20766b3395,2023-12-11,add enabled[N] to linkedMultiQuery,4,0,
+iden3_circuits,7eeeb9c31a409c2d656a677fe1bb8260d96ac735,2023-12-07,linkID to output,5,0,
+iden3_circuits,d9563d129ba69751e1ec00caa65b3f9c2248e9ff,2023-12-06,Move common code for processing query and modifiers on claim to a separate template,3,1,claim;template
+iden3_circuits,33290f8f4666e2538935e1619bbd2639c2715bdc,2023-12-06,Add claimSchema input & circuitQueryHash output,3,1,claim;schema
+iden3_circuits,7e63ca147eb91d72104bf936e62144beb3f54924,2023-12-06,Linked Proof PoCs: linked nullifier variation and multiQuery (3 or 10 queries at once in one linked circuit),5,0,
+iden3_circuits,2cb1704b53d9a8ea1c81b7ddc2532d56d81cb178,2023-12-06,Rename verifier to nullifier session id (#117),5,1,template
+iden3_circuits,160917f40b6d0371a44fe8c7acc52a46f69e9756,2023-12-06,Security and optimizations (#116),9,1,date;template
+iden3_circuits,00260c389c5204939512e51f01bf5644118b44c8,2023-11-13,rename authV2Enabled to authEnabled,2,1,v2
+iden3_circuits,375462b1c2c9244982301ff08f1a4d97b90bef35,2023-11-13,rename skipAuthV2 input & add test with disabled,2,1,v2
+iden3_circuits,15cf879169ce503291ce84d7ef3b0a99f345b3b5,2023-11-10,init checkAuthV2 in/out feature for V3 onchain,2,1,v2
+iden3_circuits,6aa995caf555e5ac2a8760b7a0f0c1ba1769f7cf,2023-11-08,Delete old sybil circuits,3,0,
+iden3_circuits,94f30ca22f5f1d3add62c86318f58eb362b46b2c,2023-11-08,undo changes in sybil,2,0,
+iden3_circuits,67c2a2e82e6faadf2337c9acadf892ae39ba1eea,2023-11-08,fix claim header inputs,2,1,claim;header
+iden3_circuits,a66caa86e3459ed1cb631c89428b99e3f69ab140,2023-11-08,rename enabled to expirationFlag,3,0,
+iden3_circuits,8359508b6640c7eb5158ed23a0ee7274d34e2cf6,2023-11-07,fix getClaimMerklizedRoot & verify exp unit tests,1,1,claim;merkl
+iden3_circuits,4c35c34a31749345ae6f4d9438a22d7aa304cdc8,2023-11-07,Update testvectors gen to correctly test nullifier,1,1,date
+iden3_circuits,e098853720a2ef1d42f415383dfb9622efe5af42,2023-11-04,"Change proofType const values (sig 0, mtp 1 -> sig 1, mtp 2). Update testvectorgen to use v2 core & schema processor. Added cache or JSON-LD schemas. Changed generated did to did:iden:polygon:mumbai",4,1,date;json-ld;schema;v2
+iden3_circuits,f08c6c167fae533736308ebd5970cab58ffbd40c,2023-11-02,Make verifierSessionID public input,2,0,
+iden3_circuits,a5ded423faede44d4e1a237d495c440e7e41eb4b,2023-11-02,Same for On-chain circuit,1,0,
+iden3_circuits,d50d402e84fdaf322673010d79929de8e94aee2e,2023-11-02,Fix unit test for nullify template,1,1,template
+iden3_circuits,4bdec1c9d57166c784e17433af5c771dc2158fad,2023-11-02,Extract nullifier to separate inputs & outputs instead of operator. Remove fieldValue from nullifier calculation,3,1,field
+iden3_circuits,63d15939b1f838265999d1b1757348b2c03f2ba9,2023-10-12,Move old circuits (original and refactored) to archive together with related tests and test vector generators,12,0,
+iden3_circuits,ee6c9ff502080dec9a200220428f999dc0c73847,2023-10-11,Safe way to calculate signal with value one. Remove `reduceConstraints` option in tests because it has no effect.,2,0,
+iden3_circuits,d57012e86c618ba04c7ad7bae7af555cfc6b9d36,2023-10-01,"WIP. Further improvements: more secure + less constraints. Economy: -1843 constraints for OffChain (now 56955), and -1075 for OnChain (now 108519)",10,0,
+iden3_circuits,198edbf721c3eb1d129b9bd8436bbacdba6edc31,2023-09-29,Remove unused signal,4,0,
+iden3_circuits,76c874abeefd8aefe8c218bb553f505b50343080,2023-09-29,"Made issuerAuthState signal an input. Added issuerState output signal that switches between issuerAuthState and issuerAuthState depending on proofType, so that only one value needs to be checked outsi",4,0,
+iden3_circuits,ffa9c0027b8393cbc3f479358a7a669ab6c4e593,2023-09-29,Remove unused signals and template,2,1,template
+iden3_circuits,772222bb0c6886cdee361f902321dfd361314236,2023-09-28,Use one instance of verifyClaimIssuance for sig and mtp flows. Economy: 11378 constraints,1,1,claim
+iden3_circuits,4166eb17c46b96484ce54f8f261437dc7c491f7e,2023-09-28,Do calculation of credential hash only once. Cut bit size for many templates. Economy: 1304 constraints for V3 circuit. Per template constraints measurements.,12,1,credential;template
+iden3_circuits,e35247dbe270bb39674f4107b983d96b9f1d3699,2023-09-28,"Implement selective disclosure, nullify, lte, gte and between operators (#101)",8,1,claim;schema;template
+iden3_circuits,4b24049e17c71f2c31c27c9513ebd59a073ce597,2023-09-18,rm tab,1,0,
+iden3_circuits,bcbe2cc637d3da34b6697e9b1aaf8546d5851a93,2023-09-18,add unit tests with non 0 link nonce/ID,2,0,
+iden3_circuits,282d3e3c261392449d18cac0834d082ac1c53184,2023-09-15,include lib,1,0,
+iden3_circuits,89ff3184df86b627c79172332a5cce34a042bf0b,2023-09-15,add linkNonce/linkID input/output,3,0,
+iden3_circuits,56864eb657acfcd1c508b908fdeda28dfda2c7d2,2023-08-29,Switch to anonymous components (#97),32,1,claim;date;version
+iden3_circuits,8fffb6609ecad0b7bcda19bb908bdb544bdb3cf7,2023-04-04,Fix sponge hash issue (#91),1,0,
+iden3_circuits,9c816cea867abffebc8e789eb16f927d24ba7319,2023-02-08,"rollback circuits naming to sync with other implementations (go-circuits, mobile etc.) (#87)",6,0,
+iden3_circuits,68616df795f57f1221d532f38055aeda103c4875,2023-02-05,Consistent circuits and templates naming and folder structure (#85),20,1,date;template;v2
+iden3_circuits,eba6ef8f7e19b106719fd3843328c8516061330b,2023-02-05,Review of sig and mtp v2 (#84),4,1,template;v2
+iden3_circuits,10373c45b707de123cd93f4112eec84672da6437,2023-02-05,Add constraints for intermediary calculations (#83),10,1,credential;schema;template
+iden3_circuits,fa3d686bf4f9cefdf109b3303b8f195228a1ecba,2023-02-04,Fix/hash-claim-path (#82),4,1,claim
+iden3_circuits,04741b173af7ed7ea6f76f48beebe33c99c7bd94,2023-02-03,Delete old and unused circuits and code (#79),7,0,
+iden3_circuits,8dd8d08ec65577981a3658192168ac3e6efa494d,2023-02-03,Increase the GIST depth level to 64 and identity trees level to 40,6,0,
+iden3_circuits,5d66e17bdf63d21a74381ffb1943143751cc0786,2023-02-02,Added NotEqual operation (#78),1,0,
+iden3_circuits,c85505fd77284ed308bea402196b59e8fda74bae,2023-02-01,Circuit Query Hash Optimization (#69),5,1,date;v2
+iden3_circuits,81d63615c1d67f81549925c44b75f345a50e0bf2,2023-01-16,"feat: remove issuerClaimHash from SybilID computation, take secret and not commitment to secret",2,1,claim
+iden3_circuits,ada737c99ac9f89e99b23cbb909fa28fa9a64a94,2023-01-13,fix: update circuits names,4,1,date
+iden3_circuits,53e7c734461dc21e017ffd1e602facf23eda349b,2023-01-10,feat: update parameter names and tests,4,1,date
+iden3_circuits,2b4968fa133b75239b73ae08f5f0221a74311b8c,2023-01-06,fix: change holderLevel to UserLevel,3,0,
+iden3_circuits,98c659acaa2c0e482888ca9217069081ff8036f9,2023-01-06,feat: restructre of the circuits,3,0,
+iden3_circuits,c060e8dfd3d3bc143ddc6f4c8aa71f984c3c476a,2023-01-06,fix: remove inter signals on mtp and sig circuits,2,0,
+iden3_circuits,e897133a8c1f231267825d3bc5c70add0296a549,2023-01-05,fix: update functions name,2,1,date
+iden3_circuits,580fc20202922f301eb4326fd041b6a6a7e1a626,2023-01-05,fix: update names and StateCommitmentSchemaHash,3,1,date;schema
+iden3_circuits,c8e08ce8df5f12eb95cc4397142ae36115c68367,2023-01-04,fix: update sybil util inner function naming,3,1,date
+iden3_circuits,121b5ca6b709555f0aa23716b1fb8fc32365d664,2023-01-04,Add check for existence of auth claim in newUserState in stateTransition. Updated tests and test vector generator.,1,1,claim;date
+iden3_circuits,44a9e5acc9d428f0d20aea58bcb57399088e8b65,2023-01-04,fix(sybil): add inclustion check for GIST checker,2,0,
+iden3_circuits,7a2292f9809d31855839ff7aba62fe22a9dbb1a8,2022-12-30,feat: add issuer schema hash as a public input,5,1,schema
+iden3_circuits,b0df05f205d415326c7fae2ebb064df5a0dd3527,2022-12-29,fix: update currentTimestamp to timestamp,2,1,date
+iden3_circuits,e5a88270a575d8fd56ac53c412ce9b9ca371087f,2022-12-28,fix: naming,3,0,
+iden3_circuits,700b9e696dd13e8c5b04033a9325db1e7849d3a6,2022-12-28,fix: add issuerAuthState as an ouput,1,0,
+iden3_circuits,09fb67ce3ae0f43bd651218e9e20a9a405beb75b,2022-12-28,"fix: add currentTimestamp, issuerID, requestID to both circuits",4,0,
+iden3_circuits,5daad807be5a115ec1745edd17ab8698764a02ee,2022-12-28,fix: resolve issue post-merge,1,0,
+iden3_circuits,7d3ac29b9d4df179434cb987fcb6bc0892bdaa96,2022-12-24,fix: second iteration Andriian review's points,4,0,
+iden3_circuits,9d2e75f000cb450aa72e7d979e3b14cc2046ba34,2022-12-23,feat: update public inputs,2,1,date
+iden3_circuits,fea39bf03991f233fb7b876bd62d2bb819d2663f,2022-12-23,fix: post merge issues,2,0,
+iden3_circuits,91c2f174d9ee6f4e3ccf9275c1549c9e16472bdd,2022-12-23,"feat: add tests, support in subject-nonce",2,0,
+iden3_circuits,1ee14055a2a667bea4977c512d8e7b4c68f3982e,2022-12-22,"feat: both cercuits done, test-data-generator contain state-secret, updates happy flow tests",3,1,date
+iden3_circuits,1228cddcc769338d1c930e2baabff5133e32107c,2022-12-22,feat: finialize sig circuit,2,0,
+iden3_circuits,4ea23214f0b1d0f039bee199a7b400bb712ee23a,2022-12-22,fix: add testing for sig type circuit and test gist logic,5,0,
+iden3_circuits,9faa737999f15cd554a1756a59b1bafc5158859d,2022-12-21,"fix: addressing Andriian's points, and small changes",1,0,
+iden3_circuits,8a5ce88710422450fc1a536f0fa36dbfcea3a0f1,2022-12-21,fix: address Andriian's points,2,0,
+iden3_circuits,e25fe81d593757c3bf560ecff8e8ee7fb3c69370,2022-12-21,"feat: add test capabilties for generate sybil test data, improve mtp circuit",3,0,
+iden3_circuits,53579c31ea037b0a93ec6ec5cbd6360da7bba5ad,2022-12-20,feat: end 2 end working testing framework,2,0,
+iden3_circuits,6b475dc2dbe017f0c81708591ecbc9e2847f4d4c,2022-12-20,Feature/update auth schema (#68),2,1,date;schema
+iden3_circuits,5a38fa39932d02af5f76caac0db1103c140caf5a,2022-12-20,feat: test structure and models,5,0,
+iden3_circuits,24dfc5969d472d12e104e2ca38a3d5f2d006b3cc,2022-12-19,feat: set circuits public inputs,4,0,
+iden3_circuits,a41ad3227e76fa0ed982db92698e8c512021507b,2022-12-18,feat: update tempaltes' sig input parameter,4,1,date
+iden3_circuits,ddc8251f6904b6f20627cf12dd86a4bb03d70eed,2022-12-18,feat: finialize sig implemention,1,0,
+iden3_circuits,a30045cfbc0a0ee822da1a257d3b5cb7ac1171e7,2022-12-17,feat: add sybilUtil for clearer code and finialized mtp circuit code,3,0,
+iden3_circuits,b745c14231f16e034946e40650925b720e1efbe9,2022-12-16,feat: implemnt sig-offchain and mtp-offchain,4,0,
+iden3_circuits,2b4d60ce7cca81f2ba188d48a88b7446018bd7d9,2022-12-14,Feat/optional rev check 2 (#65),5,1,date;template
+iden3_circuits,e1f936fb54f4090c46e00839b049252e7007e541,2022-12-13,feat: inital circuits structre,4,0,
+iden3_circuits,09e8c169ba3348948d827bc9307036ce245f211e,2022-12-06,change field name nonce to profileNonce,2,1,field
+iden3_circuits,29336436e1c13e2a62fd811c055a6043c3342764,2022-12-02,Feature/sig mtp request (#59),4,1,date;v2
+iden3_circuits,cc59ab9f1af3377b7378ea4af0f10c77526518ec,2022-11-28,authV2 change names,1,1,v2
+iden3_circuits,f403764966610d40e8899e9704c88725fd537f05,2022-11-25,Less than (#54),2,1,date;field;template
+iden3_circuits,919fa83d35d7457161a938d9a218a095042ae6d3,2022-11-24,replace LessThan with custom implementation,1,0,
+iden3_circuits,bcfa40fba33ab1f556458e73e33c49c34cfa1b19,2022-11-24,Add LessThan2 template to campare all possible numbers from field (#52),1,1,field;template
+iden3_circuits,6304978c24fac30d0487a24b9d920c8672f42d05,2022-11-22,remove log,1,0,
+iden3_circuits,74434912379ee6a78bf8a7dcd21f0e8ef870c063,2022-11-22,update schema hash. Auth schema hash has been changed after migration to VC,5,1,date;schema
+iden3_circuits,3f6c67040f32997b35d62fadef64bfc3f68aa2c3,2022-11-22,Downgrade circom pragma (#51),2,0,
+iden3_circuits,fef6b4a7e1d68c830ec9b0300cbfec45001faaac,2022-11-12,add credentialAtomicQueryMTPV2.circom,2,1,credential;v2
+iden3_circuits,452db96f57004a269906246a6b723cf7c6572a84,2022-11-11,Feature/off chain external auth (#49),7,1,claim;credential;date;format;json-ld;jsonld;merkl;template;v2;version
+iden3_circuits,cd7b7e45b66f77e2d07348dc56b69247b1922de9,2022-11-10,update names globalSmt to gist,2,1,date
+iden3_circuits,4212c8da5afdc811a575a620fe6ad9eb8a5c3ab0,2022-11-02,"expose claimPathNotExists, for non inclusion verification",1,1,claim
+iden3_circuits,dfb961032eaad2da83d64d3bbbeef78906c8277e,2022-11-01,if idOwnership reference,1,0,
+iden3_circuits,4c208bd66c4990d7036296150968dd001413c0dd,2022-11-01,"ProfileID, AuthV2 (#48)",17,1,credential;date;format;template;v2;version
+iden3_circuits,d8f0b5387c85859fd071dc6a4da0bb5328317ceb,2022-11-01,Update credentialAtomicQuerySigOffChain. Add merkileze and non merkilezed data verification,2,1,credential;date
+iden3_circuits,608eabbaffd09b9cb957e4c2301218dcc98960dd,2022-11-01,"New templates getClaimMerklizeRoot, getMerklizeLocation",1,1,claim;merkl;template
+iden3_circuits,5dce87bd97ac1a0209d9185ce3b2f40a778d71ed,2022-10-31,change comment,1,0,
+iden3_circuits,685b436420652f1e31f49fa28e967e72ce0f5d17,2022-10-31,add missing import,1,0,
+iden3_circuits,7f75332029bd62b68319a66b3da92e4bbd2982aa,2022-10-31,refactoring,1,0,
+iden3_circuits,278bf49632e6f6b9e952ff3fe64bcc683a84e08b,2022-10-29,move selecting profile to separate template SelectProfile,3,1,template
+iden3_circuits,069e04c9241fb942f4c834f15d8306823189dc2f,2022-10-29,rename oldIdParts to genesisIdParts,1,0,
+iden3_circuits,bced968ea57341bc4c379a313e8dde2a764bc2ff,2022-10-29,fix import,1,0,
+iden3_circuits,9e8979702aa828cfb290097e9c1dd0e87d5c8081,2022-10-29,fix formatting,1,1,format
+iden3_circuits,6e484a8f7ba709f0ccac0b9f7640e9d4a4039eab,2022-10-29,[WIP] remove commented inputs,1,0,
+iden3_circuits,5698d582839d390bf37600165ffc5b8f1f561f30,2022-10-29,[WIP] remove logs. update tests.,1,1,date
+iden3_circuits,13baf080a552836794f0f6c5dcafe6c33d9e92c4,2022-10-28,[WIP]credentialAtomicQuerySigOffChain success test. Full verification,1,1,credential
+iden3_circuits,5c82d2b7a0fc6b24b3beaeadd1530888a3f433f6,2022-10-27,Add credentialAtomicQuerySigOffChain.circom,2,1,credential
+iden3_circuits,1a69c3349bc150b639dbe6d49ff786f715e0dfb2,2022-10-26,fix sigV2. Fix onchain verificaiton. Add ProfileID verification to the subject,2,1,v2
+iden3_circuits,b8f403f2bca75962a32f4b3e81062ffcffde5bbd,2022-10-26,add verifyCredentialSubjectProfile template,1,1,credential;template
+iden3_circuits,ac1d42530a8915f1408af19ac8f3c1c0c1af4fbd,2022-10-21,"hash id in global SMT, update tests",1,1,date
+iden3_circuits,987db46f598166964e99e1f502143c3f224c6cda,2022-10-21,Simplify ProfileID function (#47),2,1,template
+iden3_circuits,f31ba373cffcd2bb8f6a971687e91555734afbee,2022-10-16,[WIP] refactoring names,3,0,
+iden3_circuits,1a8689d686e63ec57f017330cd047da647003534,2022-10-14,[WIP] refactor,1,0,
+iden3_circuits,71073bf7ce7969a3250e83f964bc30c9ce39c3f2,2022-10-14,[WIP] rename userClearTextID to userGenesisID,1,0,
+iden3_circuits,3b9b7da150985dab5f8a5e0e9a64e5c002b4b20b,2022-10-11,IDEN-563 fix doc comment,1,0,
+iden3_circuits,8f14e13a9de5b1ad365ba17ebfd0f21474b42e6e,2022-10-10,[WIP] authV2 tests updated. id hash(id+salt) changed generateID(id+salt) in circuits,1,1,date;v2
+iden3_circuits,62ee63c518c49e3bd4fd084c62831ff4f57695ef,2022-10-10,[WIP] nullifier hash replaced with SaltedID,1,0,
+iden3_circuits,b1c41c69660b83d3dad2f381ef149e6cc144a317,2022-10-10,"[WIP] add function for trasformation id+salt to new id, checksum added, type from original id add to new id",1,1,format
+iden3_circuits,988a593fe34615a3f1325d17a840ffdc2ff48674,2022-10-10,[WIP] added comments to auth v2,1,1,v2
+iden3_circuits,9e0a89ca350ff3828d96e2d15308715499d3b1b4,2022-10-10,IDEN-563 refactor jsonldQuery circuit to use Query circuit instead of copy-paste,1,1,jsonld
+iden3_circuits,badff4ef4a6f2d03aa2dbf12c0865570e7d9b0c4,2022-10-10,IDEN-563 add claimPathKey to public signals,1,1,claim
+iden3_circuits,46ea2ce2a878cc3b1d2ec7782f52cf99e09d4ce6,2022-10-07,IDEN-563 add CredentialJsonLDAtomicQueryMTP template,2,1,credential;jsonld;template
+iden3_circuits,7dd1d78527c25b9f8c2b287b227ac64610b89b33,2022-10-03,IDEN-563 json-ld claim query circuit,1,1,claim;json-ld
+iden3_circuits,29dd799b84037776e3f9f832ff0b0a7ec626206b,2022-10-03,IDEN-486 Bring back the idOwnership.circom for better code organization,6,0,
+iden3_circuits,205bbbf6b2e0b54d967d29d7fd3a89b6b22c1ce2,2022-09-28,"IDEN-486 Fix the auth.circom, update circomlib version",1,1,date;version
+iden3_circuits,c8a4b510385a0b9082e1d0b8f3a7785f96500675,2022-09-26,IDEN-486 Circuits and signals renaming,9,0,
+iden3_circuits,09da9f4b40901fbb8759a182b12fbdbc7d97a243,2022-09-23,"IDEN-486 Fix main component for credentialAtomicQuerySigOnChainSmt, add constraints check to relevant tests",1,1,credential
+iden3_circuits,463e75d4da472f708e70a11260d91484aa0efcd8,2022-09-22,IDEN-486 Extent authOnChainSmt to return userID if salt is zero,1,0,
+iden3_circuits,12e9556de0ad379462a12ea52ddef25ea8304cc0,2022-09-22,IDEN-486 Put correct public inputs for authOnChainSmt circuit,1,0,
+iden3_circuits,6ae5f2eb4c16496c786d952fa5016d28ce0628bf,2022-09-22,IDEN-486 Rename isCutIdEqualToCutState component to isStateGenesis,1,0,
+iden3_circuits,b36e365075b4beb273a4d3ecbd90605445227c7d,2022-09-22,IDEN-486 Replace tabs with 4 spaces in two circom files,2,0,
+iden3_circuits,767e1c8c888760ceced340d1471c83b1dd7ecedb,2022-09-21,"IDEN-486 Introduce authenticationOnChainSmt circuit, remove idOwnershipBySignature circuits and use authentication circuts instead",8,0,
+iden3_circuits,c5623b4f8d1c14fd3c1211eeb0ec94d13c0b206a,2022-09-21,IDEN-486 Make userNullifier as circuits output,2,0,
+iden3_circuits,9c11a9639a5a02b0e0aeff14173b668c857aded2,2022-09-16,IDEN-486 Switch relevant circuits to work with nullifiers based on user salt,3,0,
+iden3_circuits,0ea00d62322325ce4cfa63771e3ceea95977111a,2022-08-29,"IDEN-486 Improve naming of circuit inputs, add userStateInOnChainSmtRoot as public input",3,0,
+iden3_circuits,1fad26ac9297d33262494f8513f7325e2edaa8cc,2022-08-15,IDEN-486 Improve naming,3,0,
+iden3_circuits,e202bcbac035eab1e3cc31f7a84dabf23d51e5f9,2022-07-27,IDEN-486 Fix credentialAtomicQuerySigOnChainSmt.circom,1,1,credential
+iden3_circuits,955687e941431f34e99f5be75c9e2d59300408d5,2022-07-26,"IDEN-486 Rename all naming inclusions ""Onchain"" to ""OnChain""",3,0,
+iden3_circuits,6c45eef38dc8f7977426bf1f20ffe2dbb8e4bdf0,2022-07-26,IDEN-486 Remove all Relay related files,4,0,
+iden3_circuits,f65011e816ca6f3161a050a9d8411365e60c0b3b,2022-07-26,IDEN-486 Add both inclusion and non inclusion of user state in on-chain SMT,2,0,
+iden3_circuits,a93f6d45b4050a10967aa3f6aa1137fcac7ee617,2022-07-25,IDEN-486 Add idOwnershipBySignatureOnchainSmt.circom,2,0,
+iden3_circuits,ac4184b1536f61614dc21e98f0a0203635363591,2022-07-25,"IDEN-486 Add credentialAtomicQuerySigOnchainSmt.circom and tests, test vector utils",2,1,credential
+iden3_circuits,732646f509e894c9edc7fef6fc5ecb4205463c02,2022-06-14,remove unused inputs to sig circuit,2,0,
+iden3_circuits,dd9f57441d635184b57a0db865c83af631be64d0,2022-06-14,add issuerClaimNonRevState to MTP pub inputs,1,1,claim
+iden3_circuits,1d9772f0d2824351fc27aa2b8824575a53e76810,2022-06-01,Feature/noop operator (#38),1,1,date
+iden3_circuits,69e0e1f68eb11041ed1c818e097fb7ef381eadd6,2022-05-09,minor change field order,1,1,field
+iden3_circuits,a88d3295646e7d4d812b106104f2c8302ed4405a,2022-05-09,Feature/update sig proof (#37),7,1,claim;credential;date;element
+iden3_circuits,0a9d15a51797943b5b507e32d25fc6f56cd6f2f2,2022-05-09,IDEN-291 refactor getClaimSubjectOtherIden (#36),2,1,claim;date;header
+iden3_circuits,b3d4f3fa7864766cea3553455bb70c4eb0ba035f,2022-04-30,parse location from header flag (#35),1,1,header;template
+iden3_circuits,2db8b894c857e6ab1a836dda59f99c7841cf6dd3,2022-04-27,IDEN-263 Fix tabulation in stateTransition template,1,1,template
+iden3_circuits,1ea6bc05148fc35cb80b3a01ab46e15a2434c5da,2022-04-26,Feature/core update (#33),4,1,claim;credential;date;schema
+iden3_circuits,346c7e81653bf7ef37f16649a835ab8991cc1b3a,2022-04-25,IDEN-263 Add IsOldStateGenesis check for stateTransition circuit,3,1,iso;lds
+iden3_circuits,2d0753a99239f25ebe425abcd684f9f2e980f858,2022-04-11,fix verifyClaimIssuanceIdenState,1,1,claim
+iden3_circuits,6fe6c998d836e9d5a394fe6df598bf707f348453,2022-04-11,rename issuerClaimSchema to claimSchema,2,1,claim;schema
+iden3_circuits,805f3c8adddd96ecbba0e4a75287f4247567acae,2022-04-09,fix revocation verification,1,0,
+iden3_circuits,1fd44617ff42a13216f2b6742b4fef4794f91faa,2022-04-09,getRevNonceNoVerHiHv move to archive,1,0,
+iden3_circuits,66b9a5061af2776c7273537717a27cb8cb63adf9,2022-04-06,Rename authenticationWithRelay inputs,1,0,
+iden3_circuits,dc497ed16b2f328544d2f5777e0a160c3b78dd44,2022-04-06,"Rename ""idState"" to ""stateTransition"", rename inputs",3,0,
+iden3_circuits,2c5cc756b085cb7dcc40efe22c2bfc4793f37dc3,2022-04-06,Rename inputs for auth circuit,2,0,
+iden3_circuits,faaaa379477ed28b6fb0db203e89cd474f9eb7c3,2022-04-05,Move all utils template to claimUtils.circom and treeUtils.circom,5,1,claim;template
+iden3_circuits,ae77351795ccdd748e3f3f95de5aa51805b1491d,2022-04-05,"Replace cyrillic ""c"" typo",2,0,
+iden3_circuits,1e28d904ac4297d7b559aedc03b8b04004ef3256,2022-04-05,Remove excessive template,1,1,template
+iden3_circuits,1d561a9c43b5a516e5cdaba5d63bb59e74f07544,2022-04-05,Rename issuerClaimSchema to claimSchema,2,1,claim;schema
+iden3_circuits,ad255468a0989fec99f83688a6773f009860304f,2022-04-04,Move code parts in credentialAtomicQueryMTP,1,1,credential
+iden3_circuits,37d683e8d3edad500151b4c5823ed0a03ac6e3b0,2022-04-04,Rename verifyAuthenticationInformation to verifyAuthentication,3,1,format
+iden3_circuits,2220f8fb92559678e2e9b44f0f67977002cc2d91,2022-04-04,Remove comment,1,0,
+iden3_circuits,41d8c2772abc0ed90b7095ad6ad375a867bd9b97,2022-04-04,Rename credentialAtomicQueryMTPWithRelay inputs,1,1,credential
+iden3_circuits,ab7967cb196a9b72f3641b53058120f1b4f85b0a,2022-04-02,Start using getPubKeyFromClaim template,1,1,claim;template
+iden3_circuits,e01641bef1ca9ed765b2fc3a2dc119d79606ea84,2022-04-01,rename inputs for idOwnershipBySignatureWithRelay,3,0,
+iden3_circuits,c82a4f2319c6aaa7512f910e1d085bc542e1b2d6,2022-04-01,rename inputs for credentialAtomicQuerySig,2,1,credential
+iden3_circuits,ae6baee4ee14ab80f854d6823aef8c7b901d67d4,2022-03-31,rename inputs for idOwnershipBySignature,5,0,
+iden3_circuits,cc4a1e5388aef978850df801e2b150140bdc7dc1,2022-03-31,rename inputs for credentialAtomicQueryMTP,2,1,credential
+iden3_circuits,4698c4c3877b8caa1858609b6920cad933187e97,2022-03-30,Reorganize circuits and templates in folders,18,1,template
+iden3_circuits,c3f06c7690f004ff10d5f067c19f1d22463cbfd3,2022-03-30,Add checkDataSignatureWithPubKeyInClaim template,2,1,claim;template
+iden3_circuits,b7ac2102acf0480258fa6d6f094bc3a3ff48ffeb,2022-03-30,Rename verifyIdenStateMatchesRoots to checkIdenStateMatchesRoots,4,0,
+iden3_circuits,e5f42e33ee6b2067ef77e566478383a225be1233,2022-03-30,Archive obsolete circuits and related tests to archive_and_obsolete folder,9,0,
+iden3_circuits,bbca4994282c2d3af7ddc167bb8bb98fbf5e868d,2022-03-29,"Add checkClaimNotRevoked template, remove obsolete template",3,1,claim;template
+iden3_circuits,0b2a6d8f2a4f3e6798a4e14afa3d288cf51221d3,2022-03-29,Rename verifyIdenStateMatchesRoots inputs,4,0,
+iden3_circuits,111c80c82735ab8b893f084b265fd4f4a283a5f2,2022-03-29,Switch templates to use checkClaimExists template,3,1,claim;template
+iden3_circuits,79387d74d9c6d6a1d45113ee2f19dd82141c57de,2022-03-29,Move obsolete circuits to archive,7,0,
+iden3_circuits,23a25804d31044bbe7e7dbce051ab1db5ee0114f,2022-03-29,Rename verifyCredentialMtp to checkClaimExists. Remove obsolete template.,1,1,claim;credential;template
+iden3_circuits,8aaddb1de0d92047a35cabd4fff4a73a8a772fb3,2022-03-29,Switch to verifyIdenStateMatchesRoots template to check identity state,2,1,template
+iden3_circuits,4b0844de158f8d0503b14597067daee80646fed6,2022-03-15,fix tests. Add check for relay claim schema,5,1,claim;schema
+iden3_circuits,01448e2d2e2e122bdae8706f5ad0cf38175de969,2022-03-14,fix tests,5,0,
+iden3_circuits,a701595b27f34902a6b46dcdf21aaa9fd25f8500,2022-03-14,fix file spelling,1,0,
+iden3_circuits,987a31573e1b3748d242b2445ce721f8fbd24167,2022-03-14,fixes. revert deletion of missing files (for tests),3,0,
+iden3_circuits,004a8fbef98d077ff05c79da2f52bdca5456470c,2022-03-11,change auth schema hash,1,1,schema
+iden3_circuits,a8381ebaf8751bad7b3267a9e3d7ccc9a4b87ce3,2022-03-11,update tests,1,1,date
+iden3_circuits,6f5fa4adbed383eef01a946d17e0c9f2002d6bb0,2022-03-11,add auth schema check. Update auth schema,4,1,date;schema
+iden3_circuits,22b756cd630bba22f091f538029b7fd2ec874c7f,2022-03-09,"IDEN-149 Fix auth circuit to pass constraints check, rename inputs",1,0,
+iden3_circuits,a14f347d306450732d016908038177b1c4ba0f76,2022-03-07,add missing issuer status in public inputs,2,0,
+iden3_circuits,75af44d4b756b7df492eb01c9cf8259a082d467a,2022-02-28,IDEN-149 Update relay circuits naming,3,1,date
+iden3_circuits,00affe1619d1a0e3858791de966e1010ab200aec,2022-02-23,"IDEN-149 Cleanup logs from circuits, fix tests",1,0,
+iden3_circuits,6b0aad0811b16d5741f1213b8c33ccc6a03b69de,2022-02-21,IDEN-149 Fix credentialAtomicQueryMTPWithRelay.circom,1,1,credential
+iden3_circuits,6c6f23186cb9babbb2aa7e839d36ef77a6baddd3,2022-02-19,IDEN-149 Add file for credentialAtomicQueryMTPWithRelay.circom circuit,1,1,credential
+iden3_circuits,e55c36d7910027909f357e085914f567f59e5aba,2022-02-18,IDEN-149 Rename relayer to relay,3,0,
+iden3_circuits,43925ff3a3a03a46f0e370812b8fda097247fe97,2022-02-18,IDEN-149 Fix wrong design of idOwnershipBySignatureWithRelay.circom and relevant tests,2,0,
+iden3_circuits,9845af7095036a1c1cf46e41b3472b10305efa88,2022-02-10,credentialAtomicQueryMTP credentialAtomicQuerySig examples,2,1,credential
+iden3_circuits,5a2ad9bbd13bcbc0d39f8f2661f4a5469df1e19b,2022-02-08,Feature/atomic query sig (#21),2,1,claim;credential
+iden3_circuits,d017062bf92e01a8744a165c474ed6ef87eaf0ed,2022-02-08,Feature/in notin operations (#20),3,1,credential
+iden3_circuits,a66a6fd2c537a8f108c261ae83c82526fa165439,2022-02-07,change comments,1,0,
+iden3_circuits,d8e81c99948ac734bc2c23db8ebb795798e17335,2022-02-07,change comments,1,0,
+iden3_circuits,10cefe6ab12a56576db8e6dbbe52bc33114ea4ec,2022-02-07,Rename CredentialAttrQuery to CredentialAtomicQueryMTP Fix value size,1,1,credential
+iden3_circuits,fe6ddb4b30d0ae0e2bf11ef7279c5d9d07322a1f,2022-02-04,IDEN-149 Minor fixes and code cleanup for authentication.circom and authenticationWithRelayer.circom,2,0,
+iden3_circuits,acac64c24d5f252a2bc513bc6a6e3274ff3af0ef,2022-02-04,IDEN-149 Remove obsolete and anyway broken VerifyClaimKeyBBJJinIdState temlate and kycBySignatures.circom which depends on it,2,1,claim
+iden3_circuits,330d7e2882af9637569cf9e0df3ba93730668341,2022-02-04,IDEN-149 Refactor idOwnershipBySignature.circom and idOwnershipBySignatureWithRelayer.circom,3,0,
+iden3_circuits,92cfd5464838e227f1d7a0a59e31019a1a183cb9,2022-02-02,rename AtomicQueryIN to CredentialAttrQuery,1,1,credential
+iden3_circuits,8bbee2a3de24589974ccb171f838b13faef94de9,2022-02-02,refactoring - remove unnecessary methods - cleanup,3,0,
+iden3_circuits,902c997ca629cc30fe309ec4de87b950b9fb33a6,2022-02-01,formatting,1,1,format
+iden3_circuits,7927a72feb1d83bf0bb8b0b726db7dd0dda848a5,2022-02-01,credentialAttrQuery replace IN operation with Query,2,1,credential
+iden3_circuits,fdbca762545e9c28e1dad57277754824a4559457,2022-02-01,"added query.circom with 5 operations: equals, less than,greater than, in, notin",1,0,
+iden3_circuits,710a527a225c37326034c8f0bf9b73a9b9a17e8c,2022-02-01,credentialAttrQuery replace IN with NOTIN_ForceEqual,1,1,credential
+iden3_circuits,c89b31f0f70c2490ba5b9ecbd9fe3a9fea4a650a,2022-02-01,add NOTIN operation,1,0,
+iden3_circuits,bd3e6ead4c9af4489de27b00fc6df5be446c472e,2022-02-01,"In and not in operation renamed to NOTIN_ForceEqual, IN_ForceEqual",3,0,
+iden3_circuits,53656e688ed32629f5eb4fa2ab57e9cf02ded0d5,2022-01-31,refactoring,3,0,
+iden3_circuits,4f280c862d4334676eabc96035512e064060a6d4,2022-01-31,init commit for in/notin query operations,4,0,
+iden3_circuits,6df56e8e14e0f2ff2160372511ee1539748b17f6,2022-01-27,IDEN-149 Add circuits and tests for idOwnershipBySignatureWithRelayer and authenticationWithRelayer,4,0,
+iden3_circuits,8e50e9286a1efd802d6940bdf2af587cb2089ce5,2022-01-11,Feature/key rotation (#19),10,1,claim
+iden3_circuits,8a138930325d7b43522fcd06a1f28ba4ae64d90d,2022-01-06,add yyyymmdd check (#18),4,0,
+iden3_circuits,79272343744ee87f0eab5c74ce7324ee3b3b0d11,2021-12-28,atomic query update expiration time verification,1,1,date
+iden3_circuits,c6421a5613e9625d625389a0a0874e535b7df7a6,2021-12-28,verifyExpirationTime update method with flag verification,1,1,date
+iden3_circuits,3190660be6efc5e4118a1be27280fa66613e16e4,2021-12-15,fix formatting,1,1,format
+iden3_circuits,d3fb6fa7454da646bb4e516f4358f774c5cd834e,2021-12-15,swap claim schema,1,1,claim;schema
+iden3_circuits,768d4baa0490c05e6f300336017e1e7b1fda3c11,2021-12-15,fix formatting,1,1,format
+iden3_circuits,6f4d4a13306e23827a88a7eb212694b0c8d0fb83,2021-12-15,cleanup,1,0,
+iden3_circuits,1cc4c96467d925ab49e2940c3a5f025c79a7953f,2021-12-14,Change credentialAtomicQuery. Verify query out inside circuit. Change test vectors,2,1,credential
+iden3_circuits,da0eabc9e3c6e6874c2282c7315705d9fe4d910b,2021-12-08,credentialAtomicQuery rename fieldIndex to slotIndex,2,1,credential;field;slot
+iden3_circuits,3c8b0fe13b7469956fd7c014ce85e808de69f6cf,2021-12-06,remove not used test fiel,1,0,
+iden3_circuits,efb865c7b737c8c95aa88c981cd6783bfafb7ee9,2021-12-06,query template added,1,1,template
+iden3_circuits,9768428626b22f8246f2dd99ff5fee8ffcb619dd,2021-12-06,credentialAtomicQuery.circom,3,1,credential
+iden3_circuits,c039eebe01adf8214947eb527b9b1f9bd1b8c800,2021-12-06,added verifyExpirationTime and getClaimExpiration  templates,1,1,claim;template
+iden3_circuits,d659021425302d4e40cea6c422e5e0882fece380,2021-12-02,WIP added getValueByIndex template,1,1,template
+iden3_circuits,d301bc7aaccb47ac98ac8a20b841c20974837790,2021-11-30,WIP attribute query,2,1,attribute
+iden3_circuits,9172eeb3e69484cdd5e666c39c45fd5a6ac2bd05,2021-11-29,"Migrate auth circuit to circom 2.0, updates to kyc circuit, removed unused circuit, deps update",6,1,date
+iden3_circuits,62972c8cf1355c6b7addd5faabf554dfc8f958fb,2021-11-23,IDEN-92: WIP init atomic claim,1,1,claim
+iden3_circuits,401d0a8360d9a3f6bf90d3b28a1ddd0ab833329c,2021-11-23,change getBirthday() logic to process in the alphabetical order,1,0,
+iden3_circuits,5552729fb00a0600bf6f90bd9edfdf46491d1177,2021-11-23,Fix circom 2.0 compilation issue,1,0,
+iden3_circuits,ea3b8cc3d39ad5894a428aef7b6c0dcafe96d37a,2021-11-22,update circuits for revocation,3,1,date
+iden3_circuits,e41302ba1680bf14388d888225ff24dbd0753f1d,2021-11-22,add authentication.circom make id temporary as public input,1,0,
+iden3_circuits,38aada33c72721158815a32844a88bb340402bc4,2021-11-22,simple query template with some tests,2,1,template
+iden3_circuits,3e16041e7d2e09bf8e9dc62cf7a6b7308a22ed91,2021-11-22,Claim revocation check,2,1,claim
+iden3_circuits,5169520e1ddad47da6c14b46984a7338e7b828d7,2021-11-12,add authentication.circom make id temporary as public input,5,0,
+iden3_circuits,11e009df1908da87649e33db1bd66bcb68f688f5,2021-11-03,Correct way to check if additional year should be subtracted in age calculation,1,0,
+iden3_circuits,ed134f5fa751759ce553eba99fa18e57ed040273,2021-11-02,Use already swapped schema id for Auth Claim,1,1,claim;schema
+iden3_circuits,89808b13253e470f49d84e48ab62ce259b52618e,2021-10-27,Update claim structure,2,1,claim;date
+iden3_circuits,1b8c4eb69afc300e9baea5eb0da4ce30b832600a,2021-10-26,remove keyType from BuildClaimKeyBBJJ template,2,1,claim;template
+iden3_circuits,2a4f39deb3dd27f3b34cfb7078b14c4adb9ff67e,2021-10-25,Update claim structure. Remove old circuit and it's tests,3,1,claim;date
+iden3_circuits,8c32ee5d6b38f3f82cfcc6eb1bfd214548bdfe8d,2021-10-25,"Added pragma, switched to circom_tester and circomlibjs for unit tests",15,0,
+iden3_circuits,d22546211110980da5c476704e79369155b09b57,2021-10-15,add birthdate params,2,1,date
+iden3_circuits,eee5a1ecc596855c734a25f4c3c1a4349d2625d9,2021-10-13,Initial support for Circom 2.0,14,0,
+iden3_circuits,95d326fffa298d9018403a8061db6fc9c7097881,2021-10-11,Change mtp verification depth to 40 levels,2,0,
+iden3_circuits,1f1dff510d055e0f69b1f2a8194f108129c488be,2021-10-11,Change auth claim verification function VerifyClaimKeyBBJJ=>VerifyClaimKeyBBJJinClaimsTreeRoot,1,1,claim
+iden3_circuits,62cb6601b55e1ff3fed1da73f9669b83f7fae1ca,2021-10-01,KYC circuit to verify signed credentials,6,1,credential
+iden3_circuits,e5f31cf304032076d91f0ce41a3f691df38c31a9,2021-09-02,Verification of Claim Signature,1,1,claim
+iden3_circuits,209b8cde073eb9f8f091eb01ec6d0981795a9908,2021-08-31,KYC credentials,4,1,credential
+iden3_circuits,f044c46a8ff3253d4113c6bef54c9330f337e9e8,2021-08-13,Fixed existing circuit templates and unit tests. Added new ones for more granular checks of credentials.,1,1,credential;template
+iden3_circuits,98d0ac5734ec874e05bfd817586c761f962f60bc,2021-07-15,"Swith to new circomlib, circom and snarkjs",5,0,
+iden3_circuits,f53aa0df62edec806d5ab45cc415efaa18681335,2020-05-25,Publish npm package for @iden3/circuits,2,0,
+iden3_circuits,8398fbdc13b86f8899cde356113b2ad5624b12ee,2020-05-14,Add build instructions + credentialDemoWrapper,3,1,credential
+iden3_circuits,ae7f961d145df100dd81dd9ae71f914d7887abf7,2020-05-14,Complete credential circuit,2,1,credential
+iden3_circuits,1b3f98f48daf963c45553f9aef060630b465957c,2020-04-21,fix newidstate != 0 check,1,0,
+iden3_circuits,512a451f6b1d9966fc6917ae130ef6f992485af7,2020-04-21,Fix idState.circom public input newIdState,1,0,
+iden3_circuits,4a85a1548a926d5b1192a53c546d9b44bf95cd7b,2020-04-18,Upgrade circom versions,3,1,version
+iden3_circuits,b7c96a1f4ab408cff5760a14bb9e6fb258f7d899,2020-04-16,"Credential to use idOwnershipGenesis instead of generic, update inputs as siblings instead of mtp to all circuits",4,1,credential;date
+iden3_circuits,a362f4f1fa51cbb5a0ce617a3b96f17e7cdb3878,2020-04-16,Add old&new IdState checks instead of nullifier,1,0,
+iden3_circuits,43e825addd4b480341b8d7ae9177a2dafca03017,2020-04-16,Add idOwnershipGenesis.circom using idOwnership,3,0,
+iden3_circuits,0d5da98419b4ae697302513b1bb1f88b19833c13,2020-04-15,"update private/public inputs on credential, idOwnership, idState circuits",3,1,credential;date
+iden3_circuits,2e7accec5f69ef5ffcd51098cdfb7e9bf2e08071,2020-04-14,Update ClaimKeyBBJJ to go-iden3-core #359 & #362,4,1,claim;date
+iden3_circuits,0f7a503f1d4ed1e22eb5b0eeb2246af29ab899a3,2020-04-13,Use PblcKey derivated from PrvtKey instad from inp,3,0,
+iden3_circuits,c2801dc0e6d7f7762b19cc476da8a2f8e82ca9d6,2020-04-13,"ClaimKeyBBJJ use Ax instead of Sign, update the other dependant circuits",5,1,claim;date
+iden3_circuits,bb823c0f71daae3d8c4d61a46ca20605af297ff5,2020-04-11,Add Credential circuit with tests compatible with Go impl,2,1,credential
+iden3_circuits,59c0d3a52ee1bba655fdc50d04b03f24431be2a2,2020-04-07,Add circuit BuildClaimBasicAboutId with tests,2,1,claim
+iden3_circuits,8c4891a395fff2bd3ed6e5131762dfbf4247f785,2020-04-07,Set claim type using bigEndian function,2,1,claim
+iden3_circuits,7bd02e6ac169516145cd7477262ece79099f1195,2020-04-07,Add idOwnership.circom with tests,2,0,
+iden3_circuits,6e1cf4983f3c7c1329517d17ada60b0f6739edd9,2020-04-07,Update idState circuit design & impl,1,1,date
+iden3_circuits,3e7b76457d1c87dcb76abe75a6ec1d912da0f2c9,2020-04-06,Add idstate nullifier,1,0,
+iden3_circuits,3700e3590f9d3b0e58c0d21d27016afa31aac19a,2020-03-31,Add Identity State verification in idState.circom,1,1,date;schema
+iden3_circuits,c41a14f5cefbda5538389b81f7d4fc7d082c1b7c,2020-03-30,Add SMTVerifier at idState.circom,1,0,
+iden3_circuits,3629fe9cf240ff53e025e41337bc72f447269858,2020-03-27,Update idState.circom design & start implementing it,1,1,date
+iden3_circuits,53fc7b065c5c1e07842566b38397a694b0dc5b83,2020-03-26,Claim swap bytes for go-iden3-core compatibility,1,1,claim
+iden3_circuits,4e9f65d7acfbe180651c34baee67b50c9c2ea9b5,2020-03-26,Add circuit BuildClaimAuthKSignBBJJ.circom,1,1,claim
+iden3_circuits,afa52bd4c117261494a7b090b515c342dc2dd4ad,2020-03-23,Add idState.circom initial scheme design,1,0,
+anon-aadhaar_anon-aadhaar,dcac952214d000848bc19b1130aafaed463f1fcd,2024-06-30,docs: endianness comment fix,1,0,
+anon-aadhaar_anon-aadhaar,b61b687c116c9ec25e0835b69b6c5a824e9072d4,2024-06-25,fix: timestamp extractor name,1,0,
+anon-aadhaar_anon-aadhaar,535113cd9f57c11c68b76ef65625679101b917e5,2024-05-31,chore: grammar / typo fixes,3,0,
+anon-aadhaar_anon-aadhaar,2f29c115d996ec3edb04fbc007778c1ca5dd21e6,2024-05-30,chore: update pragma to 2.1.9,7,1,date
+anon-aadhaar_anon-aadhaar,ea58829da5685ab7247bf1a7fb7a3ac80c0aff81,2024-05-17,"circuit: change GT, LT usage to single line",2,0,
+anon-aadhaar_anon-aadhaar,47f65eab0630ef603084451821f3836f730d1d92,2024-05-17,circuit: add range check for qrDataPaddedLength,1,1,length;qr
+anon-aadhaar_anon-aadhaar,f3261277a9244ca4e83c7536c00bb5d422fd5f8a,2024-05-13,circuit: rename main to aadhaar-verifier,3,0,
+anon-aadhaar_anon-aadhaar,98b0aaf7a1fcad4d0ac56c235e08e8d33484eb53,2024-05-13,circuit: reorder pincode and state in code,1,0,
+anon-aadhaar_anon-aadhaar,87f74f0d54d6e1748b3c761691372730be2e3aa9,2024-05-10,circuit: reorder inputs,1,0,
+anon-aadhaar_anon-aadhaar,9d11d2d2582cd204f4155b8422c01676ea7367d2,2024-05-10,circuit: remove nonPaddedDataLength input,3,1,length
+anon-aadhaar_anon-aadhaar,991f0d403fd788fcb1595c80c7d305b2b99e0493,2024-05-09,circuit: add constrains on reveal flags,1,0,
+anon-aadhaar_anon-aadhaar,d7ac0aeea1a0074e44cfce22234b4dcf90148a27,2024-05-08,circuit: fix age extration month check,1,0,
+anon-aadhaar_anon-aadhaar,6904c4caa4d8316a3d77d7432815b8c033995115,2024-05-08,circuit: reorder extraction,1,0,
+anon-aadhaar_anon-aadhaar,a3ef3cfdf7f5645aef5536a5e638b64608c7622b,2024-05-08,circuit: remove unused var in AgeExtractor,1,0,
+anon-aadhaar_anon-aadhaar,05d83f80cf893ea2ccb8ebf0693d5f4e5f0bbd1d,2024-05-08,circuit: fix pubkey calculation in circuit,1,0,
+anon-aadhaar_anon-aadhaar,7f12a7a872848a3eb2186a3345ddcce6a0abd76b,2024-05-08,circuit: update syntax on setting array,1,1,date
+anon-aadhaar_anon-aadhaar,a14527c9a9620b86fe0839c8787eff91292a6cdb,2024-05-08,circuit: move main to separate circuit file,2,0,
+anon-aadhaar_anon-aadhaar,2ffc56ae9d9cefdb708631330f2823c59b8128f1,2024-04-19,core: update zkemail version in core,1,1,date;version
+anon-aadhaar_anon-aadhaar,12f67c1b731c293bf6c592760e265f5fdf391b7f,2024-04-19,circuit: typo fix in comment docs,2,0,
+anon-aadhaar_anon-aadhaar,d15e8171229884abc0b31a27e34875aa4217e669,2024-04-19,circuit: add asserts to DigitBytesToTimestamp,1,0,
+anon-aadhaar_anon-aadhaar,e4f927098aa70733ce89a3459721e12db60a5b11,2024-04-18,circuit: add assert zero to data after qrDataPaddedLength,2,1,length;qr
+anon-aadhaar_anon-aadhaar,b868b4b1105d7525770e04d1e83543a02c08170e,2024-04-18,circuit: optimize gender extraction to save 14k constraints,1,0,
+anon-aadhaar_anon-aadhaar,1dbd153ce976779623b3150ffa6dec28b9de757f,2024-04-18,circuits: update build script,1,1,date
+anon-aadhaar_anon-aadhaar,6abd6fb8b28c4583699d265d1ea76992743f319c,2024-04-18,circuit: move spec doc to extractor.circom,2,1,spec
+anon-aadhaar_anon-aadhaar,a29b720388fc1b96d4c939a3c614a89a882c2352,2024-04-18,circuit: fix bug in age extraction',1,0,
+anon-aadhaar_anon-aadhaar,bc0cffa6d3b7d5e04dbf5d79b6bef959e2f745d6,2024-04-17,circuits: update to zkemail v4,5,1,date
+anon-aadhaar_anon-aadhaar,d46d3ef0c7169ace58d3e016b709485ba20893b2,2024-04-17,circuits: use zkemail packages for rsa and sha,6,0,
+anon-aadhaar_anon-aadhaar,0d04b489e0d72214cb74a8a4746ce44874db9025,2024-03-29,circuit: fix GT byte limit in age extractor,1,0,
+anon-aadhaar_anon-aadhaar,76ed110321eaa804a0dcd7221e13a839644c810b,2024-03-26,fix: DOB assertion in circom,1,0,
+anon-aadhaar_anon-aadhaar,1a87cb9ed878447b69067cb0c4641c63ef995215,2024-03-23,circuit: add TODO note on optimization,1,0,
+anon-aadhaar_anon-aadhaar,b96f8a7d60127183c3d134a1dc527033b30d9729,2024-03-23,circuit: update circuit tests to include pincode,3,1,date
+anon-aadhaar_anon-aadhaar,54a8708449e9fdc5e6c11b9c49a9f3c8844446f5,2024-03-22,circuit: add pincode extract; remove district,3,0,
+anon-aadhaar_anon-aadhaar,32aa84b760705ebcba4931f1d71454ca32d24bf0,2024-03-21,circuit: add ageAbove18 disclosure,1,0,
+anon-aadhaar_anon-aadhaar,54c8f0de576579010c277f5531fa731e75fb9d73,2024-03-21,circuit: change DOB extractor to age extractor,2,0,
+anon-aadhaar_anon-aadhaar,e335232361104e3b1c4811cdafdbe399bf3f793f,2024-03-21,circuit: update photo extract test,2,1,date
+anon-aadhaar_anon-aadhaar,ef221cd8013ca89cd37b63ff38f4efeef31513d2,2024-03-21,circuit: add data reveals,1,0,
+anon-aadhaar_anon-aadhaar,76a503eeee5ce63e448b27bd2f220fc1f791d03c,2024-03-21,circuits: cleanup extractor,1,0,
+anon-aadhaar_anon-aadhaar,15f0e68cf1da7a151b87161ee52999b56f571852,2024-03-21,circuit: add state extractor,2,0,
+anon-aadhaar_anon-aadhaar,4978fa764782b514b10d5a61d068dd8a3507796a,2024-03-21,circuit: add disctrict extractor,2,0,
+anon-aadhaar_anon-aadhaar,546341e46b9f90f1d4f1ac8dd6afa792d61d26db,2024-03-21,circuit: change rsa chunking to 121*17,2,0,
+anon-aadhaar_anon-aadhaar,4ab9c4f15f698776492ac9c5caadfc69d06c0f32,2024-03-21,circuit: fix extractor tests,1,0,
+anon-aadhaar_anon-aadhaar,c577dcf1bbaa08b0b064e4fffb66daf4289f5d2d,2024-03-21,circuit: cleanup nullifiers,1,0,
+anon-aadhaar_anon-aadhaar,f57cf8ac0cf45a979aacf16599c0d06d50f3b2f2,2024-03-21,circuit: rename BytesToInts,2,0,
+anon-aadhaar_anon-aadhaar,91b1ad57721cc4030d0c7b14866e4a65635b393d,2024-03-21,fix circuit builds,2,1,lds
+anon-aadhaar_anon-aadhaar,517dd03a4ca40bd1d859e7c36b775d7f173128d6,2024-03-21,remove identitynullifier,1,0,
+anon-aadhaar_anon-aadhaar,dc3d088e90a22a10b603ff93491fd44368df2e35,2024-03-21,comment not used extraction fields,1,1,field
+anon-aadhaar_anon-aadhaar,b8e13c78e5c4cb92c2ff17bffa96812986448f55,2024-03-21,update nullifier calculation,2,1,date
+anon-aadhaar_anon-aadhaar,f70030c7d4c6135757e0765e12c8a0865ad25413,2024-03-19,fix photo extraction in circuit,2,0,
+anon-aadhaar_anon-aadhaar,7d0b9c024b5c7fef09fb58146e1ed66e72c6a251,2024-03-05,cleaned tests,1,0,
+anon-aadhaar_anon-aadhaar,afaff875526326abc845b3eb214bec05b635892d,2024-02-27,fix last4 extraction,1,0,
+anon-aadhaar_anon-aadhaar,635d991bd8d7f8bfa882810a2c17932ce5b8c0c3,2024-02-27,refactor pubkey hash,2,0,
+anon-aadhaar_anon-aadhaar,9e0017dcc92a7afe770330dd3b132048c63f4bb4,2024-02-27,refactor signature verification,2,0,
+anon-aadhaar_anon-aadhaar,135c635e738efd509be799a47865c1d1e243f05b,2024-02-27,refactor pack,7,0,
+anon-aadhaar_anon-aadhaar,eeb9493b637c8eec761aa4221015a527faafcbfc,2024-02-27,refactor array utils,4,0,
+anon-aadhaar_anon-aadhaar,26341153d7f8ecd9642a2d91bcf5d4308863800d,2024-02-27,move rsa and sha to helpers,10,0,
+anon-aadhaar_anon-aadhaar,3a7c72c34ff0c95b0d0d33f13f4653cf93b719a8,2024-02-27,remove SHA partial,3,0,
+anon-aadhaar_anon-aadhaar,aa73b4e5ce21e41ae2366e1acba1c1ae942e5bdf,2024-02-24,update photo max length,1,1,date;length
+anon-aadhaar_anon-aadhaar,97cfd59d4cbb48ef8e87150c97eb26a54d187d2b,2024-02-24,fix nullifier calculation,2,0,
+anon-aadhaar_anon-aadhaar,61c2baad2f1f531918b89b6fa990b4cb37aaacaf,2024-02-24,fix in referenceId extractor,1,0,
+anon-aadhaar_anon-aadhaar,9c78801f2de07d8441aeb89ee2884cd59a50457e,2024-02-24,add nonPadded data length for photo extraction,2,1,length
+anon-aadhaar_anon-aadhaar,ee006299958b8e35ddc5dc2b54ac00a4a787532d,2024-02-24,add appId to nullifier,2,0,
+anon-aadhaar_anon-aadhaar,90544cacd2f96d71c97d6c11b5230bd1652ac5a8,2024-02-24,update nullifier calculation,2,1,date
+anon-aadhaar_anon-aadhaar,507095dea0c2f685bc493ce97a0a719ba197381e,2024-02-24,add referenceId extraction,2,0,
+anon-aadhaar_anon-aadhaar,2f34cab032818a8a3cd83942d20ad8971b021416,2024-02-23,add end delimiter check on extractor,1,0,
+anon-aadhaar_anon-aadhaar,80249f7dab2398b146566e8fbf2fb22a5a93699b,2024-02-23,fix byteSize in VarShiftLeft,1,0,
+anon-aadhaar_anon-aadhaar,fa2cecfae0528a544ea930c3d08d7eca1e013a01,2024-02-23,fix delimiter typo,1,0,
+anon-aadhaar_anon-aadhaar,ec30321620c78815cc69407b97b686c35e3ddeb9,2024-02-23,refactor nullifier computation,2,0,
+anon-aadhaar_anon-aadhaar,4dacc6fa9137fc6c783a706bdf70f0ff1154ad60,2024-02-23,add underNullifier,1,0,
+anon-aadhaar_anon-aadhaar,949638a639f073bf890eb4d9d3bff154d5d6a520,2024-02-23,add photo extractor,2,0,
+anon-aadhaar_anon-aadhaar,fe6363b057596a4dd19c40669dfd9ecc79f2d61b,2024-02-23,set delimiterIndices to 17,3,0,
+anon-aadhaar_anon-aadhaar,731c0837a1f4e42b75648dbf7bab9e3bbb11edef,2024-02-23,refactor dob and gender extractor,2,0,
+anon-aadhaar_anon-aadhaar,5327e7f0c0f273713120baf386066ff0bf3b5666,2024-02-22,refactor name extractor,2,0,
+anon-aadhaar_anon-aadhaar,5ff8259b96b17c1eb1dbb4bc42e4991c99e9bca6,2024-02-22,add qr data spec for V2,1,1,qr;spec;v2
+anon-aadhaar_anon-aadhaar,e90864e4b7e0e29517904b3d13ae8629c480d5d3,2024-02-22,fix circuit build,6,0,
+anon-aadhaar_anon-aadhaar,cebf5defd1f73ece82111de2d7bed919fcf19373,2024-02-21,change to circion 2.1.6,12,0,
+anon-aadhaar_anon-aadhaar,3919709f1273a4091f66ae41c09050e45ebf0d46,2024-02-21,add extractor to main circuit,5,0,
+anon-aadhaar_anon-aadhaar,d12ce20b2efbe35c804df71d13dfe4478785eae3,2024-02-21,add qr extractor,2,1,qr
+anon-aadhaar_anon-aadhaar,a722ddf35ece1c69637929d26f31e6e70baa4fba,2024-02-21,add shift and pack utils,2,0,
+anon-aadhaar_anon-aadhaar,0283a25ec6ad97ef00c001d05702d8af8d29e053,2024-02-21,move helpers to utils,9,0,
+anon-aadhaar_anon-aadhaar,2ba7e48c591bcd3f73369c2577f542c75c090809,2024-01-25,still wip,2,0,
+anon-aadhaar_anon-aadhaar,5c7d697c2b890e67a5000ce25ff03d01a31d034a,2024-01-23,add build command for circuits,1,0,
+anon-aadhaar_anon-aadhaar,0129b967fd43ba0c51018e99955ca074545306e1,2024-01-23,feat/add signalHash to circuit (#146),1,0,
+anon-aadhaar_anon-aadhaar,3fd48b7804bbdad1baaa2baff65aaae5a1b9a014,2024-01-23,make pubKey private input,1,0,
+anon-aadhaar_anon-aadhaar,9c126686e51eaad254dd23d48f295fcb3b53f004,2024-01-23,rename circit vars,2,0,
+anon-aadhaar_anon-aadhaar,77a349c1afb3590d96c5bea90057eef984f95cf6,2024-01-23,add signal comments,1,0,
+anon-aadhaar_anon-aadhaar,10e3d4040b7ab83135656ac8a7fd54e054d2f92a,2024-01-23,rename padded message to aadhaarData,1,0,
+anon-aadhaar_anon-aadhaar,e39445a6b0cadab484891601c57c57a68dfde627,2024-01-23,rename main circuit to aadhaar verifier,1,0,
+anon-aadhaar_anon-aadhaar,110ad0fcf2f012c0ecd099033f196f959f7ea638,2024-01-23,rename circuit files,1,0,
+anon-aadhaar_anon-aadhaar,3c07389c17c4c566751eb7310bb1c7f6fb996f09,2024-01-23,move helpers to separate dir,9,0,
+anon-aadhaar_anon-aadhaar,a0126ab4d87ce86ef6417fb62f0b6441cbe3236c,2024-01-23,rename circuits to src,10,0,
+anon-aadhaar_anon-aadhaar,39c44e5f57708a6007ac3aacf670b57c1fa55d8e,2024-01-23,Nullifier for QR code (#139),2,1,date;field;position;qr;selector
+anon-aadhaar_anon-aadhaar,707598e0b56f1db57cfd01f0e8d7ad55e2bba867,2024-01-23,chore: add poseidon hash for pubkey,1,0,
+anon-aadhaar_anon-aadhaar,53bf9b71a04c1e9f3643e9a21e46995e2fd88932,2024-01-22,Delete packages/circuits/circuits/nullifier.circom,1,0,
+anon-aadhaar_anon-aadhaar,8278c3764e737c28b43203fd63fb81f25610b0ec,2024-01-19,fix review,1,0,
+anon-aadhaar_anon-aadhaar,a3bfffe105e791b1364cf61ac82c4afd747377e3,2024-01-19,compute nullifier,2,0,
+anon-aadhaar_anon-aadhaar,1cff096c1e4379f2aba55f68902b9c18c7e35f4a,2024-01-19,remove selector,1,1,selector
+anon-aadhaar_anon-aadhaar,fd091e212019d511fb9cb3cf2394db8c32fc6b2c,2024-01-19,test extract photo,1,0,
+anon-aadhaar_anon-aadhaar,fa4155140c2b1ae1e85e5675506b1c45abcef503,2024-01-19,fix bug return wrong photo position in circuit,1,1,position
+anon-aadhaar_anon-aadhaar,0dd8f498a2d23528ff251a84fb16e4266e831ea8,2024-01-19,extract photo,1,0,
+anon-aadhaar_anon-aadhaar,f7b5894d9b992317a7ab3a63e07aa7850fac7f8c,2024-01-18,wip,1,0,
+anon-aadhaar_anon-aadhaar,9af27e688d1345e27ac86fd63fc83f69b8f5f2b1,2024-01-16,refactor timestamp extraction,2,0,
+anon-aadhaar_anon-aadhaar,b8844a0a86978ccf8de21e858896efc7764dab95,2024-01-15,rename filter.circom to extractor.circom and add extract known field,2,1,field
+anon-aadhaar_anon-aadhaar,5255fe1f7e4937d6326f5f25b2fa9cefb73981a8,2024-01-12,wip,1,0,
+anon-aadhaar_anon-aadhaar,30a45923e025fd153a2afef13269e970a8249e16,2024-01-12,add timestamp out for QR code circuit,1,1,qr
+anon-aadhaar_anon-aadhaar,a7e36db6a2e0ece4d765e658aeb397391455a279,2024-01-10,apply revew,2,0,
+anon-aadhaar_anon-aadhaar,a58ac5539146cf9d4cb8f5dc95bc8c18a2ccc168,2024-01-09,refactor,2,0,
+anon-aadhaar_anon-aadhaar,3e05d953cec7248c12da75a9b01024b575978dbd,2024-01-08,support extractor utils,1,0,
+anon-aadhaar_anon-aadhaar,b39049ebacc8ed714abe07139323285b5be8c387,2024-01-08,update qr_verify with extractor,1,1,date;qr
+anon-aadhaar_anon-aadhaar,f2d7d7aaae999c58bf2200ee1165a19503609e49,2024-01-08,better interface for circom,1,0,
+anon-aadhaar_anon-aadhaar,5a43b5d5609fe222b26ae1ed959d7d05ce98e80c,2024-01-04,extractor with filter mask,1,0,
+anon-aadhaar_anon-aadhaar,3a27d22aedb280825f7c4e4f5b7e83fcd2fe8637,2023-12-14,Verify Aadhaar QR Secure code   (#121),9,1,date;qr
+selfxyz_self,07352a5ac6b6b3b132984f9494aff36e0107a732,2026-03-25,feat: migrate from Sumsub to Didit KYC provider (#1860),1,1,context;date;encoding;field;format;namespace;version
+selfxyz_self,3576682e59f84886586d8e4fa0f53f47bca9f4db,2026-02-13,chore: revert to aadhaar fix (#1736),1,0,
+selfxyz_self,96390041a6ea10c63664bbcd61afc159a9d91dcb,2026-01-29,"Revert ""fix: ecdsa (#1625)"" (#1671)",1,0,
+selfxyz_self,e0c0c3737229f6ecb4a2d1e628e684438a7edf70,2026-01-27,fix: kyc library (#1659),1,0,
+selfxyz_self,41a4d9374de2cf17e9ce1d90bb3afa0f85931d3a,2026-01-27,Ci/kyc (#1658),1,0,
+selfxyz_self,bcfd284ca869ca597073011836768ed1bd8a1523,2026-01-27,Feat/sumsub (#1654),5,1,date
+selfxyz_self,13d81c53bfb9b2514c178e59f7dec0e9b6cd1d24,2026-01-19,fix: ecdsa (#1625),1,0,
+selfxyz_self,e77247f372592883e5ece6316106d5908bf1aab6,2026-01-19,Feat/kyc (#1623),20,1,date;format;lds;length;offset;padding;spec;v2;version
+selfxyz_self,85871827788468a669e9fd1714c227afcf348f2a,2025-12-09,SELF-1394: Fix/aadhaar registry (#1449),1,1,qr
+selfxyz_self,d5d08790451f4aa4db1de9299adf306115e2e55a,2025-11-29,Fix/jwt output (#1452),2,1,date
+selfxyz_self,90ccfe4f265f8648a89d8caf993b8259f4a7f8a2,2025-11-10,feat(circuits): add GCP JWT verifier with TEE attestation claims extraction (#1317),5,1,claim;date;field;length;offset;version
+selfxyz_self,b3f93afb687fa8066d8dbfe4922470222d439c4f,2025-10-03,feat: add dsc_sha384_rsapss_65537_48_3072 (#1197),1,0,
+selfxyz_self,b50a2892be3d61017eb14d27e0f34dd388c5bca1,2025-09-09,Feat/aadhaar (#949),12,1,claim;context;credential;date;field;format;header;id card;layout;lds;length;merkl;mrz;padding;position;qr;spec;td1;td3;v2;version
+selfxyz_self,ec732da15734a50fe3e855e82a847680ccd44089,2025-09-02,feat: increase sha256 byte size and add new rsa circuits (#986),37,0,
+selfxyz_self,47ef8da161f72b7aa1f9fc1612c907af3a1dd260,2025-06-27,fix: circuit for register ci (#690),1,0,
+selfxyz_self,83ad584f0357246d1cd8206d175d4227118f8895,2025-06-25,feat: add register eu id instances (#682),26,1,date
+selfxyz_self,22681b1f92979c737de04df9ced07122034adc83,2025-06-24,Circuit audit fixes  (#644),6,0,
+selfxyz_self,27990f020103dd4f2348952433b1300a4b21e1a6,2025-06-18,update vc_and_disclose_id test (dev branch) (#641),1,1,date
+selfxyz_self,7cab29dd91d7189ee35c3e0549188a27af9d8352,2025-06-16,implement self uups upgradeable (#592),2,1,format;spec;v2;version
+selfxyz_self,095ceebcc5ec759193ffc75bf3cdee96bf3980f1,2025-06-15,fix: add range check on paddedInLength of shaBytesDynamic (#623),1,1,length
+selfxyz_self,81afb0b9d04597631b246f1d23382bfaf7670801,2025-06-12,"Revert ""fix: added missing range checks in ShaBytesDynamic (#579)"" (#617)",2,0,
+selfxyz_self,0c8c87362b5cae9d48fae1dcdf3b5536e36641e5,2025-06-03,fix: added missing range checks in ShaBytesDynamic (#579),2,0,
+selfxyz_self,5d01e29bf43e7e9a113341db91ab53a3a3c9e656,2025-05-30,add eu id support (#527),12,1,id card
+selfxyz_self,5cea47e35fa3fdaa6d830d9fced2cf48765a3595,2025-03-08,add and fix 521 instances,4,0,
+selfxyz_self,b10667f5fc1a2e6665670d4fb37152a5626dc617,2025-03-08,"add missing rsapss instance with unusual salt length for Denmark - add new mock certs - did a terrible things in the SignatureAlgorithm type, might want to refactor later",3,1,length
+selfxyz_self,8fb6265955a2d3ad08dbb6daa940ae6f714d7864,2025-03-08,adding first 4 missing instances,4,0,
+selfxyz_self,5dbece7b7f3f7cccd51e1a571780ce0f7822783b,2025-02-20,Fix missing sigalg (#185),4,0,
+selfxyz_self,a7dbd5c78895c084c037ad264262dd75c48b3d5f,2025-02-20,Increase forbidden country list size (#175),1,0,
+selfxyz_self,81b870cc8a51b23e1020cdd84a44d71ec5d38e36,2025-02-20,Instances (#179),4,0,
+selfxyz_self,d263620dc2b411fe8838f62313a6e475ce301a6c,2025-02-19,Audit/pubkey prefixes (#147),4,0,
+selfxyz_self,8004f6ebd5e73312ad8cdcd7fb75c6daa546a0a8,2025-02-19,feat: update bigintiszero implementation (#150),1,1,date
+selfxyz_self,a19f515fe558cb8ed33a064fbfab74f4a77b59ee,2025-02-19,Hotfix/audit rsapss (#144),3,0,
+selfxyz_self,5e83716273061d99c1249c348760ef4cc4c897f7,2025-02-19,hotfix off-by-one issues (#145),2,0,
+selfxyz_self,5534b7a91aeba3de8d4614654b14781f88200684,2025-02-19,refactor AssertBytes (#143),3,0,
+selfxyz_self,99168a45fe71f42c1a469fef18af80a3d9910137,2025-02-19,chore: use num2bits instead of isNBits (#148),2,0,
+selfxyz_self,7f23412a649149ca7f5e71e33d816b07a4358e15,2025-02-15,Circuit safety checks (#121),1,0,
+selfxyz_self,66a257c53db6f7ae9422895e6a35b8efced90107,2025-02-13,audit: ecdsa (#64),4,0,
+selfxyz_self,153414c82ba5bfc3e74f1f7140becf0ad4eceb40,2025-02-13,Add AssertBytes template to validate byte inputs in CustomHasher circuit (#51),1,1,date;template
+selfxyz_self,6d4c211c517aa92e59fe0a347f06eedfcdf21df2,2025-02-12,New OFAC updates (#47),6,1,date
+selfxyz_self,62588cb4cb51c69c67088cca938a0da4d4efddad,2025-02-09,fix index in country is not in list (#30),1,0,
+selfxyz_self,629dfdad1a867eb82ccba6857a545f3ef838e123,2025-02-05,Bringing openpassport/main (#19),78,0,
+selfxyz_self,b3af4dabf2f95964fbac566e3c4f4ad767dfefb6,2025-01-21,add back splitBytesToWords circuit,2,0,
+selfxyz_self,d4765c6b9ccd627db78bde9db11e5e8d50e22083,2025-01-21,imports circom-bigint from node_modules,19,0,
+selfxyz_self,8cc2d04b1ad4ca57a140396841b5b6872ff78c55,2025-01-17,merge dev,11,0,
+selfxyz_self,24af2cd7646ef0bdefe7f93be82f17add30a5dd3,2025-01-16,clean unused templates,4,1,template
+selfxyz_self,b71cffe035e38924b491aa1ac49a94c2d264f9f5,2025-01-16,refactor: add nat spec and remove unnecessary bigint functions,7,1,spec
+selfxyz_self,263d616462428b417f3e4598f2a6a6efc08d8bfb,2025-01-16,refactor mgf1 to one template,3,1,template
+selfxyz_self,345cccbb72860cd720685c8c11e86e33fa242165,2025-01-16,change dependency,1,0,
+selfxyz_self,91192ea073ffa58afd6be58c3f3bf030840726fd,2025-01-16,refactor: rename power precomputation circuits,5,0,
+selfxyz_self,4ae05186c163a9d1894f4db7b65a0bc7776cb771,2025-01-16,remove arithmetic.circom,1,0,
+selfxyz_self,31a838933ab948fbad01bec230313af8336bb6fd,2025-01-15,remove op from names of circuits in audit scope,25,0,
+selfxyz_self,26ee23e6730855c6bba0fb33b8916d91220107a5,2025-01-16,rename circomlib for crypto,78,0,
+selfxyz_self,2a59b0ae38163e617040e9382a2fcdc66492ef75,2025-01-16,remove circomlib artifacts,3,0,
+selfxyz_self,77e1cc959ca8112c7472c9bd89be410ca0397576,2025-01-15,update comments and remove unused codes,3,1,date
+selfxyz_self,c2565217867c6a8cb1422a14de37d3477bc73c9a,2025-01-15,add tests and nat spec,5,1,spec
+selfxyz_self,e1ea30bb07eecc2d9ff1dd83d445ff5ead3648bd,2025-01-15,rename smt_leaf_value for smt_leaf_key,7,0,
+selfxyz_self,4608d74403f2276a578b0609a078d5c38393821b,2025-01-15,add documentation about prove circuit,1,0,
+selfxyz_self,a9d82f552cb0df33e92d3496a982148b4083e8db,2025-01-15,add nat spec to rsa related circom files,3,1,spec
+selfxyz_self,0b14455f930fff506b8f0f9983d7e30dee740209,2025-01-15,clean signature verifier,1,0,
+selfxyz_self,0876e927974cfba6fcbb429f8957da5ab67078b9,2025-01-15,delete unused if statement,1,0,
+selfxyz_self,9d5137166881d735e39692191d3aa7604391707c,2025-01-15,delete get padding for old impl,2,1,padding
+selfxyz_self,5fdb2ab4bd16d805213d42d433b66df2f5d3d8d6,2025-01-14,moved @zk-kit and poseidon dependencies to node_modules - refacto/clean smt.circom,16,0,
+selfxyz_self,d3cb1706f6822afe088dd26cd66ed0a431b24ce3,2025-01-15,update comments,2,1,date
+selfxyz_self,25db59fb1935b1292996059715d383e8a80888f2,2025-01-14,remove unused,3,0,
+selfxyz_self,a3aabfb39260cfb6c3b8ca712ea9666771ba6b16,2025-01-11,fix rsapss-sha384,3,0,
+selfxyz_self,f704986922c0ab21910c8e4d95937d402195c14c,2025-01-11,fixed all rsa prove instances,4,0,
+selfxyz_self,27a0be44dbbbf5a9b82bb3543cff0418163ed22f,2025-01-10,add tests for rsapss primitives,3,0,
+selfxyz_self,b85c57b614195e99a95efb4fe35ba139b83bfaa4,2025-01-11,fix instances,3,0,
+selfxyz_self,5485c5cd97966f9cde85dcb5fda10c839c75f706,2025-01-11,add missing instances,9,0,
+selfxyz_self,4ab40389c9fa58dc1af0b06c6e80a5ff6006b984,2025-01-10,rename prove for register -  refactor,2,0,
+selfxyz_self,59d21a99a813d5ce1f57a57c04e83dd8fe4f0d9c,2025-01-10,fix: big int func,1,0,
+selfxyz_self,be0fe25b7d74178ba53b9e7bc64e8122e0d1d78a,2025-01-10,feat: update circom-dl,15,1,date
+selfxyz_self,4264cd0f7412f08353f3d494c12943999bcd023a,2025-01-10,fix: big int func,1,0,
+selfxyz_self,b42fed8aef9f3acaecf46b2151e4b996b801c479,2025-01-10,feat: update circom-dl,15,1,date
+selfxyz_self,fb8af3da0a7b18ddfea72a89c6f994195e4cd456,2025-01-09,rename prove for register -  refactor,40,0,
+selfxyz_self,ec2ca21a50e6ab0121e07c6fb3e60e92a17e8804,2025-01-08,feat: switch to using sha for nullifier,2,0,
+selfxyz_self,03d7f3f3363178d03ac022107c3df5908093e88a,2025-01-08,create a nullifier based on dg1 and signed attributes,1,1,attribute;dg1
+selfxyz_self,cbd1446b2fd6d3f28292a71c062cf6121de5ff17,2025-01-07,fix rsapss 4096 bits,3,0,
+selfxyz_self,087972ec28579de6cd42b4afbe30d736564f3217,2025-01-07,chore: rm brainpoolP512,1,0,
+selfxyz_self,17240f5d9fc4ce330a8d3a92afa516b30d751ad0,2025-01-07,fix: working tests,28,0,
+selfxyz_self,80caa3223ce7bc9838af8674b8fa671e79c0e40a,2025-01-06,feat: support sha512 brainpoolP512r1,6,0,
+selfxyz_self,b2988ac84af446811c7be1aaf8b5af5c8cf36f21,2025-01-06,update eContentMaxPaddedLen,1,1,date
+selfxyz_self,8b0d06aa49a5e909e7934f31324f7c868d9fd509,2025-01-06,update signedAttr and eContent max size,6,1,date
+selfxyz_self,6548ac795cfdab366bd697b6316ac5d34415b086,2025-01-05,update instances,3,1,date
+selfxyz_self,f8dda528c988ea042fe93980398267d4b68739a8,2025-01-05,bring back hashAlgorithm and fix dsc tests,3,0,
+selfxyz_self,824d174a730237d700983f2b7cffc1506948e373,2025-01-05,fixed except for 4096 bits,8,0,
+selfxyz_self,478b3d604e763917e53de1ca4dd874fb814cfdb3,2025-01-03,implement multi-hash circuits for passport verification,13,0,
+selfxyz_self,c9d56364a0a969593fb5706479f386c3b6abcaea,2025-01-03,fix: sha384 and sha512,7,0,
+selfxyz_self,164baf46c21d7dd9e8b9ee79c518ba5bedbe4bbc,2024-12-30,feat: support sha256 brainpoolP224r1,4,0,
+selfxyz_self,12184bc653346a6575769fe3111580c3d9bd4a59,2024-12-30,feat: support sha1 brainpool224r1,7,0,
+selfxyz_self,0918928cf0aa84b8a80ebd175d2d6ae7d40ec625,2024-12-28,move imports to @zk-email and circomlib,63,0,
+selfxyz_self,9504103a7bdfa09efd596483bc4319e36645963b,2024-12-28,feat: support sha512 brainpoolP384r1,4,0,
+selfxyz_self,6e4a72f90d34d503471fc7895728d8304b46fe54,2024-12-28,feat: support sha512 brainpoolP256r1,7,0,
+selfxyz_self,b71b6113ce32472b7fddfaa306970689be8aafe8,2024-12-28,feat: support sha384 brainpool256r1,4,0,
+selfxyz_self,a133cb42350cfe9baed1bb1184ccf29d7b4bf5d9,2024-12-28,feat: add sha256 secp384r1 support,4,0,
+selfxyz_self,e052e8a1ea47879949326e588da33cfe1dcf1c17,2024-12-28,fix: brainpool384 curve params,1,0,
+selfxyz_self,5e90bd988a8dadbb0e8fdb2a9400201f89383ac5,2024-12-28,fix: helper utils,3,0,
+selfxyz_self,62528b178a3ea903aecd8950204c6fdcbf9e4705,2024-12-28,delete unused file,1,0,
+selfxyz_self,ea6c8d468390ca064cbca313a45a8087858a843d,2024-12-28,pass tests,3,0,
+selfxyz_self,af73e359f2440a7fbc167a848a12e644a6496cc1,2024-12-28,merge zkemail,2,0,
+selfxyz_self,d3f7cb4c5dfd49d2362d83d581b1026414996050,2024-12-27,merge zkemail branch,5,0,
+selfxyz_self,3135a407ccbc44525f151de8a855d3aeec3669e5,2024-12-27,feat: working 384 bit curves,15,0,
+selfxyz_self,d358050571ed4a203b280456c830c58d06da6671,2024-12-27,delete FpPow3Mod in 65537,1,0,
+selfxyz_self,ebb2e53c05b41adb47187bb2bc8fe6ad49e7f8fe,2024-12-27,return dummy,2,0,
+selfxyz_self,114ce74c405f96c58b911163a7ac82caf8c1322d,2024-12-27,delete unused val,2,0,
+selfxyz_self,459311d2019a644f31f8cf10b6e514a3df31a6ab,2024-12-27,use zkemail for short rsa and circom-dl for long rsa,17,0,
+selfxyz_self,f79a14af9d5ab63d9490061d850893fe0d858279,2024-12-18,remove dummy inputs,46,0,
+selfxyz_self,d2cf031e95f40f8b8632bd275ccdcb92f5bc046b,2024-12-18,"add get_description_tree.sh, rename bitGates",7,0,
+selfxyz_self,0fa17615a2d9cf13332d98858edd1c9494c10cab,2024-12-16,clean openpassport_dsc.circom,1,0,
+selfxyz_self,f6ce4bcd565ca7ee6e9f6d64d81086995a59a114,2024-12-16,remove dummy from dsc circuit inputs and remove uncessary logs,1,0,
+selfxyz_self,065374afd0b2361555f7dc04c5b7dd115e3a7c7c,2024-12-16,"uncomment tests, clean code and remove dummy from circuit inputs",1,0,
+selfxyz_self,57d094dcc5a5854d6d2fbd26b04b776e69ab4870,2024-12-16,chore: change n and k params for ecdsa,6,0,
+selfxyz_self,bb25ddb1fe264730446034958c6aeb8de53b3e5f,2024-12-16,feat: working secp256r1 verifier,1,0,
+selfxyz_self,c8504f744929808229bbb9faa5da2355a21f9b5a,2024-12-16,fix dir structure,6,0,
+selfxyz_self,97155f6534f159c812d530008163173951693d92,2024-12-16,fix rsa test,3,0,
+selfxyz_self,b6b71ab4e240eb038b0eb6f8f72a484cb5439f05,2024-12-16,fix prove circuits,6,0,
+selfxyz_self,ddd89e4e8e1e1d273057a3a5c3cabdd8eee5d265,2024-12-15,"use n,k=64 for dsc, use new parsing library to build csca merkle tree",2,1,merkl
+selfxyz_self,f86e709a334a096b2f8b1d8ffc5fe36680978dd4,2024-12-15,clean openpassportVerifier,1,0,
+selfxyz_self,14583350157ede20d26240e28e97eef5ceaa946c,2024-12-15,move rsapss to circomlib/signature,4,0,
+selfxyz_self,5798121a575a9b2ef48bc4614c82e0624148bea0,2024-12-15,move shaBytesDynamic to circomlib repo,10,0,
+selfxyz_self,eb0f909f0b633013fb088786b965100e06424b9e,2024-12-16,add rsapss-sha256-3-3072,1,0,
+selfxyz_self,2257e00ff9ffd5389ff614170f347e5f9be25034,2024-12-16,add rsapsss-sha256-3-4096,1,0,
+selfxyz_self,f8fed7470b90a94558cab98cfde3f350e779bde5,2024-12-16,add rsapss-sha256-65537-3072,1,0,
+selfxyz_self,86686bc9c384d260b806a9e18503d6640e5344d3,2024-12-16,add rsapss-sha256-65537,5,0,
+selfxyz_self,382578d09ad82e6806cb49547e73bdbaf9fe35df,2024-12-15,move sha256 to sha256_temp,14,0,
+selfxyz_self,75c5cd879cb0fa6bae6d57d4372135d9f6624844,2024-12-15,remove circuits/utils/other repo,6,0,
+selfxyz_self,7edb51121f4427554702ceacf7489d1b40622a51,2024-12-15,add splitSignalsToWords,1,0,
+selfxyz_self,74e1ac3b102ef005ae914504ac55872228512897,2024-12-15,add sha256Bytes.circom,1,0,
+selfxyz_self,08e6f68f776c8c682d201ce640fe8bab813c9e55,2024-12-15,add sha256,14,0,
+selfxyz_self,f06d6bb253ff0b4d713039bdd1392cb7a2dd0eff,2024-12-15,sha1: fix import,1,0,
+selfxyz_self,b2cded46136f52ecc1aa469e99b1574b3c4b6de1,2024-12-15,fix vc_and_disclose.circom,2,0,
+selfxyz_self,78b1b75427ef646b0831ac48febcf871b21c861b,2024-12-15,refactor disclose circuits,4,0,
+selfxyz_self,1d60790ff4bdbc6137524619007b94e9da9ef94f,2024-12-15,add ecdsa.circom,1,0,
+selfxyz_self,32876e8c879fd54802c9e72c4f7514dd7fdad2d0,2024-12-15,add sha1,3,0,
+selfxyz_self,e9867588ce36d0b39c81f876bd77766f40b029b1,2024-12-15,Remove unused FormatECDSAInputs template from circom utils,1,1,format;template
+selfxyz_self,bd701f9d6397f381bcf58505a5126fd8d91e91c5,2024-12-15,refactored circomlib repo,16,0,
+selfxyz_self,655882fded1391f4ea9b522a5682ad47a4b312b1,2024-12-15,fix ofac tests and move ofac to utils/passport/ofac repo,4,0,
+selfxyz_self,222084acc140e8d1c549662a96189769fd48d9c0,2024-12-15,import mux1.circom from circomlib,2,0,
+selfxyz_self,a7f789c762bf8f451780fcbfaa5db51cef89c9be,2024-12-15,uncomment smt check,1,0,
+selfxyz_self,e8f5e5cd622b586682a3f2d11a1302bb79da7b60,2024-12-15,import comparators and bitify from circomlib,2,0,
+selfxyz_self,99deb1ecc42133e855cef8f6eeb11d57680b4a91,2024-12-15,remove dummy from other codes,1,0,
+selfxyz_self,5a989747556eca64641335261c6f635c28f23b63,2024-12-15,remove circomlib from test code,1,0,
+selfxyz_self,7b977022f6c8dd7650b8ff3bd32920da457753ee,2024-12-15,fix for circom-dl,5,0,
+selfxyz_self,85ad6bdd0af917ddb00d3e1bb4f0cf83647c3c5b,2024-12-15,update import from secp256r1Verifier to local circomlib,1,1,date
+selfxyz_self,e88e52804cdb8ef062034647f016e87ab2b438b8,2024-12-15,import circomlib-dl locally - fix import issues,66,0,
+selfxyz_self,2c838843ed8de1674b3597a86e16d2e1cd8d0bc8,2024-12-14,feat: replace circomlib with circom-dl,105,0,
+selfxyz_self,a73e7ef512f5b03b9af4dfd7d9004904f5715766,2024-12-13,lint,1,0,
+selfxyz_self,68b76ed6160a6f2e23df264b06fa25781e05142a,2024-12-12,add 4096 bits circuits,2,0,
+selfxyz_self,fd1c288944b566b242eeb00b8df5667979793da6,2024-12-12,apply rarimo padding,3,1,padding
+selfxyz_self,cc6c8d190d8173bcc6cb51c032f6e71e35bfb992,2024-12-11,fix padding,4,1,padding
+selfxyz_self,f0e70f53bddccb89b85d2da031d632deda7cbe64,2024-12-11,pass test,6,0,
+selfxyz_self,5dd534472978567227dd3a95b107ce3214640a11,2024-12-10,add only rsa test,1,0,
+selfxyz_self,163128d1398f10c96afa889c8c5b9a0bff43bf59,2024-12-09,delete old rsa impl,3,0,
+selfxyz_self,6f488c882619ce3b5de10fadf0d680ec2dba413d,2024-12-09,optimized with Karatsuba algorithm,12,0,
+selfxyz_self,c2f329a68fbd61e9d67ae1a048379e97a4ac0095,2024-12-09,add optimized functions,12,0,
+selfxyz_self,1c8d11159b6f47f72286174a3d74edc6fef1ed9e,2024-12-02,"add sha384, sha512 static and dynamic circuits",8,0,
+selfxyz_self,d0090d078c7afa9e04dc3e435810799f0997f892,2024-11-29,modify other files for new signature data types,10,0,
+selfxyz_self,6ca6269c9d2d902cb42cd5355fd93fe121fbb235,2024-11-28,delete commentout,1,0,
+selfxyz_self,ba498f6e44e2809d050da3dd5d8c960256e0d9ae,2024-11-28,delete unused circuits,2,0,
+selfxyz_self,a1838823b190709b93191fb20590b41dd6a50ff8,2024-11-28,integrate to existed circuits,15,0,
+selfxyz_self,7049529e465684e35571830e59a873057f740a66,2024-11-28,add general and each circuits,9,0,
+selfxyz_self,da8fb06c6476bb1407b04a4a810292003fce7d35,2024-10-31,add brainpool circuits,26,0,
+selfxyz_self,da752c096aa41c5675a2f94b1e78566aa93d335b,2024-10-16,add ofac and forbidden countries list check in vc_and_disclose.circom,1,0,
+selfxyz_self,1c39dd2186f547594842a95202b4fbc92b103746,2024-10-11,set merkle_root as public input,3,1,merkl
+selfxyz_self,bfb0a42b4b8b9a10a8c5ef936340f3630881b924,2024-10-08,delete all dsc 2048,3,0,
+selfxyz_self,a85c75ac940b721a64bcf28c5a8e8416c5f10d16,2024-10-03,improve selector management and update proveCountryIsNotInList,7,1,date;selector
+selfxyz_self,81f7b0bf79652be110b9259932cad85d76ed0554,2024-10-03,add new proveCountryIsNotInlist circuit and add it to prove,7,0,
+selfxyz_self,36028da35c4a05b7b167a1cb18a55bf2f749537d,2024-10-02,add ofac name check to prove circuit,1,0,
+selfxyz_self,38983ca2e2c6b798175a1ceca3b97bc5e34a840a,2024-10-02,update ofacVerification for ofacCheckResult,3,1,date
+selfxyz_self,ba4e99461f8a35297b76855cd3c0ebc7a131ce62,2024-10-02,update smt check to return 0 instead of creating a constraint,4,1,date
+selfxyz_self,3a6c68a2123c5430a7ab9a54330eecb53068b745,2024-10-02,refactor ofac and sanctionCountry circuits,6,0,
+selfxyz_self,8c40f7efd187f9e77401eda28b7aa60e21b278e8,2024-09-30,fix merge,4,0,
+selfxyz_self,b9e5da219bdf83729e9c64184dcba07299eb9c1e,2024-09-27,implement new dsc circuits and tests,5,0,
+selfxyz_self,6e0035059dbcb74ca0748fd5e1e68a374cdcb0e7,2024-09-25,update circuits,6,1,date
+selfxyz_self,35a697bfc6fd5d4adc03eee34411b55638211b3a,2024-09-23,add curve to ecdsa circuits name,2,0,
+selfxyz_self,0b673470dd45f5772ea5c55c4e6d816066941c28,2024-09-23,assert selector_older_than is == 1 | 0,1,1,selector
+selfxyz_self,d6cfa175134efb259925f0b7fb27138c7ac4b09e,2024-09-20,optimize rsapss signature verification for 65537 exponent,3,0,
+selfxyz_self,c6aaa1beca018d3c63f388dd16a0c81afc9c1216,2024-09-20,update sha1 constants size,2,1,date
+selfxyz_self,33acc291ea03102dcdfb3f7490d605dfc85c8446,2024-09-20,update eContent/signedAttributes maxLenght,5,1,attribute;date
+selfxyz_self,69e44bde1085b9677d25dbeeb8e77b6e012320f8,2024-09-20,add 7 bytes of padding before each DG hash,1,1,padding
+selfxyz_self,bd41e578eb3e2479065110331c3f7c163971b33b,2024-09-20,uplgrade circom compiler version to 2.1.9,58,1,version
+selfxyz_self,a79a46d9ffb276bec1c29a12f04b17862965bf69,2024-09-20,implement formatInput() in generateInputs,1,1,format
+selfxyz_self,6e12d57ae549bb6c165eb3466b52558e1a9e289f,2024-09-20,force git to rename 2,2,0,
+selfxyz_self,a9f0322aa07cdcabddc15890309bd3469ab15e0e,2024-09-20,force git to rename,3,0,
+selfxyz_self,a26e80649a702fb70c5fa5b9cc8371dbf1217709,2024-09-20,delete register circuits,6,0,
+selfxyz_self,715eee4f05ff4899594e3ad34c4d1c2908149df9,2024-09-20,update prove into register and/or disclose circuit,1,1,date
+selfxyz_self,3404f8b9083f57fcc38afacd5b58d99585cb648e,2024-09-20,update register circuit,1,1,date
+selfxyz_self,0d988d22a229e2011dabb3ceeef91824f67a0e22,2024-09-20,use VarShiftLeft instead of SelectSubArray,1,0,
+selfxyz_self,aad89dcd034e234d9ae6bccd35d23194329ca207,2024-09-20,fix import issue,1,0,
+selfxyz_self,11a2bc835631ba07dfed6bbd68580d1e224e637b,2024-09-20,refactor dsc circuits,8,0,
+selfxyz_self,b7f292e5b444ec633ce9d01d54365646e39521ee,2024-09-19,fix import issues,1,0,
+selfxyz_self,a239169f80817a4689942f2beea55688f32cc0ca,2024-09-19,"split bitmap into selector_dg1 and selector_older_than, fix nullifier generation in prove circuits",11,1,dg1;selector
+selfxyz_self,07a5b09426a9cd738f0822318a56bc5c8bd30ad6,2024-09-19,clean circuits repo,17,0,
+selfxyz_self,9c3d497f5a7fba5462e7b51c7a46b16f9de14420,2024-09-19,remove passport_verifier circuits,5,0,
+selfxyz_self,e39925ca5d91ca2173a189bb110cbb0f3286e3d3,2024-09-19,switch econtent for eContent,3,0,
+selfxyz_self,ae6b08956a6db71a6c18e02d959c82c91fc4a2ed,2024-09-19,add scope to public inputs,6,0,
+selfxyz_self,67f124b6fba6adaa0a087a79cd5a8b699b6995bb,2024-09-18,fix ofac tests,4,0,
+selfxyz_self,eb465057a4a2b6c76d8e0d3e571d2e729067ad5a,2024-09-18,"pad dg2_hash to length 64, fix commitment generation",6,1,dg2;length
+selfxyz_self,4deab7103beab3788a411e6ffe80f923401d9e64,2024-09-18,adapt disclose to new circuits,4,0,
+selfxyz_self,f9921430699d3a10d3d5c815dcf65b28bcd2cc57,2024-09-18,add dg2 hash verification,3,1,dg2
+selfxyz_self,445d167944c50cb647a959874c58cb528e7ecbf8,2024-09-18,update prove circuits,10,1,date
+selfxyz_self,07acb0807c2e408b6df894b930f325d5f4c2e290,2024-09-18,adapt secp256r1Verifier for sha1 circuits,1,0,
+selfxyz_self,db06db522a9213341020ccda707d6e3517c8010f,2024-09-18,add register ecdsa_sha1,1,0,
+selfxyz_self,896eda92d2ec615f2b0bc155e6f30be1f6a5ab9f,2024-09-18,implement custom MAX_PADDED_ECONTENT_LEN and MAX_PADDED_SIGNED_ATTR_LEN for each sigalg,4,0,
+selfxyz_self,dc000c3bc2d8cbbe867b200ada954dcca1d756e9,2024-09-17,remove zkemail imports,13,0,
+selfxyz_self,f3d85c9595788b0a3045ff35f17bc53276a62b80,2024-09-17,add bigInt/bytes/array/functions templates,8,1,template
+selfxyz_self,f488265080b47a92ac4f06155c123a48b92c4bab,2024-09-17,update functions and template names with _ecdsa ending,5,1,date;template
+selfxyz_self,9883afc1c44350f5642601da345feb494595262e,2024-09-17,move passport date templates,3,1,date;template
+selfxyz_self,272dea53203f98401bc10f78f8b25c3ba9d3f70b,2024-09-17,add rsa-pss register circuit,1,0,
+selfxyz_self,081bc04689c34be5dcaf3f9072e2d13fb3c96f50,2024-09-17,update MAX_PADDED_SIGNED_ATTR_LEN,3,1,date
+selfxyz_self,efcf097a40ea4bf23a436769468d720f3a507524,2024-09-17,implement signature verification,8,0,
+selfxyz_self,8750c268f0c7c12d2395acaa7b42347f61f080d2,2024-09-17,implement sha1 in shaBytes,4,0,
+selfxyz_self,865bfe0a72bdc51dc86c511188a73a11313cb5ee,2024-09-17,remove compute_pubkey_leaf.circom,1,0,
+selfxyz_self,6082ae552b87a679e896260bb51c3db787f23204,2024-09-16,add rsa_sha1 to new register circuits,1,0,
+selfxyz_self,2b1071ab8c3d8c72131882999d65cd753445f36b,2024-09-16,implement new features in openpassport_register,1,0,
+selfxyz_self,4850be941cc637df78e2be8536159514e9ea55db,2024-09-16,generic passportVerifier - dg1 check,1,1,dg1
+selfxyz_self,d9156971f36ed69f7ec4550bb2d3194063ab7269,2024-09-16,implement generic shaBytes static functions,3,0,
+selfxyz_self,23515d1e7b662f6faf619bc7c8faba24944af95e,2024-09-16,add sha1 and rename constants,8,0,
+selfxyz_self,22c92485d1f3b991a8756f55b22c167de3a64e75,2024-09-16,implement new leaf hashing functions in circuits,3,0,
+selfxyz_self,4702d3cde38379430446cf85a46e2653b854ae69,2024-09-16,rename LeafHashing functions,1,0,
+selfxyz_self,ce48d1d96aca782b0a64228b627dbc43b0f39e10,2024-09-16,"refactor openpassport register circuits templates, correction of variable names eContent and signAttr",12,1,template
+selfxyz_self,6e80cc6f8c0e8d3e9fb4f3f339778eb7ff7996b8,2024-09-16,delete old LeafHasher templates,1,1,template
+selfxyz_self,a121a78e63d11cc929b4357aa76b027fc94e2f11,2024-09-14,add signatureAlgorithm.circom,1,0,
+selfxyz_self,a18d969afd0f247f178b74cfe0d9aa6d2167660c,2024-09-14,fix import in register circuits,5,0,
+selfxyz_self,64159c898c9cf8d34e14649e966c56db4be8a8b7,2024-09-14,force leafHasherLight.circom not have no first letter in capital 2,1,0,
+selfxyz_self,b58e9111984b99f0c05a7efdbac11e7e0d8bd2da,2024-09-14,force leafHasherLight to have to first letter in capital,1,0,
+selfxyz_self,f3c904e0fb9232d3228838c5efb2b4d6b2c93be0,2024-09-14,add sigAlg in csca leaf,3,0,
+selfxyz_self,7383fd0f201d86ce768ce1e1b62870e8f717a933,2024-09-14,"implement new leaf hasher, add special leafhashECDSA in circuits",6,1,spec
+selfxyz_self,cad4f370884b4409271210ce108c652664560f69,2024-09-13,implement new rsapss template,1,1,template
+selfxyz_self,128cab0f70dee1984135cfc411647fe5291b7393,2024-09-13,fix rsapss when n*k != modulus_length,1,1,length
+selfxyz_self,66a5884cb3eb74de9513accbcf0f36d625ff950b,2024-09-13,add SplitSignalsToWordsUnsafe,1,0,
+selfxyz_self,6aa414e3239323fc3d6245a1da1120fa8f7d3f59,2024-09-13,add rsapss repo,4,0,
+selfxyz_self,d29726762d4c94476490fa86c3aca3c2a890d575,2024-09-13,add sha2 repo to circuits/utils,24,0,
+selfxyz_self,01a21866c871c0eca4b26c6ac009bc73b241f9d9,2024-09-13,remove nested array from ecdsa circuit inputs - they are not supported by swift bindings,2,0,
+selfxyz_self,0c0ea4bf523c6f8c8b8b341036c8253727d4cdb5,2024-09-12,change from LeafHasher to LeafHasherLight,9,0,
+selfxyz_self,6b8182d68bfbf42aec957effad757f63853b30cf,2024-09-12,add leafHasherLight and improve leafHasher,2,0,
+selfxyz_self,9477557fa82b199900a798c5be7f4c4b515ceb38,2024-09-09,import n_dsc and k_dsc from constants,2,0,
+selfxyz_self,e94af7e2ca3f2134f8f0fa9da6b88823c37a16a5,2024-08-27,fix circuits name,2,0,
+selfxyz_self,f4d1e73386ca5620cfd88506c8abf8f47ed77a9f,2024-08-21,add scope in public inputs,3,0,
+selfxyz_self,e98937cfd307c5c95b77e2ef3990b9843b795574,2024-08-20,clean register ecdsa tests,2,0,
+selfxyz_self,d0d95e5b31cf42dc19797f606cc9491acc228919,2024-08-20,add rsapss,1,0,
+selfxyz_self,e31a9589a429cbbc3f43925966c5b19ac60fb875,2024-08-20,update n and k,2,1,date
+selfxyz_self,1556401214e1db9227db305237890528b54537a9,2024-08-20,clean prove circuits and add rsa sha1,2,0,
+selfxyz_self,f26b5a0c06095dfd7bb7a2231bb7306f1b0cc408,2024-08-20,refactor ecdsa verifier,4,0,
+selfxyz_self,fb768b5eeb611acdce796ecf925d4574031e5aa4,2024-08-20,remove unused imports from circuits,5,0,
+selfxyz_self,88a419b55b58f118e1ee3013c159da0d74ea5884,2024-08-20,factor nullifier out of disclose.circom,3,0,
+selfxyz_self,c5321cb7356bc43fd0c4796e807caba831db367f,2024-08-19,cosmetic changes,17,0,
+selfxyz_self,95f1fba784ab3f94d2ad4abaa2dbac0e8390d3bc,2024-08-19,implement prove new circuit,1,0,
+selfxyz_self,9ed878bfb0b00f50cd07f9c1f1b637c0e7f73b40,2024-08-19,delete calidatePassport.circom,1,1,date
+selfxyz_self,2b5724e7b41d7cddeae0989170662bea53d01bd6,2024-08-19,refactor disclose circuits,3,0,
+selfxyz_self,5da4f78e203f2991cc4db4bfa44c1541c698442a,2024-08-19,refactor verifier repo and rename econtent var,10,0,
+selfxyz_self,732127f77e5b159f208da128c470b691f27d9022,2024-08-18,fix nullifier generation in ecdsa register circuits,2,0,
+selfxyz_self,9fa41966414a0681e25c4bea4c1fb00cfc23bb56,2024-08-18,rename ofac circuits,3,0,
+selfxyz_self,03fed2c13f613f55f4cb559eb1f6146c8aebd857,2024-08-17,rename circuits,16,0,
+selfxyz_self,ea23b3323249840ac5b831848c8809d0fc5102ec,2024-08-11,country zk-verification feature in pop,2,0,
+selfxyz_self,760b34d58576f4f186aba3355e6fd72b2386f5c5,2024-08-08,remove common components,4,0,
+selfxyz_self,096bad129d226189634f6ff3c4ed9973336a18ae,2024-08-05,Update circuits to calculate path internally,4,1,date
+selfxyz_self,da829354bfbdfb09dae73686f466da71bedb573e,2024-08-03,fix few details and typos,4,0,
+selfxyz_self,991c26c756fbb2288326c41a34a039c2d1c601ed,2024-07-30,feat: ecdsa-with-sha256 register and verifier circuit,2,0,
+selfxyz_self,33fa8c7bf1bc5f65f3479d6449b6022c0b3e82d7,2024-07-28,feat: register circuits tests,2,0,
+selfxyz_self,8c4fd01c47afa5284d8215b09b81a4973bd904bd,2024-07-28,feat: register circuit inputs,2,0,
+selfxyz_self,8391df73c10ec83547763d423587ef01ab3efc06,2024-07-28,feat: sha1 with ecdsa verifier,1,0,
+selfxyz_self,48c45ef9e01f98f7815171cccb4cbfd697846b53,2024-07-28,add tests for edge cases,4,0,
+selfxyz_self,db98b2f0828e9f39414a44e213e113d346b1ccd1,2024-07-26,refactor circuit names,6,0,
+selfxyz_self,3d4f30efcabcfe99b11bba8c9f6a16b69193282d,2024-07-26,fix nullifier generation and implement leaf hasher in register circuits,2,0,
+selfxyz_self,6ef165c4b7ae9ce6596cccbc055c01cc0d9dcad2,2024-07-26,add assertion in splitSignalsToWords,1,0,
+selfxyz_self,2d40b64e41d170618c50689e8881cd87d6b4d774,2024-07-26,add more edge cases tests,2,0,
+selfxyz_self,2b236b9ab51cdc2e6b474535a956685f663bb206,2024-07-23,cleanup,5,0,
+selfxyz_self,dd3c494f1acc1fa709c9d561334584c8166d2463,2024-07-23,COMPLETE REFACTORING OF CIRCUITS,4,0,
+selfxyz_self,8ac7f8a31f079e5d14fb460fe529f786fd76095b,2024-07-21,export and import for smt's,1,0,
+selfxyz_self,30f7cdda8ed5d1eafb26bf0e53c4432148058c1e,2024-07-20,fix: imports & ecdsa verify,10,0,
+selfxyz_self,402fd44711a865005ddb0d60035315a62d4ccf74,2024-07-20,fix: duplicate func,10,0,
+selfxyz_self,380a7e2e121ff5e8d575fbbcc62a9b72eec4cbcf,2024-07-19,bug: imports in verifier,8,0,
+selfxyz_self,d5f571ca50c284efe2ced0190a060cd448705334,2024-07-18,code enhacements and etc.,1,0,
+selfxyz_self,282e8ed86cb76c72efe6689dbac6d41735195622,2024-07-18,feat: add p256 utils,9,0,
+selfxyz_self,464f6d21cebe5bebf1b8ea36d92e90db8f21a4dc,2024-07-14,"refactor circuits repo, clean circuits tests, implement new certificates scripts, fix all tests from circuits repo",4,0,
+selfxyz_self,f99adb356bb934258f9e39315f1769106ddb9292,2024-07-14,"refactor circuits repo, add sha1 and rsapss dsc verification in circuits",12,0,
+selfxyz_self,140fd4b1b644c938eac42fec25cd37ba0cb0903d,2024-07-12,Add validation and refactoring,3,0,
+selfxyz_self,23fb4504513059786b96e4d3956e6cb24f59a62e,2024-07-05,neat tricks in circuits,2,0,
+selfxyz_self,d4559ab227bd2e1e8902c68b6c0195251abd625a,2024-07-01,use isEqual,1,0,
+selfxyz_self,0ac3fa88df1bf8f5cc9d7c7abf0cce167e9a5fc1,2024-06-29,merge with dev,13,0,
+selfxyz_self,7825719947ae30a9ad5581a863ae64429d7d3b11,2024-06-30,"fix circuit, testsPassed",1,0,
+selfxyz_self,560a1d734b51809c0eb1a41746996fdae78eb48a,2024-06-28,fix circuit,1,0,
+selfxyz_self,96525622b69cfad9042459d7e00e8d14548f6010,2024-06-27,write circuits and tests,1,0,
+selfxyz_self,1fd8720b9f9b4ace2083424f20880674fbae8f35,2024-06-24,update dsc.circom,1,1,date
+selfxyz_self,b99d193085a2903ca9f65e6e2fbf0846399c307c,2024-06-22,split the set-up in two proofs,3,0,
+selfxyz_self,0e053c6ec27270871ce17e7826fd814915662cba,2024-06-22,fix splitSignalsToWords circuit,1,0,
+selfxyz_self,059626cade4ad1666822fa03b352597751d2ddc2,2024-06-22,rsassapss: add verifier & register circuits,3,0,
+selfxyz_self,b4fbe95885aaac81bc2b881dc945436d961bb64a,2024-06-22,optimize,1,0,
+selfxyz_self,23e785611b9750481ad3f364be7fd917565963f2,2024-06-22,Add RsassaPss verification circuit,1,0,
+selfxyz_self,3d5ef7063fdf20264b82840b74fac8ec97ff4ca7,2024-06-22,FIX: mgf1,1,0,
+selfxyz_self,07e8d1348d341ef341fe6e8299ace6dd35249528,2024-06-20,implement merkle tree check on csca modulus,1,1,merkl
+selfxyz_self,5a773a4db3da4100805cf97441f1b0c517e6fae9,2024-06-20,"refactor some code, generate dsc verification inputs in app, update dsc.circom and tests",2,1,date
+selfxyz_self,44757e14f167f0c803b16fae8b1f2e1fb80ee2ac,2024-06-19,fix disclose circuit imports,1,0,
+selfxyz_self,395fe41f76e9b51edfcd34c3cd4535f4e520cb09,2024-06-18,fix n and k in sha256 circuit,1,0,
+selfxyz_self,3c14c23c48aab124f5bd3beace21f501934089ee,2024-06-18,add dg1_hash_offset to sha1 circuit,4,1,dg1;offset
+selfxyz_self,69f792d4f6a349eaea7ef5d1afaba8534a6d36c8,2024-06-18,rename dg1HashOffset to dg1_hash_offset,2,1,dg1;offset
+selfxyz_self,fa5d0e5eae041df1321619263e1152f33ec5ff65,2024-06-18,remove logs,1,0,
+selfxyz_self,ea36c775f14dcfbf923271617bd9c1db5016da67,2024-06-18,fix pkcs#1 padding in rsa for sha1,2,1,padding
+selfxyz_self,5b37ef8851f4e235fcd4296f12ba2c33c27a79c8,2024-06-18,WIP - SHA1WithRSA,4,0,
+selfxyz_self,a6b32c37a0d4037080491b02809ffb98fec559ce,2024-06-18,comment splitBytesToWords circuit,2,0,
+selfxyz_self,4b94f54957560027c7156963135b0943c80083af,2024-06-17,adapt dsc.circom to support different dsc/csca key size,1,0,
+selfxyz_self,82da2c5e442eb20ccf9a3fd957f25a9f366111f5,2024-06-17,"create splitToWords circuit, use it to cast dsc_modulus at the right format before assertion",2,1,format
+selfxyz_self,557dca4370a7609d5e8c853a7900eeefe46cee29,2024-06-16,add dsc modulus check in dsc.circom,1,0,
+selfxyz_self,c0d77c57f6ba7cd06e5bb61cfcc83fc3d6be6581,2024-06-16,add dsc circuit and test,1,0,
+selfxyz_self,29b414a59356dd26d60bc2d4742c66c06a400b88,2024-06-12,remove logs,1,0,
+selfxyz_self,ce0f2ef82065c7ad6eadac473c033224d315cbe2,2024-06-11,fix pkcs#1 padding in rsa for sha1,2,1,padding
+selfxyz_self,2222b638f64a738dd507a695992084717b5e0e05,2024-06-10,add index selection for dg1Hash position in dataHashes,2,1,dg1;position
+selfxyz_self,03cb87d8923fbe65ea46e4029419b7fe9ad4d82b,2024-06-10,bump zk-email version,2,1,version
+selfxyz_self,1cf2324584c0e1166ebb064dc849c04479604b28,2024-06-09,constrain bitmap to be 0s or 1s,1,0,
+selfxyz_self,1c5613a9a80155f4a98e1bddd2f4cc0ef9901c25,2024-06-08,WIP - SHA1WithRSA,4,0,
+selfxyz_self,106015abcb8a55dcf16463180d9c0a53214e5f15,2024-05-30,MGF1: Add tests,1,0,
+selfxyz_self,6b9759bd0c9816381181ac8463d415f01c7ace82,2024-05-30,MGF1: Fix integer Division,1,0,
+selfxyz_self,137a9c7a0b831cf3a7f19beff2d9d7ee2f5b28a8,2024-05-29,MGF1: Add circuit,1,0,
+selfxyz_self,e7b714d13047a3b24fc090f527a1deedd37d5c1f,2024-05-14,few cleans in circuits,2,0,
+selfxyz_self,cda2b7552da479d6231105d1881ed4524913c474,2024-05-14,import binary-merkle-root.circom instead of copying it,3,1,merkl
+selfxyz_self,37211ebc0a041a17cc5509846c3f260a7a53ce52,2024-05-14,few changes on disclosure circuit and its tests,2,0,
+selfxyz_self,7401c92cadfed130063c5a8a8816b1eb49789188,2024-05-14,refactor registry circuits and tests,16,0,
+selfxyz_self,ee9e495ffb39dfbbb7c8eb0244b11dbb68abd6aa,2024-05-14,"update circuits inputs, clean",1,1,date
+selfxyz_self,aa304a8366fb440da67856c8d140a7eaba4cc1bd,2024-05-14,add Register.sol and tests,3,0,
+selfxyz_self,359a02e7151f5217ed64a902f94eccc1676069c9,2024-05-14,fix bad var names in merkle_tree_pubkey.circom,1,1,merkl
+selfxyz_self,b2fd046b0e6098f0a6a671cc7a7dd7d01577981d,2024-05-14,split main circuits,8,0,
+selfxyz_self,af6a770ec22d21467182250b84b486cf49d1e24e,2024-03-23,"merging dev, fixing bugs and new deployment",6,0,
+selfxyz_self,095c4c2fb1dac3751ad34e5c0d3c19599b216afe,2024-02-22,"factor generateCircuitInputs, convert jmrtd sig alg names to standard names",1,1,standard
+selfxyz_self,8a95e938f26cd739ce529bdd1011bf3053149497,2024-02-20,support for variable number of datagroups in circuit,3,0,
+selfxyz_self,ab19c3bc40cb6c96a74d1387dc849d05bb07f0f9,2024-02-12,comment in circuit,1,0,
+selfxyz_self,57cac9a3ee16aa59f63ed7397c4a680f5b491f71,2024-01-15,update circuit imports to @zk-email,9,1,date
+selfxyz_self,ec450fd2e93b16506597f807827598222e6b7a67,2024-01-03,merkle tree inclusion proof in /contract and /circuit,3,1,merkl
+selfxyz_self,4994b41addc81228f80e58d96b3d7962502debbc,2023-12-30,remove poseidon from circuit,1,0,
+selfxyz_self,b2cac03538785412445467a175387545c47fea5c,2023-11-25,factor passport verifier circuit,2,0,
+selfxyz_self,6f2339d9213c071c3509e84260b4947fdfe57a9b,2023-11-10,fix nullifier compilation bug,1,0,
+selfxyz_self,10f6e2b032d8a49e710335d5ba319c2357f696f9,2023-11-07,rework public inputs,7,0,
+selfxyz_self,431fba1b69c2b8ebc3f974ada14a0a0b97925517,2023-10-03,add circuits,6,0,
+zkpassport_circuits,54b77f9ed7025d06c32ac43a9438488206ad50b8,2026-11-16,feat: add revocation root for Android Play Integrity checks (#189),326,0,
+zkpassport_circuits,0d2fbebfdb82389cfc07347d6da4b9bc1ffec9d8,2026-11-16,"refactor: drop the reserved attested chip read methods (202, 203), which no circuit uses (#190)",1,0,
+zkpassport_circuits,2fe5f4112bc3b6a1c93510db76f7054297fb3003,2026-11-16,feat: add Aadhaar circuits (#187),15,1,credential;date;dg1;dg2;format;qr;slot;td3;uidai;v2
+zkpassport_circuits,939fd61b088184448c442e380178c100e938f548,2026-11-16,feat: add circuits for tier-2 verification (#182),215,1,credential;date;dg1;dg2;field;id card;layout;lds;mrz;offset;position;td1;template;version
+zkpassport_circuits,327d19eb7c63e43e2095ebe03fb3d0e6e03dc44f,2026-11-06,chore: Move to Noir 1.0.0 and bb 6.0.0 (#170),3,1,version
+zkpassport_circuits,11b5e04ce8d1a5d621f8add9abe421b87d3dc97a,2026-11-03,Bind SPKI wrapper lengths and reject non-minimal DER lengths (#184),4,1,encoding;length
+zkpassport_circuits,8c4f8d6a1496e0b7ea87f22f7c01fdfc464f4883,2026-10-20,feat: Expiry pivot consistency (#167),5,0,
+zkpassport_circuits,89746a51ab431d52ad33f9577a8bb5724d00456a,2026-10-20,feat: FaceMatch Android app-id structural parse (#166),2,1,position
+zkpassport_circuits,6a3b61305de5f6b76909791923d77256a4dc7bf1,2026-10-20,feat: Outer nullifier oprf_pk_hash binding (#169),10,0,
+zkpassport_circuits,838407baa771f72b8753fbd125a46198c796c02d,2026-10-20,feat: TBS-pubkey DER structural binding (#165),2,1,element;encoding;offset
+zkpassport_circuits,907f37744cdaa7995a1c4f57c832c39d5c9d232c,2026-10-20,Add read_der_length function (#164),2,1,length
+zkpassport_circuits,2aa52e0cf1339e778c606e0f19a28fe8ce390807,2026-09-15,feat: Add DG1 and country-list validation checks (#155),7,1,dg1;length;mrz;padding
+zkpassport_circuits,1a1836eb958b7d7bbb47fab060128757748dba6a,2026-08-06,feat: add NONE nullifier type (#152),13,1,claim;date;spec
+zkpassport_circuits,361360a037d617ee0f0ba31cbd9ba916943849a8,2026-08-05,"Revert ""feat: outer circuits accept scope-less disclosure subproofs (#151)"" (#153)",11,0,
+zkpassport_circuits,b6d26b1e86454e660afe7359681afc7f453ef6af,2026-08-03,feat: outer circuits accept scope-less disclosure subproofs (#151),11,0,
+zkpassport_circuits,d3a75acb8529e82c61be136a402553daec259257,2026-07-21,chore: v5 (#150),2,1,v2
+zkpassport_circuits,55fb0915e19455fa62415beb0356557a65721f40,2026-06-15,chore: bump ecdsa and rsa (#146),3,0,
+zkpassport_circuits,520345a192b0eb017bc5f2f04046fabf77ca6483,2026-06-12,fix: fix outer circuit constraints (#145),169,1,date
+zkpassport_circuits,6b2a940dab2d45d3c9994da02ffd23bd991e0004,2026-04-30,feat(utils): Use v1 registry format (#140),295,1,date;format
+zkpassport_circuits,58bea37b4fc9039ddc6a509f08525ce3b075ecdf,2026-04-28,feat: New certificate root format (#137),6,1,date;format
+zkpassport_circuits,1f5a9e14517dbc72634e5283192c7d4524acfdc0,2026-04-27,feat: add oprf to enable salted nullifier (#135),195,1,date;version
+zkpassport_circuits,a0338dadd9600e1df57f5b5717192bae4870b20d,2026-04-27,chore: Check country list end padding in inclusion circuit (#139),2,1,format;padding
+zkpassport_circuits,cfc19a9dfe470ae5223b6e3d7274863833f18ae2,2026-04-27,chore: Check RSA exponent in TBS (#138),122,0,
+zkpassport_circuits,fef4b9485a45bbb8238364e3366150c22e3726be,2026-04-16,chore: Update to Noir 1.0.0 beta 20 (#134),6,1,date;version
+zkpassport_circuits,fc2e3037c88dfb164fa087facffcfca8d44d7130,2026-04-14,chore: Increase max size of FaceMatch intermediate certificate tbs (#133),156,0,
+zkpassport_circuits,41fd4d67de9edd77ed8b6794ada8cd6e2718cdf9,2026-04-01,chore: Support Noir 1.0.0 beta 19 and Barretenberg 4.0.0 (#128),147,1,attribute;date;version
+zkpassport_circuits,47d43c630b1b7dfd86619ae39b5ff91c47019fad,2026-01-06,feat: Support new Google ECDSA P384 key attestation root public key (#126),325,1,version
+zkpassport_circuits,7a7a7a62b48f90baac3e91c6f1cdde1ade502eb1,2025-11-30,feat: Optimize packing of bytes (#124),1,0,
+zkpassport_circuits,5a1e852af69317a3d9858088157d989bdedaba76,2025-11-17,feat: Custom RSA PSS salt length (#123),555,1,date;length
+zkpassport_circuits,1832b343d7004f2c95c9cab0a983656e5c189faf,2025-11-04,chore: Flexible sanctions root (#119),3,1,version
+zkpassport_circuits,185d6b78d7ff866e0f619014eb8e7d25626e7809,2025-10-30,chore: Release 0.14.0 (#118),12,1,date
+zkpassport_circuits,3da57ee0fb3f65db0cba18bdcb33de48fc772f8b,2025-10-29,feat: Selective disclosure of commitments (#117),376,1,date;dg1
+zkpassport_circuits,2920b567be79e8798d73a883f6a1b235c72ef73b,2025-10-28,feat: Move expiry check to disclosure circuits (#116),373,1,date
+zkpassport_circuits,7ad26e05b52e177812645236026f1afcb98fa401,2025-10-28,chore: Encode committed inputs length directly into parameter commitments (#114),13,1,date;format;length
+zkpassport_circuits,5800f8be1be3b4a3a7b5b49ac3f1b3fb5f43b50f,2025-10-27,"chore: Extend sanctions lists to include UK, EU, and Swiss lists (#112)",8,1,date;dg1;merkl;mrz;spec
+zkpassport_circuits,ff030d98ab6cb2f4ab9d044ba75582905dc8fbcb,2025-10-26,feat: Add more combinations for Android FaceMatch circuits (#113),142,0,
+zkpassport_circuits,db5a63cabd4f62540bad00f8af547acb81d61348,2025-10-14,feat: Verify integrity token for FaceMatch on Android (#109),175,1,date
+zkpassport_circuits,09a20470213b87c3f656df627b0a0cecc1b86f3b,2025-10-10,chore: Update to Barretenberg 2.0.3 and Noir 1.0.0 beta 14 (#107),2,1,date
+zkpassport_circuits,42e0b5d341618060217139f2ca9ee2d6a4ee80f7,2025-10-04,feat: FaceMatch on Android (#105),179,1,date
+zkpassport_circuits,3e6ac0277625e8d5ecf2f426ffab7624d27e255b,2025-09-24,feat: Nullifier types (#101),43,1,date
+zkpassport_circuits,5943e08fdea2b3bddd49afc2b2df3b5f1bddd50c,2025-09-24,fix: Use little endian byte packing in dg2 hash normalize (#103),1,1,date;dg2;version
+zkpassport_circuits,065fdda82c95970135cdb5cfb90f4ea051daa0e8,2025-09-23,feat: Add FaceMatch (#102),10,1,date;version
+zkpassport_circuits,d4bcf85d374e5efc796f6967dc290658ff2cefdc,2025-09-22,feat: Commit to dg2 hash in data integrity check (#100),51,1,dg2;format
+zkpassport_circuits,d130d92e125f6cdb5a849c4884b2775566ffa64b,2025-09-15,chore: Add Noir tests (#97),646,1,date;field;format;iso;padding;standard
+zkpassport_circuits,f0ad5280e32434f73cad7628b1776ea134799e01,2025-08-26,fix(circuits): handle id card cases + use poseidon lib (#92),8,1,date;id card
+zkpassport_circuits,711af7b530eb9415cdb68b0f9f1f599d5a816789,2025-08-26,feat: sanctions checks  (#73),10,1,date;format
+zkpassport_circuits,b16ffb3674f4b2b67a3506a7d2d1acab608ad8cc,2025-08-26,feat: Custom epoch for birthdate circuit range dates (#87),45,1,date;spec
+zkpassport_circuits,300f1ef54a82dcda1dfdf2b38fbc55b44378291a,2025-08-23,feat: New certificate tags to allow for more masterlists  (#86),286,1,date
+zkpassport_circuits,32b7ec24b631760024ff990a3bedb9387f32e205,2025-08-23,feat: Use brillig to parse ASN.1 and determine tbs and signed_attr length (#85),598,1,date;length;offset;version
+zkpassport_circuits,a7200e8c75fa6d94c8c65010f97d3c342332be3a,2025-08-20,feat: Check sorting of country exclusion list in circuit (#84),5,0,
+zkpassport_circuits,a3ac5e7527d88de3a0a66983d5fddb7b0c1d670a,2025-08-20,feat: Add support for sha224 and RSA 6144 bits (#83),18,0,
+zkpassport_circuits,f09f5dc26f6b825ceee38d5e6f4599901acc9ab4,2025-08-19,feat!: Use unix timestamp instead of date string as public input (#78),318,1,attribute;date;format
+zkpassport_circuits,09a3dca47fbc788535f70529f22581a37b05ead0,2025-07-26,chore: Update to bb 1.0.0 nightly 20250723 (#81),307,1,attribute;date
+zkpassport_circuits,050be653ac45b3385df27330f6835f7d3de54162,2025-07-17,fix: failing data integrity check for some IDs (#79),586,1,attribute
+zkpassport_circuits,e47bcd526f5e38f9603d07d0791984ec53efd254,2025-07-16,feat!: Add econtent to private nullifier derivation (#76),299,1,date;field
+zkpassport_circuits,1ace61faa7210969b3e472fff8aa865d20589db2,2025-07-15,style: Update circuit builder code gen and run nargo fmt over circuits (#69),586,1,date
+zkpassport_circuits,ea3ad2bf51da8ac11c84d7dd35c1c503ffc91cf1,2025-07-14,Add support for 192-bit and 224-bit NIST and Brainpool curves  (#74),245,1,date;version
+zkpassport_circuits,466bb4c57885bda76edc9942cfafe4e4f2d93b83,2025-07-10,Update Noir and Barretenberg to latest version (#66),18,1,date;field;format;spec;version
+zkpassport_circuits,d30ecf8429b4427ca90c7642bc40760582b387bb,2025-06-26,Extended data integrity check (#72),17,1,attribute;data group;date
+zkpassport_circuits,082fa3f1afee6c5c5d7ab0e721644d51ba9f4f6f,2025-06-13,Increase max DSC TBS size (#68),134,1,date
+zkpassport_circuits,e4b0896b38ac3caa7e31b77114b2252935c3f2de,2025-06-11,Fix Germany country code issue (#67),2,1,date;spec
+zkpassport_circuits,cc9bde7ca50dbad5933ba2df2f2c57b2ec16ffd6,2025-06-01,SHA-1 support (#62),149,1,date;version
+zkpassport_circuits,cb56e022e3f47e962c8a278c27b65f63e4f0c0ee,2025-05-29,Circuit Registry (#61),10,1,date
+zkpassport_circuits,59e9c3ed3df267193a3baa8f7d614e845b46ad3a,2025-05-20,Data Binding Circuit (#57),5,0,
+zkpassport_circuits,4828f73a3daf24bd4382cf51af87873bcce2d093,2025-05-01,Add ZKR certificates (#55),197,0,
+zkpassport_circuits,57fbc906294372b526e5e55043809e82c22d3091,2025-04-26,Mock issuing country (#52),1,1,date;version
+zkpassport_circuits,a17176cf79bb6c47890e8854c9b497c0f0182164,2025-04-23,Update certificate registry leaf calculation (#49),206,1,date
+zkpassport_circuits,a937ff8fa0c2c5a40432165924072125c866ab1d,2025-04-17,Commitment proof type (#45),18,1,spec
+zkpassport_circuits,a791a6e314088f68e8bbce2ce583cee187d17d7e,2025-04-17,Recursive proof (#43),37,1,date;format;mrz;version
+zkpassport_circuits,d9d05ab80bd0140a12281923d5356f16aebccd58,2025-04-17,Add pack_be_bytes_into_u128 to utils (#44),2,1,date
+zkpassport_circuits,93994af4095bc857f4f5812c52b47cfaa8256fb8,2025-04-04,Multiple salts (#41),201,1,date
+zkpassport_circuits,e41eb9a088c2b6c04e85a18ccbd35d279b9ea69d,2025-03-28,Update to Barretenberg 0.82 (#39),3,1,date
+zkpassport_circuits,efd4d9e29a42c5827d22a8fe8dc2693fc886b354,2025-03-24,Implement pack_be_bytes_into_fields with generic bytes per field (#38),2,1,field
+zkpassport_circuits,1e2ed79d137b085b964ed51215ca02ca961b2522,2025-02-26,SHA-384 and SHA-512 support (#29),406,1,date
+zkpassport_circuits,72ee6989c85f9bf722429ddf7e8c6ade7fb0ad55,2025-02-14,chore: Switch to use external sha256 lib (#26),2,0,
+zkpassport_circuits,4f887c6c917885ced5443c01a49bad0d5d91c257,2025-01-31,Update signature verification dependencies (#25),1,1,date;format
+zkpassport_circuits,df524113d71ebccee0892df2cb226da68006a1a9,2025-01-21,ECDSA integration tests (#20),3,1,date;merkl;spec;version
+zkpassport_circuits,0709714266b0329cb7d80f20894a5b0980f268bf,2025-01-17,Implement compute_merkle_root using poseidon2 hash func (#19),2,1,date;merkl
+zkpassport_circuits,154ad4dba5e33d711ba4cf35f66fff1f7c232769,2025-01-15,"add missing pub keyword for merkle root in dsc rsa circuits, check commitment glue between proofs in integration tests (#17)",32,1,merkl
+zkpassport_circuits,23dcce96b6b75fd4083ca40260a7491029193fd1,2025-01-14,New disclosure circuits (#16),4,1,date;iso
+zkpassport_circuits,19c6cd0d985a1ccd21309e20a17d62fe5f9157f3,2025-01-11,Tm/complete integration tests (#14),1,1,iso
+zkpassport_circuits,c8f6d6fae92bd72cb8ac01049bf1152833c87c50,2024-12-23,Add disclose flags tests (#12),4,0,
+zkpassport_circuits,c171ae33bcaf0fbcc88bc250e1329b863ae13945,2024-12-18,Update disclosure circuits (#6),11,1,date;length
+zkpassport_circuits,3f12826e02bbd6a7f4a1dcd1ebc801df4c70724d,2024-12-18,update integration tests (#7),136,1,date
+zkpassport_circuits,b5a889b49c40c79647188eff1aff1b99c36531a3,2024-12-16,tbs certificate length variability in circuits generation,138,1,length
+zkpassport_circuits,3040d56e0b36aebedc8d45ed16f298d76195c990,2024-12-16,dynamically generate signature verification circuits,31,0,
+zkpassport_circuits,c573453ab828cae6f6dc9961b425316511f9a5b5,2024-12-13,fix some issues,2,0,
+zkpassport_circuits,349d772544c3ecf4eb48b25c04c5b26a13f916b7,2024-12-12,update circuits to support Noir 1.0 + fix some issues,38,1,date
+zkpassport_circuits,d7e2a11241f96a558b639dca15d9efa60c16462e,2024-12-12,fix: assertion in data integrity check to ensure proper validation of signed attributes,1,1,attribute
+zkpassport_circuits,b6ee4df92cfe52581aed0a717d4d21b8b169b56a,2024-12-12,fill up merkle tree to 10k leaves so height is always 14,2,1,merkl
+zkpassport_circuits,46599751df8f637fec01007b87eb8724eb5e8ac4,2024-12-12,update circuit commitments and generics,6,1,date
+zkpassport_circuits,721faa13bbf591258a30f59c0db2be3fead7cd86,2024-12-06,add padding checks for padded byte arrays,4,1,padding
+zkpassport_circuits,6f6d32ff1130644d9165a9cd1dad3617e6edd9ac,2024-12-03,"fix issue with barrett reduction parameter computation, add flamegraph script",1,0,
+zkpassport_circuits,35284857e0ff7aac6a6c8c9f3aa6fe2bafdc22b2,2024-12-02,fix issue with commitment function,2,0,
+zkpassport_circuits,9d3bc38afee3e57de6ed569e80d87a780e098ee6,2024-12-02,update rsa circuit to support rsa pss with exponent 3,1,1,date
+zkpassport_circuits,09660d48eb2909c86ec53c1e50070a5f1b6381c7,2024-11-29,update sig_check_dsc_rsa_pkcs_2048 circuit,2,1,date
+zkpassport_circuits,b26853c295ddbadf04f488623ec8b25d30ca9826,2024-11-29,make sig_check_dsc_rsa_pkcs_2048 circuit unconstrained for testing,1,0,
+zkpassport_circuits,b161c4771ebdfb4f15d8004da35563256ae9178b,2024-11-29,move circuits to noir folder,56,0,
+rarimo_passport-zk-circuits,bd4cab6c950f20dc0955e9fd748a3e1157398940,2026-09-05,sha2 leaf,3,0,
+rarimo_passport-zk-circuits,f463f065603a0d5576a0e5f344fd3378a0237ab3,2026-07-02,Fix RSAWithSHA1 signature vulnarabity,1,0,
+rarimo_passport-zk-circuits,4d69bf8775582bba1dff429f291c25772880182e,2026-04-24,Fix date encoder missing checks,1,1,date
+rarimo_passport-zk-circuits,fc203e9384bff4f8493ba72581aac0cf796becb9,2026-02-14,PK inclusion verification should not be commented,1,0,
+rarimo_passport-zk-circuits,4468884ac88ee6fc5a3c80137a7287016b6c6f95,2025-06-26,Refactor main,255,0,
+rarimo_passport-zk-circuits,576bf57980c1e641d6b21db20421a6f1f40d0392,2025-01-29,Add RsaPss2048 for salt = 64 and sha512 support,7,0,
+rarimo_passport-zk-circuits,bbbe14c71c08be20a55f29bb2159261f0b32be0f,2025-01-27,check Rest < 10 with rigorous bit-length-check,1,1,length
+rarimo_passport-zk-circuits,a7405e76d455573ed9c475f327c37d6597f94311,2024-12-06,Add light verification,6,0,
+rarimo_passport-zk-circuits,e46b54733554dd794331ec3a60470849b8dad175,2024-11-29,Sitch from e_bits to any exp (#56),4,1,date
+rarimo_passport-zk-circuits,060927b2e5aef54132427a07a0559170690d809d,2024-11-29,Add kaz support (#54),9,1,date
+rarimo_passport-zk-circuits,e278c6e828fc30be7cbdcb3693696b7c83aabcdc,2024-11-07,Add easm test multiple pasport processing (#53),1,1,date
+rarimo_passport-zk-circuits,617b408d0808e66c4b121f508184cc2c22135d58,2024-11-05,Add LTU and KNA support (#50),9,1,date
+rarimo_passport-zk-circuits,6ad43aa339c8593d7d830270280ae9de2cb79ad0,2024-10-24,Optimized BigAdd,1,0,
+rarimo_passport-zk-circuits,5449f41c4ec5989b883f50230f48087928bcda29,2024-10-22,Minor fix,1,0,
+rarimo_passport-zk-circuits,df11108df9a548e285c81a7a7e117a7e0a6121c1,2024-10-22,Pairing fix,1,0,
+rarimo_passport-zk-circuits,f2947d0f5df550d4677910e008f2fe663800ff5c,2024-10-18,Feature/refactor (#49),14,0,
+rarimo_passport-zk-circuits,a19ea63de011754e665f0ac3df6e214a8412fd6a,2024-10-15,Add citizenship check to queryIdentityTd1,2,1,td1
+rarimo_passport-zk-circuits,172d32478fa20918c71130094b0c21c05aaf74bf,2024-10-15,Fix tests,1,0,
+rarimo_passport-zk-circuits,01c309e532e4eb56f83578c9b3f663b98be9fc62,2024-10-15,Update tests: Mock RegisterIdentity + Real identity check,3,1,date
+rarimo_passport-zk-circuits,42429b70c2c9543116d7b33d65c740926914ad62,2024-10-14,"WIP: Refactor circom pairing, WIP: Zkit tests(merkle tree check missing)",27,1,merkl
+rarimo_passport-zk-circuits,15c721785b56e69e394475fa7382b8b625e05a0f,2024-10-14,Minor fix registerIdentity.circom,1,0,
+rarimo_passport-zk-circuits,f8abb70516021a666735f820c7b3eaf1437607e9,2024-10-09,Minor fix,1,0,
+rarimo_passport-zk-circuits,8b2ef473c4b130757f4c901cc12b641a611916f7,2024-10-09,Update queryIdentity.circom,1,1,date
+rarimo_passport-zk-circuits,a340fc0dd85be25e1bd1ca3740a5a8d24404d596,2024-10-09,Add blacklist generation and verification,3,0,
+rarimo_passport-zk-circuits,36379455838c2184ebc25fc0bd3063587839d5e5,2024-10-09,Minor code refactor,1,0,
+rarimo_passport-zk-circuits,f25d96632991ff5715b6f8e1288db6184eb75175,2024-10-09,Minor fix,1,0,
+rarimo_passport-zk-circuits,3bdc34d0eea6f9885c10db98573873f77db1a8af,2024-10-09,Minor fixes,6,0,
+rarimo_passport-zk-circuits,1f6a610fb8866fedabd5fa3c80530305a8cd3e46,2024-10-09,"Major fixes, change tests for new arch, remove outdated files",26,1,date
+rarimo_passport-zk-circuits,32723bdc8cd05ea65eaa1acb0ba404e1f4c3411c,2024-10-09,"Change architecture, test needed",17,0,
+rarimo_passport-zk-circuits,4affb2328c59d5ae4fe86e9bf02d43c183eb5f0e,2024-10-09,DG15 pubkey hash improved,6,1,dg1
+rarimo_passport-zk-circuits,ee1122fb4fe7770f7b8a57866285707c8810720a,2024-10-09,Add secp192r1 support,5,0,
+rarimo_passport-zk-circuits,47ef47547cd144feb59405409af67a98317f4b8a,2024-10-09,Autocurve generation added,5,0,
+rarimo_passport-zk-circuits,5c60b071df04753ebc4f44a847dc1c17e17bd1ca,2024-10-09,Fixed compilation params,2,0,
+rarimo_passport-zk-circuits,4e22ed5f3730e0107ef79b9d50084e187da391e9,2024-10-09,Add ECDSA brainpool verification,2,0,
+rarimo_passport-zk-circuits,d05b3512ae38b1638a29854a17abf93aa91cb82c,2024-10-09,"Refactor 1024 to precompiled var, resolve security issue",4,0,
+rarimo_passport-zk-circuits,419c76f5e44d5807fb143615d7c2796b73b2fc5e,2024-10-09,"Change compile params brcause of 1024 chunks, gen script sha384RsaPss update",14,1,date
+rarimo_passport-zk-circuits,cfc607827f1e98a11c90c8ae34b871ba721810a4,2024-10-09,"Add BrainpoolP320r1 40 8 chunking(works), 16 20 chunking (Web assambley error, too many func)",5,0,
+rarimo_passport-zk-circuits,f49c57b0227f5554b28a76f0dbc7f67e79ad7abf,2024-10-09,Minor fixes,2,0,
+rarimo_passport-zk-circuits,3d37d860df80a6389f449cb11066c09a9510c452,2024-10-09,Add brainpoolP320r1 optimisation,2,0,
+rarimo_passport-zk-circuits,f9239e869d8be328b85fefc2efdabf901311897f,2024-10-09,BrainpoolP320 without generator multiplication,5,0,
+rarimo_passport-zk-circuits,ad68db4a01f3f41e79644e28758bea954780ac79,2024-10-09,"Add pipinger to sig verify, move main tests circuits, updated tests and circom pranga ver",31,1,date
+rarimo_passport-zk-circuits,bfef509da297f820525aa8c2b7446a093215a47c,2024-09-17,Minor changes,2,0,
+rarimo_passport-zk-circuits,642ec4874b7aa1b1a5205e522f431fd37941bfab,2024-09-17,Minor fix,1,0,
+rarimo_passport-zk-circuits,980efb42db87d717a34834d02a6c2a63cc8f6fad,2024-09-17,Add tests and some more,56,0,
+rarimo_passport-zk-circuits,ef1c0d17270e126ced33adb9a7d42efd7e7d8ba6,2024-09-16,Fix: dg1 size param TD1,1,1,dg1;td1
+rarimo_passport-zk-circuits,5967767cc3a170084480e458d7c04bdf2e26fea4,2024-09-11,Fix: current date public,1,1,date
+rarimo_passport-zk-circuits,6612e1762ee6cd65bd90e09318c6d5d60d0020d7,2024-09-10,WIP: Refactor brainpool pipinger multiplication,1,0,
+rarimo_passport-zk-circuits,ae16fbebfbd63fe1ee73b1feeb602bdeae6f4ef5,2024-09-10,"BrainpoolP256r1 pipinger method added, refactor please",1,0,
+rarimo_passport-zk-circuits,7eea8d55b25008a81abdef630072ce0efe153cad,2024-09-10,WIP: Scalar multiplication optimisation,9,0,
+rarimo_passport-zk-circuits,65edd5693ef88cfd3e554e94e198c2ba6e60893f,2024-09-09,Small fixes,3,0,
+rarimo_passport-zk-circuits,c7f07c3519aa455181703e358dcb69f3018e87c6,2024-09-06,Add active auth new architecture,2,0,
+rarimo_passport-zk-circuits,8622dfe0278e085b8d4ec558612513c8e5650c23,2024-09-06,Refactor hasher lib and some filenames changed,43,0,
+rarimo_passport-zk-circuits,dec2086882d0be36fd5f8d9c07cf0ef60ffa2f37,2024-09-06,Add verification for different hashes in one passport,5,0,
+rarimo_passport-zk-circuits,151686b83b5b692ac5041ec1b9deb79e9ff5f37d,2024-09-06,WIP: Refactor hasher lib ~50%,19,0,
+rarimo_passport-zk-circuits,59e3c752ab8f473bdf094bca60afedad12ecbaa6,2024-09-04,WIP: Refactor hashing libs,22,0,
+rarimo_passport-zk-circuits,18c33eb2e3c2a5388603f2c00e383c35845d5f5a,2024-09-04,Add Register Identity Builder for new architecture,2,0,
+rarimo_passport-zk-circuits,6673eef571f3fe0de616e7447079a59adb0d5ef1,2024-09-04,Update register identity builder,4,1,date
+rarimo_passport-zk-circuits,dd8504b15a1fa139e22e24f531b63ffc6b9ab3d4,2024-09-03,Refactored circom-pairing lib,8,0,
+rarimo_passport-zk-circuits,04646148b59c66b676f54bb541d83e352e09f9fc,2024-09-02,WIP: Refactor circom-pairing lib (~70%),6,0,
+rarimo_passport-zk-circuits,2ebb077786dbfd1319cf858194bde0c1d0f41252,2024-09-02,WIP: Refactor circom-pairing lib (~50%),8,0,
+rarimo_passport-zk-circuits,89a902b16f8ba1f089cc9d4b49da95662211456d,2024-09-02,WIP: Refactor bigint lib and active auth,3,0,
+rarimo_passport-zk-circuits,051615f3a25602463b4d12a79819c6f041390b15,2024-09-02,Add PassportVerificationBuilder for new architecture,3,0,
+rarimo_passport-zk-circuits,2716cdb446c604ebbb82450b8685a59423db3cdc,2024-09-02,WIP: passport verification,5,0,
+rarimo_passport-zk-circuits,4c0a018fd1a87ff48fff9d04f5b582e030bfbaf5,2024-08-30,Fix: add comment,1,0,
+rarimo_passport-zk-circuits,1ea147515b67563574f818fede23a5be06f3815d,2024-08-30,Add RsaPss Register Identity,12,0,
+rarimo_passport-zk-circuits,e87b909917a362c87871edb69eb7db5d41123cfd,2024-08-30,Add new verification flow support,8,0,
+rarimo_passport-zk-circuits,788803a98ef51be4e9ef1be2f552c7a1a6a64cce,2024-08-29,"Refactored SHA1, rsa, rsapss, signatureVerifier, hasher(partially)",21,0,
+rarimo_passport-zk-circuits,1532d62b449fb11c12848bc4a18de57cd2176346,2024-08-29,Pull request remarks done,3,0,
+rarimo_passport-zk-circuits,1fd56d3789ed6f15cbd1c46980b4c8d29a002bef,2024-08-29,Added different salt support,7,0,
+rarimo_passport-zk-circuits,3ca6fe469756caf41384ece0031f2e913a5fbedd,2024-08-28,WIP: PassportVerificationBuilder,2,0,
+rarimo_passport-zk-circuits,7939009b3ffe49dba70b1b575e084929ff7f0b1f,2024-08-28,Add Signature Verifier submodule,14,0,
+rarimo_passport-zk-circuits,7633bca3dc1de12abb6ab5d8633117dee306b556,2024-08-28,WIP Signature submodule,4,0,
+rarimo_passport-zk-circuits,7b75044c0201b22bff01717181d0875836449495,2024-08-28,Add signature type list,1,0,
+rarimo_passport-zk-circuits,88223471b2da2d39f4f9a8a7998e249bc8e4efa4,2024-08-28,Add passport verification builder template,2,1,template
+rarimo_passport-zk-circuits,05eb3e29d1d9b212dda875fab94ca743074a4026,2024-08-28,Add secp256r1 (aka P256) to ECDSA verification submodule,8,0,
+rarimo_passport-zk-circuits,50f7f7de913b65e9a81e18d4eb81a8bc1f5cdbd0,2024-08-28,Add brainpoolP256r1 to ecdsa sbmodule,54,0,
+rarimo_passport-zk-circuits,a18f42d3228b3ebdbe93c275377b1ce2128006b6,2024-08-27,Fixed wrong ALGO input,1,0,
+rarimo_passport-zk-circuits,48d449c659215574d2cf5987bde3265f0d1e6667,2024-08-27,Add RSAPSS verification module,30,0,
+rarimo_passport-zk-circuits,1abc7a33432b9bf60ab86a810d5a1ca71aa159fb,2024-08-27,Add registry builder interface,2,0,
+rarimo_passport-zk-circuits,673ecc3fd8895ff7ea7395eb608dcd5012bccf67,2024-08-27,Separating hashing into submodule,34,0,
+rarimo_passport-zk-circuits,d8131e0f95d6766fbe272b243e0dbf94fd8d93cb,2024-08-27,Setup builder,2,0,
+rarimo_passport-zk-circuits,d0a36185514948b0c5c6f41abba56674a4f2c350,2024-08-19,Minor fixes,1,0,
+rarimo_passport-zk-circuits,3415b31faff0afe8811d288d97dba10ab708d1ea,2024-08-19,Add RSAPss support,32,0,
+rarimo_passport-zk-circuits,94162af6424bdaec66d5f7c205d546ac7a724972,2024-08-06,Project refactor: zkit compatibility,85,0,
+rarimo_passport-zk-circuits,394b4780aaa57d8df117a8756eb619940c60d726,2024-08-01,Add more verification flow support,27,0,
+rarimo_passport-zk-circuits,1859348cf416531bb4f704c0d773167c9760a4e9,2024-07-02,Add new verification flow noAA,1,0,
+rarimo_passport-zk-circuits,3c3492f0b04e7cd02cc6258ed54336e6cf3e1da8,2024-06-29,Add new verification flows,2,0,
+rarimo_passport-zk-circuits,89e996848a64ac309d29882bb554994c0d72f4ea,2024-06-21,Add DG15 prefix check,1,1,dg1
+rarimo_passport-zk-circuits,95303e58108b4fa873cf5249fc9f0fdcdded5094,2024-06-19,Fix: Passport hash output,1,0,
+rarimo_passport-zk-circuits,c9f5cd8d77b6c9abd7b0c6c5e550d3f0a7bb2760,2024-06-17,Add NoAA (USA case) support,2,0,
+rarimo_passport-zk-circuits,501cd8548240b70af69eefe196fd474a99f5cabc,2024-06-12,Add verification for no ActiveAuth (passport hash),2,0,
+rarimo_passport-zk-circuits,28d6e09c12cc111069a4ca8ddaf5a457570b9342,2024-06-10,Add comments,1,0,
+rarimo_passport-zk-circuits,5d383f7417cff9e85668931837058da9809c49bd,2024-06-10,"Code improvements, updated constants location",1,1,date
+rarimo_passport-zk-circuits,6f71f4e5d2c176f7a28c193c9ed98f7e10b1489d,2024-06-10,Separated signature verification,3,0,
+rarimo_passport-zk-circuits,43c128017d918ddebf7670e5ac313bf043a88614,2024-06-05,Integrated verification flows to hash padded,1,0,
+rarimo_passport-zk-circuits,e987a00bb5abb40422f3543346853aaa0c5406bb,2024-06-04,Integrated passport verification flows,2,0,
+rarimo_passport-zk-circuits,a551d12a88bebf3ce55d8d11b95f4273aa55e392,2024-06-04,Add passport verification flow separation,1,0,
+rarimo_passport-zk-circuits,e98933275e07ad1e2e2b1fd605924df3362cf50a,2024-06-03,Updated passport test (dg1),1,1,date;dg1
+rarimo_passport-zk-circuits,ca89f4a8c1f8972196bbc7dc622214c099468bc2,2024-06-03,Add parametersAnyNullShiftEnabled for wider passport support,1,0,
+rarimo_passport-zk-circuits,d2ce7bdc5a329303b0344330c9907e699b5f0925,2024-05-07,Optimized passport pub key hashing,1,0,
+rarimo_passport-zk-circuits,d2c4291ad7fd9b7b70b6588f294c2eef6c545347,2024-05-06,Add universal (UKR) passport registration circuit,1,0,
+rarimo_passport-zk-circuits,293c1f92532ecf13662fb75d965c2fe63dc2e038,2024-04-30,Add registration x509 certificate verification,1,0,
+rarimo_passport-zk-circuits,92ebc3b36d2a56ffc66dcd8d481672f5b35a6be9,2024-04-25,Add signed attributes timestamp support,1,1,attribute
+rarimo_passport-zk-circuits,6ee1b9d2c34b7aa295dcada160702eb9a2204361,2024-04-18,Add encoded date comparison,1,1,date;iso
+rarimo_passport-zk-circuits,68762f35c24e21adac1ea643e1f75bc78b9dfe82,2024-04-16,Fixed passport RSA verification,1,0,
+rarimo_passport-zk-circuits,a95b529fe913e104f5cb797fea31f4a3f341e50d,2024-04-11,Parameterized registration circuit,1,0,
+rarimo_passport-zk-circuits,dd39618acdd3bf200fde018685e01d64c7fd2453,2024-04-01,Add pkIdentity hash & dg1Commit (regist),1,1,dg1
+rarimo_passport-zk-circuits,fe59aee8bddf7b2aaf195e90a9d01c5f1867b2b4,2024-03-28,Separated constants register identity,1,0,
+rarimo_passport-zk-circuits,63537a92aed39a5f7118594bed1eb355e5bc400f,2024-03-28,Separated constants in passport verification,1,0,
+rarimo_passport-zk-circuits,9f40f7f81814bd63b56446e1aa11337bb9cc3fe1,2024-03-28,Add registrerIdentity,1,0,
+rarimo_passport-zk-circuits,b38401d777228771d5492ff7173a2f0f16622380,2024-03-27,Add signing auth PK hashing,1,0,
+rarimo_passport-zk-circuits,ca4596b3fd62ba4d6c34bcd91d704d0c5da1a1df,2024-03-27,Add dg 15 hash verification,1,0,
+rarimo_passport-zk-circuits,81270a53b82beb349420ef501b8ffc4e6042ff13,2024-03-24,Add pub key ICAO MTP verification,3,1,icao
+rarimo_passport-zk-circuits,a236cab87ce7e9e3ff0d695e8c61e144f7a5d068,2024-03-24,Add signature verification,1,0,
+rarimo_passport-zk-circuits,836c70e83726755fea0646f162fda99ffac6d282,2024-03-24,Encap content validation with sig attributes,1,1,attribute
+rarimo_passport-zk-circuits,ee68dce15db9f551c0a920c2a5efd00a50c57cbc,2024-03-24,Encapsulated content hashing,1,0,
+rarimo_passport-zk-circuits,829478c275fcc5cde0f86e9dafbb2c3eb85972aa,2024-03-24,Refactored circuits structure,3,0,
+rarimo_passport-zk-circuits,2f770b90f0d3f7a621e40145c9c0c3e98a7e45da,2024-03-14,Fix 0-constrait vulnerability sha-1,1,0,
+rarimo_passport-zk-circuits,21100456abb34c443fb8d398052f2ecd6ba7b6df,2024-02-15,Add voting SMT circuit,1,0,
+rarimo_passport-zk-circuits,9b672184f3021471fb79fc7c9aa1dc9f4fa73dd2,2024-02-12,Fix error in comments,1,0,
+rarimo_passport-zk-circuits,0e2339f9085f084e591f21cd2076cb8308c48073,2024-02-12,Updated age calculation logic,1,1,date
+rarimo_passport-zk-circuits,7019bab59f3af511aa91a5b2b1c4bab9809ab194,2024-02-11,Fix critical vulnerabilities,2,0,
+rarimo_passport-zk-circuits,bd56a3af69abdf3f8706276911879e47b798e30d,2024-02-06,Age lowerbound is pub signal,2,0,
+rarimo_passport-zk-circuits,1e822a686c0cb3a8d526ad47c1342419cb73649b,2024-01-31,Add age limit as input,3,0,
+rarimo_passport-zk-circuits,d5527850062d269f96a90c210775845c06f8afaf,2024-01-30,Separated passport verification from hashing,3,0,
+rarimo_passport-zk-circuits,e04dba3ae7444301aa70e7879d74f8e84dc276ac,2024-01-30,Clean up code & deleted unused files,10,0,
+rarimo_passport-zk-circuits,7bcd27cbe31997c9d4b2c5445342843c349b163d,2024-01-30,Restored isAdult constraint,4,0,
+rarimo_passport-zk-circuits,9aea37017834ddc8071bcc459b22b97c467c367c,2024-01-30,Add passport with SHA1 verification,10,0,
+rarimo_passport-zk-circuits,d6a0448135a76f89d85ebda782177bc31b71cba8,2024-01-25,Add sha1 verification,10,0,
+rarimo_passport-zk-circuits,be620c3394dd118e27743bdffd2f1d6f147c66d5,2024-01-25,Updated birthday data location,1,1,date
+rarimo_passport-zk-circuits,ae502e1a1ace990f3d31205ea53a182b0c7937f9,2024-01-23,Add passport verification circuit (dg1),2,1,dg1
+zkemail_zk-email-verify,26d2632bb95d9419b0eebc71018c02313f7f41ce,2025-02-07,feat: added PackBits template and tests,2,1,template
+zkemail_zk-email-verify,dcf6d7b76f44d612026a865120721536635b40cc,2025-02-06,feat: added CleanEmailAddress template,1,1,template
+zkemail_zk-email-verify,afd4bfb04118dca7cbb20e19e246c4b3fb3f01f5,2024-10-19,Removed unused components in Sha256Partial,1,0,
+zkemail_zk-email-verify,a6c3ecc25eb90ab40191b44b9dcc2babd677ff8d,2024-10-11,Add r < p check to FpMul (#226),1,0,
+zkemail_zk-email-verify,9af72fe4dc809ea21dab7ef151371d84521391c0,2024-10-01,circuit: remove index range check from SelectRegexRevel,1,0,
+zkemail_zk-email-verify,800b9a1099187d61a4413c396e924b59821474c5,2024-09-26,feat: added range checks to RevealSubstring template,1,1,template
+zkemail_zk-email-verify,21e1e47a19a74deddd6d8b0e24f3f0e07d593a23,2024-09-14,fix: made uniqueness check optional for RevealSubstring,1,0,
+zkemail_zk-email-verify,1b8a12867cd2a03e7659a65f948b278990793d42,2024-09-14,fix: removed range checks from RevealSubstring,1,0,
+zkemail_zk-email-verify,62b72d9ada0043d06d49905a10a6d1e3a5f01153,2024-09-14,fix: removed unnecessary output in remove-soft-line-breaks,1,0,
+zkemail_zk-email-verify,6fae5aa67995969615155aa0e9a86a0b9583e24a,2024-09-14,feat: added header masking,2,1,header
+zkemail_zk-email-verify,2219b5772e7705b3a301b81807a2252d6117704e,2024-09-13,test: added RevealSubstring tests,1,0,
+zkemail_zk-email-verify,6200617b0c0892697d44af19cfcd4d85e68c9594,2024-09-13,feat: added RevealSubstring template,2,1,template
+zkemail_zk-email-verify,1f0206844380fb530aa97a6340f2b89d87670216,2024-09-12,test: added CountSubstringOccurrences tests,1,0,
+zkemail_zk-email-verify,acae1e36dc5594a51680de35fa97e408c5508417,2024-09-12,feat: added CountSubstringOccurences template,1,1,template
+zkemail_zk-email-verify,b6289397498448122d0866a7d5ff3e0ded2ec3e5,2024-09-12,chore: renamed template,1,1,template
+zkemail_zk-email-verify,7a2202b44fbf0cd771060b3785e341caf923ae7b,2024-09-12,Feat/fix select regex reveal (#214),1,1,template
+zkemail_zk-email-verify,7eb8e6fe509997944bb39fcc964c6bc01d36ad2c,2024-09-12,chore: minor refactoring,3,0,
+zkemail_zk-email-verify,f6bdb5d9ccabdeb006c21479f210b5a12d258713,2024-09-12,chore: turnOnBodyMasking -> enableBodyMasking name change,1,0,
+zkemail_zk-email-verify,fcbc96caf80beec3081bb53b0b63729a0036c89a,2024-09-12,fix: added a assert-bit check in body-masker,1,0,
+zkemail_zk-email-verify,20b4c982f0210ec94409a7d94d6964f86ce69122,2024-09-12,feat: upstreamed to email-verifier+ tests,1,0,
+zkemail_zk-email-verify,116d8f9295c57dbd99517191b3e317b8f18ee44a,2024-09-12,feat: added body masking template,1,1,template
+zkemail_zk-email-verify,b48152e26c76d4175c6d6e0e731ce432d108d969,2024-09-12,fix: remove-soft-line-break at the beginning,1,0,
+zkemail_zk-email-verify,e74aed7384f22fc3b067bd73e0dc4139ad5d1345,2024-09-06,fix: removed unnecessary output in remove-soft-line-breaks,1,0,
+zkemail_zk-email-verify,05ac39baa97bdc08b4ed6cf762b1e6d0e6919f6e,2024-09-06,feat: added header masking,2,1,header
+zkemail_zk-email-verify,d718290d661e0ec9519a67a1dfa6bf764a9cf322,2024-08-29,Feat/fix select regex reveal (#214),1,1,template
+zkemail_zk-email-verify,d4980c18690d45745f9105386509939ba75539d8,2024-08-03,feat: computing r like fiat-shamir,1,0,
+zkemail_zk-email-verify,cdae5e79211816a3c5b4b995f6580f4bf35f0b45,2024-08-02,fix: remove-soft-line-break at the beginning,1,0,
+zkemail_zk-email-verify,f6a0698197973c9f7175e5fc6049a94f0a34de58,2024-08-02,chore: minor refactoring,3,0,
+zkemail_zk-email-verify,52cc15dde6e67cf890842c571ed850dd1ca6706a,2024-08-02,chore: turnOnBodyMasking -> enableBodyMasking name change,1,0,
+zkemail_zk-email-verify,e0bff6005745b309016021eefcb13825223dc15a,2024-08-02,fix: added a assert-bit check in body-masker,1,0,
+zkemail_zk-email-verify,c0a68f9d78ad637020e4649fd58d3b958791c251,2024-08-02,feat: upstreamed to email-verifier+ tests,1,0,
+zkemail_zk-email-verify,d743b0d197e0456539455b9d4ce01a2d8f87af85,2024-08-02,feat: added body masking template,1,1,template
+zkemail_zk-email-verify,b9008c4660d3c28b7687064f882c8ed6ced198f1,2024-08-01,test: added tests for substring-match template,1,1,template
+zkemail_zk-email-verify,d85b22eabb55cc58cea7c08b15bc872534b8e95f,2024-08-01,feat: match substring impl,1,0,
+zkemail_zk-email-verify,0eaa2f8a0863b015a05f2cdb15a6721e53db5664,2024-07-29,docs: added comments for remove-soft-line-breaks template,2,1,template
+zkemail_zk-email-verify,0293bfe9690172b02917ee754c53c02b93f7bbbe,2024-07-26,feat: upstreamed into email verifier,2,0,
+zkemail_zk-email-verify,8fbd7fb70c94a48aaab236b601be41b75f7f2d6b,2024-07-22,chore: added acknowledgement,1,0,
+zkemail_zk-email-verify,42d97cf9740bc2682aae93374f8d8709388a86d6,2024-07-22,fix,1,0,
+zkemail_zk-email-verify,4e91fb206e47e96c5e1c661fb0c1f9af8c046ed6,2024-07-22,fix: computing r by hashing inputs,3,0,
+zkemail_zk-email-verify,a7e5cff3bf75eee15e765931f18dd4a02109eb35,2024-07-14,fix: max length for remove-soft-line-break circuit,1,1,length
+zkemail_zk-email-verify,a1563620dc790f39db4c04084c2d11f4ec1dde21,2024-07-11,test: added basic tests,1,0,
+zkemail_zk-email-verify,933a23f73fe13c715a15c769a6105454a6b9de2e,2024-07-09,feat: added remove soft line breaks template,1,1,template
+zkemail_zk-email-verify,fed5740745280d1deb6d6573f95f9ff1f765729c,2024-06-17,add SplitBytesToWords circuit to bytes.circom,1,0,
+zkemail_zk-email-verify,e56f51178038f8d5989a8ca83354c22359692cba,2024-05-28,Fix comment,1,0,
+zkemail_zk-email-verify,7afa810ac347b235214ccdc12f83f670de432456,2024-05-28,Fix SelectRegexReveal,1,0,
+zkemail_zk-email-verify,99174374f1109a0511b193407037ed2acb556ff4,2024-05-20,circuit: fix log2Ceil,1,0,
+zkemail_zk-email-verify,27ccace98e3926847e0f2fad5f30fc263a652f70,2024-05-17,circuit: update base64 doc,1,1,date
+zkemail_zk-email-verify,d667a1c4d6dce1812e1796ae9054e4d5cf3ffe50,2024-05-16,circuit: fix build issues,4,0,
+zkemail_zk-email-verify,36920c25486e12f73603f459a91ba61bc419da56,2024-05-16,circuit: fix array size warnings,2,0,
+zkemail_zk-email-verify,be2f07479a52369f5f07d45c2888333b13cca21e,2024-05-16,circuit: fix var in Posidon Large,1,0,
+zkemail_zk-email-verify,2ae078a16ba1807981f01583529057b90570cb48,2024-05-16,circuit: remove unconstrained assert() calls,6,0,
+zkemail_zk-email-verify,1414789716cb0e55821131615589520fd4cb1342,2024-05-16,circuit: add more assumption docs,6,0,
+zkemail_zk-email-verify,e14e88a0db819b1f0fb89b02207d3b9f0aba34de,2024-05-16,circuit: add range check for emailBodyLength and emailHeaderLength,1,1,header;length
+zkemail_zk-email-verify,4b17aea572c047bda00f80361eb28d93fedd07c0,2024-05-16,circuit: add missing docs,4,0,
+zkemail_zk-email-verify,4a0572c9b308c0f104cc3d863c0a33c74fd43ad2,2024-05-16,circuit: add input assumptions to docs,5,0,
+zkemail_zk-email-verify,ea2226ee8c479e3c2b4b86485ac64b69fe8be3ec,2024-05-16,circuit: add docs for FpMul,1,0,
+zkemail_zk-email-verify,5e7a5f80f10e4d0faea545f461940299291f363f,2024-05-16,circuit: remove unused templates,3,1,template
+zkemail_zk-email-verify,f4d0eba136a82f378153b65a98ae10cebd4fb852,2024-05-16,circuit: add assumption docs for sha,2,0,
+zkemail_zk-email-verify,66fbd2550180507b7b439f0e04c526954cea0e0c,2024-05-16,circuit: add missing pragma,1,0,
+zkemail_zk-email-verify,ad0ad676e3928e5a02951f74c77ff94babb9a039,2024-05-16,circuit: add range check to ItemAtIndex,1,0,
+zkemail_zk-email-verify,20e638db7a9c49fc764580775a3f25f012028a19,2024-05-15,circuit: fix PoseidonLarge when k is not 17,1,0,
+zkemail_zk-email-verify,40181c6ff2f4958a34d46a6222725c9b0a2c9800,2024-05-15,circuit: fix off by one err in AssertZeroPadding,1,1,padding
+zkemail_zk-email-verify,98dec79e6c430f0407941b3d2ac641ca594e15e4,2024-04-15,circuits: improve helpers docs,2,0,
+zkemail_zk-email-verify,6002c2d8041f66b4ba2eff0ec993900b2fdc73c6,2024-04-06,circuits: fix casing in rsa and base64,2,0,
+zkemail_zk-email-verify,2001fa64fe3c1066b760b8389929445afdcdae72,2024-04-03,circuit: fix tests to match new helper methods,1,0,
+zkemail_zk-email-verify,49109ea1bd4e347360670a9bb4149fb6f3aefd85,2024-04-02,circuit: rename array util templates,3,1,template
+zkemail_zk-email-verify,92dde513016a00271197257c73039655e28461d9,2024-04-02,circuit: rename BytesToInts,2,0,
+zkemail_zk-email-verify,84cad37a173f4b0cec078151096b95dcc8b57af9,2024-04-01,"circuit: update deps, minor fix/cleanup",5,1,date
+zkemail_zk-email-verify,2a72497188ad48ca3ca58cc9bf1e4c502cc82a3e,2024-04-01,circuit: update comments,2,1,date
+zkemail_zk-email-verify,e0774757e55040bf10decf4a7e88b0c2a1a69314,2024-04-01,circuit: rename to regex.cirocm,2,0,
+zkemail_zk-email-verify,a5b53401aea3654a2e168391e136ae50ff011277,2024-04-01,circuit: use SubArraySelector in ByteSubArrayToInts,2,1,selector
+zkemail_zk-email-verify,2879928672e5f282724830d21f22131b94b2c1c1,2024-04-01,circuit: add SubArray selector,1,1,selector
+zkemail_zk-email-verify,e5c331c1255fe8e5065e516d5da6a4ade4bcdb69,2024-04-01,circuit: update circom version to 2.1.6,12,1,date;version
+zkemail_zk-email-verify,a6898e826c66c8b379b4902ee57cb4c3b80082d1,2024-03-30,circuit: delete redundant circuit,1,0,
+zkemail_zk-email-verify,0d29c5b6742b52ccb0d9ba8a8415d6f4008ff3c6,2024-03-30,circuit: add email nullifier helper,3,0,
+zkemail_zk-email-verify,b9ce99244be3e90b382b8d0fd5ada20208b1c4cc,2024-03-30,circuit: add util for PoseidonLarge,2,0,
+zkemail_zk-email-verify,6d6a541eeeb8e1dca538401a027df0e1963c73c7,2024-03-30,circuit: fix build errors,4,0,
+zkemail_zk-email-verify,36c4776af7f93c19c4200cdf8bbb4c824302d35c,2024-03-30,circuit: remove maxBlocksBits from SHA,2,0,
+zkemail_zk-email-verify,2346ed5795d81da0198701691bdc1e7a3f6f3068,2024-03-30,circuit: fix imports in sha,2,0,
+zkemail_zk-email-verify,6df9f845839338f7584f5b51085b410d9cf81433,2024-03-30,circuit: add docs for extract,3,0,
+zkemail_zk-email-verify,401694ed8e5d77f7afec071f1d5d455a31ab0ff0,2024-03-30,circuit: move DigitBytesToInt to bytes,3,0,
+zkemail_zk-email-verify,b40c74896cf44d5e030582ecd7929412875a1087,2024-03-30,circuit: remove unused templates,3,1,template
+zkemail_zk-email-verify,9fa6537f9ed81cb764a3e89754e7c345c01c45ca,2024-03-30,circuit: move AssertZeros to array utils,2,0,
+zkemail_zk-email-verify,9f2d12149815773b12e6ae9c56fec862c7e282d2,2024-03-30,circuit: update EmailVerifier to use ExtractRegexReveal,1,1,date
+zkemail_zk-email-verify,f60f6bfe30f9412a53e455f93ba7a78a52be7e61,2024-03-30,circuit: add ByteSubArrayToInts (shift and pack),1,0,
+zkemail_zk-email-verify,98ae7e524078f9bf7d7a151cd90251774b20740c,2024-03-30,circuit: refactor extract utils,1,0,
+zkemail_zk-email-verify,b14e346772f860d626bd303af33830a184ed668a,2024-03-30,circuit: update VarShiftLeft,1,1,date
+zkemail_zk-email-verify,1a338ff6e569a9ac5539038da70c09a1c162c019,2024-03-30,circuit: add ByteSubArrayToInts,2,0,
+zkemail_zk-email-verify,070bc4e2c24fde009bafc024097fbfe93a280594,2024-03-30,circuit: add bytes utils,4,0,
+zkemail_zk-email-verify,85f95a69b51a8946a731d48d6ac9b128ab6ea68d,2024-03-30,circuit: rename bodyHash variable,1,0,
+zkemail_zk-email-verify,c1c18b8d5531f65a45bc3f747365384184eb8a7d,2024-03-30,circuit: add array utils,1,0,
+zkemail_zk-email-verify,cf5cf72def90bba50656eea37148affc899a28ca,2024-03-29,circuit: fix test errors,1,0,
+zkemail_zk-email-verify,61ded0b27f3b601ce3e6f5794c03c9285fe75831,2024-03-28,circuit: refactor SHA circuit,5,0,
+zkemail_zk-email-verify,8e2a119863c9e0f2db0c0fe50fa4574befb11944,2024-03-28,circuit: refactor rsa circuit,5,0,
+zkemail_zk-email-verify,a38542abb1941aaa2668702d1cf310631895f6e6,2024-03-28,circuit: move base64 to lib,2,0,
+zkemail_zk-email-verify,24d81586589f327be6580575f999414b46391c3b,2024-03-28,circuit: remove circuit MakeAnonEmailSalt,1,0,
+zkemail_zk-email-verify,38ee1b6698c265a8c2df20766b1133c115acd23d,2024-03-28,circuit: update emailverifier doc,1,1,date
+zkemail_zk-email-verify,447bb73bcc53bac7bb521a3752be3a974a4e644c,2024-03-28,circuit: rename inputs on EmailVerifier,1,0,
+zkemail_zk-email-verify,06400ee0e7ce115c00f28a091a174f1800001a81,2024-03-21,added utils.circom file,1,0,
+zkemail_zk-email-verify,43c4d0df3e3d39b67bddec8d67ceba0e5945efb6,2024-03-21,Moved utils file back to circuits folder,1,0,
+zkemail_zk-email-verify,217d7f965b08953eb4ac4d0fafce3c84b4bc2b50,2024-03-21,"Moved Utils to helper folder, and utils to docs",9,0,
+zkemail_zk-email-verify,5c03019c9d09e66a49087977232a78400863e947,2024-03-18,removed emailtest.circom,1,0,
+zkemail_zk-email-verify,4fa4426d7068dffd8a9050283d536955b34422ea,2024-03-18,Added utils and changed imports,2,0,
+zkemail_zk-email-verify,504c11945b5d1ab60e7da4761483d04ecba10054,2024-03-14,added email wallet utils circuits,7,0,
+zkemail_zk-email-verify,11b07345a4adf1395b3b9592b67b4e53fc40e796,2024-02-03,Use udpated syntax,1,0,
+zkemail_zk-email-verify,a2ad0be9ee7c8ef244b10f5bef7ddd79aa414824,2024-02-03,Fix compilation bug,1,0,
+zkemail_zk-email-verify,5a1c9d0b21a1ac0e4bcab845296420fa0beb7dac,2024-02-03,fix import bug,1,0,
+zkemail_zk-email-verify,6d42c9e7985c92aa62467ad7b9ef0b833544a064,2024-02-03,Fix compilation bug,1,0,
+zkemail_zk-email-verify,709ddad5e0295edd2182a587957401ab288ef91c,2024-02-03,Add AssertZero util and use it to check padding in EmailVerifier,3,1,padding
+zkemail_zk-email-verify,2d0cb00e57aa47f622b1d9460d0b5ff0c4715478,2024-02-03,Fix compilation bug,1,0,
+zkemail_zk-email-verify,fc965635b618b8b4e2599940be086d3072642800,2024-02-03,Fix: Assert padding is all zeroes,1,1,padding
+zkemail_zk-email-verify,3401647648674e764f3b98b6807facc7f883e060,2024-02-02,adding rsa audit comment update as well as nozee ascii circuit,2,1,date
+zkemail_zk-email-verify,e709ae8ee1019f28e1d2374e677887070fcd9ada,2023-11-29,added gitbook.yaml,1,0,
+zkemail_zk-email-verify,9d8aac1edf327bd3271129501c5a98b4eeb56a51,2023-10-26,"add comments, readme edits, and improved s3 upload script",1,0,
+zkemail_zk-email-verify,8a37dbafba69af5000ee50ef5e706e7afbf60a9b,2023-10-26,Fix shift malleability attack. (#124),2,0,
+zkemail_zk-email-verify,71458319382cb65957e81106cd6e24066d2c81fc,2023-10-05,Use zk-regex.,8,0,
+zkemail_zk-email-verify,2b8ed15622b55ce7c2f0268af3a14570062df25d,2023-10-05,feat: use poseidon for dkim pubkey hashing,1,1,dkim
+zkemail_zk-email-verify,4d4128c9980336d7f6dc0dcc7e1458203af15b4d,2023-09-22,chore: removed un-used modulo function,1,0,
+zkemail_zk-email-verify,9c14d51f130bb0cb0cf6eecb4945cbc5ff72f48a,2023-09-22,fix: added range checks for mod in BigMod,1,0,
+zkemail_zk-email-verify,531f9c2b811cc06a935cb80a17311d28e3662871,2023-09-22,fix: use integer division instead of mul by inverse mod,1,0,
+zkemail_zk-email-verify,7be0e051942c4d2f6dbed24dacc4f382a8c8e116,2023-09-19,fix: assert error when using invalid base64 chars,1,0,
+zkemail_zk-email-verify,b5583100004b5e2df0bca86d494fe80bc86fcb1b,2023-08-26,feat: change pubkey hash to MIMC,1,0,
+zkemail_zk-email-verify,56a4aeea13d26ab0289bdb312235ad211dd1f813,2023-08-24,chore: update twitter circuits to use pubkey hash,1,1,date
+zkemail_zk-email-verify,04f9103bafa7d9458a8b635045ee39e8f291bfed,2023-08-24,chore: add test for dkim compression,1,1,dkim
+zkemail_zk-email-verify,edfdc1ecf669c715d0c89dee220378e317153679,2023-08-23,"feat: add pubkey hash output, rename modulus to pubkey",1,0,
+zkemail_zk-email-verify,43cce14d917745b10e41834ebd0021ddeca224cb,2023-08-11,chore: make sha output signal; update circuit pkg version,1,1,date;version
+zkemail_zk-email-verify,00f2ecb373a9398c83a9e398a07d9187bfbedc4c,2023-08-11,feat: ignore body_hash_idx when ignore_body_hash_check is true,1,0,
+zkemail_zk-email-verify,8baebf86ee14d420c795251197247c3bd320ebd5,2023-08-10,chore: fix bodyhash conditional block in circuit,1,0,
+zkemail_zk-email-verify,f0a0394871cd50535a841870a6d0f06b20657243,2023-07-25,release: update circuit version to 1.1.0,1,1,date;version
+zkemail_zk-email-verify,c656e031e3a6c3977fbcb699f07f5b46cce77649,2023-07-25,chore: add ignore_body_hash_check to EmailVErifier circuit,1,0,
+zkemail_zk-email-verify,c1b05a35cff3b48c0bac8f060ff94932198827ad,2023-07-19,chore: remove relative path for circom deps,9,0,
+zkemail_zk-email-verify,51cb18410cae26f173429edf065208ee1adb0165,2023-06-19,chore: add twitter-verifier-circuits package,2,0,
+zkemail_zk-email-verify,128711c1a75035df98114912f1389cd78ca8cd5c,2023-06-09,chore: update path in circuits,9,1,date
+zkemail_zk-email-verify,874b1cd6a5769a5140459467fa883fcb1c765a8d,2023-06-09,chore: add circuits package,19,0,
+zkemail_zk-email-verify,43fa58cb8b8780f48109b1d75f205f1dc8c4e2f4,2023-06-07,simplified,1,0,
+zkemail_zk-email-verify,090464ebd9161ed20a0428b2d378243a0b36b0c2,2023-06-05,make nullifier and relayer public,1,0,
+zkemail_zk-email-verify,a6e2db09537deb7843ea386656b67931e3d343c8,2023-06-05,"circuits didnt compile with mimc, fixed, and updated wallet logic abi",2,1,date
+zkemail_zk-email-verify,99367df947e30bd8ff9c78e217b83132ff559c0b,2023-05-24,"updated circuit to have an extra commitment signal, updated all solidity contracts so basic fns compile but are untested",1,1,date
+zkemail_zk-email-verify,10a840db7305d9cdcd1fa56aee88ec77db86a562,2023-05-21,fixed critical vuln breaking from regex because of ^,1,0,
+zkemail_zk-email-verify,c98b84cd0133b24ec9651000bebda3a776d5105f,2023-05-21,fixed sentinel ^ in subject regex,1,0,
+zkemail_zk-email-verify,7c9a69d7ed76d3b3d754819e0f5315affa5358be,2023-05-21,fixed regex state typos,4,0,
+zkemail_zk-email-verify,42af70e8b1c4bd7c2387387abbd513bb72d8f932,2023-05-19,added message id hashing to wallet circom,1,0,
+zkemail_zk-email-verify,6218c09e9a6a5d0777e9ea2a26dafd45d502b8a4,2023-05-14,added message id and anonymous addresses,5,0,
+zkemail_zk-email-verify,c487b5c95d5fb61dea4e85d3828afcfb4a17e91b,2023-04-25,refactor(twitter.circom): add minor syntax changes & fix style,1,0,
+zkemail_zk-email-verify,bbca8082939882309309a440aa6427b1873363b6,2023-04-14,added back deleted files,1,0,
+zkemail_zk-email-verify,55e289c5fa9e30cdadd8d51976dc2cc1ff23c165,2023-04-13,fixed twitter test and deploy,1,0,
+zkemail_zk-email-verify,d4c62f0f8ced2a34b8492dbeab060b4b6f9ff8e8,2023-04-09,fixed file renames,1,0,
+zkemail_zk-email-verify,974fa4ff96a55ec7d4be62f7f85061ceebb3071d,2023-04-06,cleaned twitter circom and added parameterization to upload script,1,0,
+zkemail_zk-email-verify,1f28986e9f4dcf3693d3a0f3f6459c08d4cadf2f,2023-04-06,added .env to dizkus scripts and seperated out circuit components,19,0,
+zkemail_zk-email-verify,54548e3c5eb780f708e2ef2918104ce0c0490730,2023-04-02,fixed generate inputs index finding,1,0,
+zkemail_zk-email-verify,d4db5fc5b532b4f08075f1396abf8e8316051e1b,2023-04-02,"added wallet parsing to generate input, edited readme with ubuntu builds for rapidsnark, added from regex",3,1,lds
+zkemail_zk-email-verify,2d6ff3492d70f1a2bf7ac2d49cda7dd294c70cd9,2023-04-01,"finished circuit, witness passes",2,0,
+zkemail_zk-email-verify,79f89a1ee8d4fac49b48c494811ec6bc2c4f0854,2023-04-01,changed input etc to be for wallet,1,0,
+zkemail_zk-email-verify,32ecb79e07c217c83a4ee519e21fa9f50f58a56c,2023-04-01,"added subject regex to email, untested",2,0,
+zkemail_zk-email-verify,abe4db861b23d33b8d208cfc35675627704c7a89,2023-04-01,added reveal,1,0,
+zkemail_zk-email-verify,fd6932a586301443ae540012f5652e45d0f4aac1,2023-04-01,wallet,1,0,
+zkemail_zk-email-verify,283d0f7ebe37bbbb90aac162c843dcc096e1ef82,2023-04-01,"added subject placeholder in circom, subject regex to lexical, error logging to lexical on bad parse",1,0,
+zkemail_zk-email-verify,bd41e9dc27163c5d40adaf4f2c4e939802f9cf96,2023-04-01,"rewrote email.circom to use anonymous syntax instead, making it way smaller",2,0,
+zkemail_zk-email-verify,5df6085f680b0707b44817837154353a6fa882e4,2023-03-31,"squashed more circom bugs, added inspect error, upgraded version so wasm is faster",15,1,spec;version
+zkemail_zk-email-verify,b91103a62e030fab15aec04e8c1de6a2907b71ae,2023-03-31,"factored out circuit packing and extraction code, sped up to n log n instead of n k",2,0,
+zkemail_zk-email-verify,516384fff26bfd4fc41eb6a56075226fbeeb1618,2023-03-31,wip2,1,0,
+zkemail_zk-email-verify,10e43f7054d97bbab8f3b3c77324add631413d9e,2023-03-31,add domain to zk email circuit,1,0,
+zkemail_zk-email-verify,c47199088b97d5f3740a293f224a29af63d97839,2023-03-31,wip,1,0,
+zkemail_zk-email-verify,76852091301c25f8f1bf220c66475796ebb487cb,2023-03-31,moved lexical into its own file and added broken helper fns to email circom,1,0,
+zkemail_zk-email-verify,9a19ecd5c46eb067555f80d44d2c72e2c9c85627,2023-03-21,"Revert ""add domain to zk email circuit""",1,0,
+zkemail_zk-email-verify,a4117736721d5a0b3f13fb8c5b3cd436fe50104b,2023-03-20,fixed regex output,1,0,
+zkemail_zk-email-verify,b1c3928d94d3255718340136d903d376e37fca74,2023-03-08,add domain to zk email circuit,1,0,
+zkemail_zk-email-verify,4fe460535a9f616447b069308ff91973ed602dbc,2023-02-28,comment the circom code more closely,1,0,
+zkemail_zk-email-verify,df013dd3a01c5e45f0dda5834a405e1ea24cfff2,2023-02-27,"add comments about precomputed sha, n, k to email.circom",1,0,
+zkemail_zk-email-verify,e38af629302d5e80c3175e6e7a5543f0afa2cfc6,2023-02-10,commiting files,2,0,
+zkemail_zk-email-verify,9d46bf7a9d78e3ec91e48c595ba6a197039d6f00,2023-02-02,fixed padding bug,1,1,padding
+zkemail_zk-email-verify,061788237fc035572a7cf5f0437f64d452151603,2022-12-02,"commented code, fixed reveal_packed being a public input",5,0,
+zkemail_zk-email-verify,1d5e5e16edc4441b74b33f9de016da1d964452d7,2022-12-01,removed more legacy rsa files,2,0,
+zkemail_zk-email-verify,9245904a60132aea0ec0acef0fe694fa83e62f6a,2022-10-13,Add twitter username reveal,1,0,
+zkemail_zk-email-verify,69fa179c89e357d63eceaf586ff8d022cc0fc2e4,2022-10-13,add partial sha stuff,6,0,
+zkemail_zk-email-verify,80077db9d840bbc7172c2ed76c677338a9d97551,2022-10-13,added addresses,1,0,
+zkemail_zk-email-verify,13166c3bd7153466f13a95fad2491ab6a0e8a672,2022-10-12,fix bug in packing,1,0,
+zkemail_zk-email-verify,add38626ce88852d1dcc801069063a32c5919422,2022-10-12,Add basic twitter regex,2,0,
+zkemail_zk-email-verify,1c1635038973b5ec951b9f741429768facdd2952,2022-10-11,split body and header lengths and fix bug with quin selector,2,1,header;length;selector
+zkemail_zk-email-verify,ff666f03999ee825e18b43f27b675f6c0131f29e,2022-10-09,split num bytes between header and body,2,1,header
+zkemail_zk-email-verify,9d39ff4702941b57b205286521572b2842e78e1b,2022-10-09,Add body hash verification,5,0,
+zkemail_zk-email-verify,ff3ccb3b550c7baa121ab34d2ec980c56d50b408,2022-09-26,Add body hash checking,2,0,
+zkemail_zk-email-verify,39b593b068b07ddcaaa60d4df852a960b04f9bc2,2022-09-26,"using ts-node for running now, added js pack bytes code",2,0,
+zkemail_zk-email-verify,bd58c51b48bc6fbecfaf29b5f445c8ad3576d4ec,2022-09-25,"merged readmes, updated circom to correctly do 7packed bytes, solidity code compiles, uted readme to add soldiiidity deploy script",1,1,date
+zkemail_zk-email-verify,69ea58582734bbb90594ef5f58d770ffbab15270,2022-09-16,added Bytes2Packed and Packed2Bytes and edited email to have 7x less outputs,3,0,
+zkemail_zk-email-verify,edaca3188b13032b6d0d530caf3ab5a2fc1be9c9,2022-09-14,"added new sha circuit, no updated input yet",2,1,date
+zkemail_zk-email-verify,5dccee2944379650ca0126b2df96899c7ec848ac,2022-07-22,uploading new input email,1,0,
+zkemail_zk-email-verify,e213dc154ba8ab1637ca362b6380707acb663ca9,2022-07-22,Final circuit,2,0,
+zkemail_zk-email-verify,f08d2ab97dce4988aca7cf5e59c73af9d6361b6a,2022-07-22,started smart contract checker,1,0,
+zkemail_zk-email-verify,b67571927276040959a9bbf4a4619f3ce689884b,2022-07-22,Add reveal and check for both From and To fields,2,1,field
+zkemail_zk-email-verify,abd21210fd77454ddd2be0020b843119a6061ae3,2022-07-22,Add regex for from parsing,2,0,
+zkemail_zk-email-verify,461faf29d392ea779815b5034d702c3c5fb24129,2022-07-22,"added example files and small updates to frontend, finished compiling 512 circuit without regex",2,1,date
+zkemail_zk-email-verify,afd3e8f1a67ebb932de99a0284c83b1a23fdbfab,2022-07-22,generation files are at 512 and added compile-all,1,0,
+zkemail_zk-email-verify,3d0ed8a9c51e7c9d891a3032664f006337a00601,2022-07-22,email rsa circuit with sha works end to end without regex or masking with the inputs in the input folders,2,0,
+zkemail_zk-email-verify,7a24f84c4201ccb894d76e84ab4771e061e5050c,2022-07-22,"sha256 works on a test with different length, but rsa + sha fails; pushing code",5,1,length
+zkemail_zk-email-verify,814ef2eabb5809c110d85c2dd2a9712e092541c6,2022-07-22,pushing email circuits,1,0,
+zkemail_zk-email-verify,549488debaac132695604919350d353e1da8e000,2022-07-22,"fixing sha slowly, untested",2,0,
+zkemail_zk-email-verify,29f4619ecb25ef5cba3e33a5f03678a0a4b57700,2022-07-22,"made sha work for any length input sha, untested, fixed compile script, also untested, fixed js serialization into padded generated input",3,1,length
+zkemail_zk-email-verify,721ea9add229c9f3c5d26335845f1acec8a9a2db,2022-07-21,added input length,2,1,length
+zkemail_zk-email-verify,f06e2b54bc0ce7cd911776300b8ac46c62297dd4,2022-07-21,fixed compile script,1,0,
+zkemail_zk-email-verify,75886cc0e971b4603d227a9451f73b6b290fb8e4,2022-07-21,Added hashing and sig verification,2,0,
+zkemail_zk-email-verify,0ee06d9aa4daa1428cac79582d9a09ba9f34ff25,2022-07-21,"first push, broken rsa input and added scripts",2,0,
+zkemail_zk-email-verify,39e45174433a6e251cf09054087f6fc12afca3e0,2022-03-30,Split and rebuild circuits,6,0,
+zkemail_zk-email-verify,1351d667395ade161524033c9479d65fdcd6eed8,2022-03-30,Update circuit,1,1,date
+zkemail_zk-email-verify,1301e5a297a66b1d4fd71f5be022023c3beead96,2022-03-29,finish renaming,1,0,
+zkemail_zk-email-verify,768108f9632228627579106be835a39a716aaeee,2022-03-29,rename things,1,0,
+zkemail_zk-email-verify,523994b4eca3d7adbd57bf832506a03b9042e677,2022-03-29,Fix bigint computation,2,0,
+zkemail_zk-email-verify,5bf69b67eb5f449ab7a4f4d4f25517f64a3f5c34,2022-03-29,Bigger better circuit,4,0,
+zkemail_zk-email-verify,9451648897f840b696f0c7ce46180950ba11444d,2022-03-29,wip,1,0,
+zkemail_zk-email-verify,f74917c9e0f56cb1c6b6513bcb236bb27fc90436,2022-03-28,circuits,2,0,
+zkemail_zk-email-verify,c48b4df1251bf249fc8885db9986e8052f738521,2022-03-28,updates for compiling,1,1,date
+zkemail_zk-email-verify,182f946eb18e36e35f5c46e809dab4ce4840a8c7,2022-03-28,Refactor,1,0,
+zkemail_zk-email-verify,0f04ea1e3cb1f47fcdc303f6122a43f1f8f9ca0a,2022-03-28,Compute padding in circuit,1,1,padding
+zkemail_zk-email-verify,c38938f8509103647688e17f0725782348cfc89e,2022-03-28,Add nullifier,1,0,
+zkemail_zk-email-verify,2f0c915be24a74f246375930c088ebb86021936b,2022-03-28,payload public input,1,0,
+zkemail_zk-email-verify,37fc2479fb6c29ea1da20440423e294d78415767,2022-03-28,poseidonk and merkle tree in js and circom,1,1,merkl
+zkemail_zk-email-verify,aeb33fe9ab95c98a0152e2779fea338b4e489a76,2022-03-28,Add padding check,1,1,padding
+google_longfellow-zk,d08f055594307a303fb8a4b099d7d58036e47eec,2026-11-28,Port zk_spec_test to standard C++ and re-enable in CMake,2,1,header;lds;mdoc;spec;standard
+google_longfellow-zk,1a06cf428c134cd9ec1995433f7917c1fad56fb3,2026-10-15,Remove the now-unused len variables at the decompress call sites,2,0,
+google_longfellow-zk,adc2b1dc53b867fb8d801278548703ad99ffda3a,2026-10-15,Certify local Ligero challenge bounds and clarify Longfellow's 115-bit theorem,2,1,claim;lds;v2
+google_longfellow-zk,635407ed5a0e59be3b44c5353f7358631d4a153d,2026-10-13,Free the verifier's decompressed circuit early,1,1,attribute;lds
+google_longfellow-zk,402d8116b3b6666a2c6598872393cebad5114f84,2026-10-13,"Reserve the circuit's actual size, not the bound",3,1,attribute;header
+google_longfellow-zk,a8c48b1c4a29d2d2c41d1dfacaaa200ff7327caf,2026-07-13,Project import generated by Copybara.,9,0,
+google_longfellow-zk,e9fec364755caebc800d0da3a7ba93d31016ba17,2026-05-28,Project import generated by Copybara.,6,0,
+google_longfellow-zk,777e4dad9da5f51c2031b00e9e3d876f75ffa27c,2026-04-14,Project import generated by Copybara.,1,0,
+google_longfellow-zk,24ac5d71281eb43e3f9f8b484eb87a87ed31e855,2026-04-13,Project import generated by Copybara.,3,0,
+google_longfellow-zk,0060f65fecdf039f60c19920a109028c3c3ab84f,2026-03-31,Project import generated by Copybara.,9,0,
+google_longfellow-zk,5642802177ab66feb25b612078da0ac897017d62,2026-02-27,Project import generated by Copybara.,40,0,
+google_longfellow-zk,5dad0ca653497685d855241a3d684c6261263e77,2026-02-05,Project import generated by Copybara.,1,0,
+google_longfellow-zk,ff3ca872e2c591fea9963921fed0e1c8a2585119,2026-01-13,Project import generated by Copybara.,2,0,
+google_longfellow-zk,d52c2f3766dec63cbe67340cdb0df0c126ccf7ce,2026-01-12,Project import generated by Copybara.,1,0,
+google_longfellow-zk,917a41266373a8ebb963803dbb0f165edc278da8,2026-01-12,Project import generated by Copybara.,1,0,
+google_longfellow-zk,0d92f80c064b049d6ce654bae4cb539f3e562311,2026-01-12,Project import generated by Copybara.,16,0,
+google_longfellow-zk,ac2a2f7c946c57217d6c3d35dde271082ec6061f,2025-11-10,Project import generated by Copybara.,14,0,
+google_longfellow-zk,619075d188b635c81e40fdd833db92be91468e2a,2025-10-27,Project import generated by Copybara.,4,0,
+google_longfellow-zk,719c6a68cad73d05ddcf3727bbeb34537d721266,2025-10-17,Project import generated by Copybara.,2,0,
+google_longfellow-zk,dfbda190652d20af1bc97a70a5cc51263c80b233,2025-10-17,Project import generated by Copybara.,9,0,
+google_longfellow-zk,ea3a4c0c597619ec88d2b4aafa27b16016a6f3b4,2025-10-16,remove dependencies from circuit_maker,1,0,
+google_longfellow-zk,6de3358c6d0a647d1650c9fe9919fcad0eda3713,2025-10-15,Project import generated by Copybara.,2,0,
+google_longfellow-zk,9c0717e6eb7463b9e8abe35660f26bbf03b249b5,2025-10-15,Project import generated by Copybara.,13,0,
+google_longfellow-zk,a17827ecf8563a15b87e93c2e07cc9e82fa09ae6,2025-08-25,Project import generated by Copybara.,22,0,
+google_longfellow-zk,2cb614684020cd5fa8753cfd1cafab1e61377aa9,2025-08-20,Project import generated by Copybara.,25,0,
+google_longfellow-zk,a5d8124c7bf16eb9aca0c9f7ff6cfeaeb5fa80b9,2025-07-28,Project import generated by Copybara.,30,0,
+google_longfellow-zk,1c5c826a748b4a2b8b13fe8202e706a70a90a664,2025-06-27,Project import generated by Copybara.,49,0,
+google_longfellow-zk,7bf9c5f0d897316b1cb713b7a4c933d2369150d9,2025-05-13,Project import generated by Copybara.,2,0,
+google_longfellow-zk,9defe97a0157c3353d3e610c586cda037420eded,2025-05-06,Project import generated by Copybara.,5,0,
+google_longfellow-zk,de515e0033371768b9bcf63aeca77888fff17838,2025-05-02,Project import generated by Copybara.,1,0,
+google_longfellow-zk,8037df5d125ae6e33865a276691118469b480c00,2025-04-30,Project import generated by Copybara.,28,0,

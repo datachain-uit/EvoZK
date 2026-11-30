@@ -1,0 +1,12 @@
+{
+ "n": 87,
+ "kappa_four_codes": 0.61,
+ "agreement_four_codes_pct": 79.3,
+ "kappa_format_change_vs_rest": 0.72,
+ "agreement_format_change_vs_rest_pct": 95.4,
+ "format_changes_first_coding": 8,
+ "format_changes_second_coding": 8,
+ "format_changes_both": 6,
+ "fixed_part_agreement_on_both": 6,
+ "disagreements": 18
+}

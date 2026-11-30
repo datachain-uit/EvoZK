@@ -1,0 +1,19 @@
+i,repo,sha,subject,code1,code2,fixed1,fixed2,url
+2,anon-aadhaar/anon-aadhaar,d12ce20b2efbe35c804df71d13dfe4478785eae3,add qr extractor,FMT,STM,fields,,https://github.com/anon-aadhaar/anon-aadhaar/commit/d12ce20b2efbe35c804df71d13dfe4478785eae3
+8,iden3/circuits,6e1cf4983f3c7c1329517d17ada60b0f6739edd9,Update idState circuit design & impl,STM,OTH,,,https://github.com/iden3/circuits/commit/6e1cf4983f3c7c1329517d17ada60b0f6739edd9
+19,iden3/circuits,6c6f23186cb9babbb2aa7e839d36ef77a6baddd3,IDEN-149 Add file for credentialAtomicQueryMTPWithRelay.circom circuit,STM,OTH,,,https://github.com/iden3/circuits/commit/6c6f23186cb9babbb2aa7e839d36ef77a6baddd3
+26,iden3/circuits,346c7e81653bf7ef37f16649a835ab8991cc1b3a,IDEN-263 Add IsOldStateGenesis check for stateTransition circuit,STM,OTH,,,https://github.com/iden3/circuits/commit/346c7e81653bf7ef37f16649a835ab8991cc1b3a
+28,iden3/circuits,0a9d15a51797943b5b507e32d25fc6f56cd6f2f2,IDEN-291 refactor getClaimSubjectOtherIden (#36),OTH,FMT,,layout,https://github.com/iden3/circuits/commit/0a9d15a51797943b5b507e32d25fc6f56cd6f2f2
+32,iden3/circuits,b1c41c69660b83d3dad2f381ef149e6cc144a317,"[WIP] add function for trasformation id+salt to new id, checksum added, type from original id add to new id",STM,OTH,,,https://github.com/iden3/circuits/commit/b1c41c69660b83d3dad2f381ef149e6cc144a317
+36,iden3/circuits,452db96f57004a269906246a6b723cf7c6572a84,Feature/off chain external auth (#49),FMT,STM,layout,,https://github.com/iden3/circuits/commit/452db96f57004a269906246a6b723cf7c6572a84
+39,iden3/circuits,121b5ca6b709555f0aa23716b1fb8fc32365d664,Add check for existence of auth claim in newUserState in stateTransition. Updated tests and test vector generator.,STM,OTH,,,https://github.com/iden3/circuits/commit/121b5ca6b709555f0aa23716b1fb8fc32365d664
+45,rarimo/passport-zk-circuits,be620c3394dd118e27743bdffd2f1d6f147c66d5,Updated birthday data location,OTH,FMT,,layout,https://github.com/rarimo/passport-zk-circuits/commit/be620c3394dd118e27743bdffd2f1d6f147c66d5
+46,rarimo/passport-zk-circuits,6ee1b9d2c34b7aa295dcada160702eb9a2204361,Add encoded date comparison,STM,OTH,,,https://github.com/rarimo/passport-zk-circuits/commit/6ee1b9d2c34b7aa295dcada160702eb9a2204361
+53,selfxyz/self,e31a9589a429cbbc3f43925966c5b19ac60fb875,update n and k,CRY,OTH,,,https://github.com/selfxyz/self/commit/e31a9589a429cbbc3f43925966c5b19ac60fb875
+59,selfxyz/self,fd1c288944b566b242eeb00b8df5667979793da6,apply rarimo padding,OTH,CRY,,,https://github.com/selfxyz/self/commit/fd1c288944b566b242eeb00b8df5667979793da6
+73,zkemail/zk-email-verify,acae1e36dc5594a51680de35fa97e408c5508417,feat: added CountSubstringOccurences template,STM,OTH,,,https://github.com/zkemail/zk-email-verify/commit/acae1e36dc5594a51680de35fa97e408c5508417
+75,zkpassport/circuits,93994af4095bc857f4f5812c52b47cfaa8256fb8,Multiple salts (#41),STM,OTH,,,https://github.com/zkpassport/circuits/commit/93994af4095bc857f4f5812c52b47cfaa8256fb8
+78,zkpassport/circuits,32b7ec24b631760024ff990a3bedb9387f32e205,feat: Use brillig to parse ASN.1 and determine tbs and signed_attr length (#85),CRY,OTH,,,https://github.com/zkpassport/circuits/commit/32b7ec24b631760024ff990a3bedb9387f32e205
+79,zkpassport/circuits,b16ffb3674f4b2b67a3506a7d2d1acab608ad8cc,feat: Custom epoch for birthdate circuit range dates (#87),STM,OTH,,,https://github.com/zkpassport/circuits/commit/b16ffb3674f4b2b67a3506a7d2d1acab608ad8cc
+82,zkpassport/circuits,db5a63cabd4f62540bad00f8af547acb81d61348,feat: Verify integrity token for FaceMatch on Android (#109),STM,CRY,,,https://github.com/zkpassport/circuits/commit/db5a63cabd4f62540bad00f8af547acb81d61348
+85,zkpassport/circuits,58bea37b4fc9039ddc6a509f08525ce3b075ecdf,feat: New certificate root format (#137),CRY,OTH,,,https://github.com/zkpassport/circuits/commit/58bea37b4fc9039ddc6a509f08525ce3b075ecdf
