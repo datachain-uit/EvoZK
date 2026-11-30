@@ -31,8 +31,8 @@ turns documents into records. The data folders keep the names of the experiments
 | `analysis/` | Analysis code of the mining study, the checks before commitment and the ceremony scale, as run | Sections 4 and 5 |
 | `app/` | EvoZK Explorer, a one-page application of the results, with its builders and inputs | SQ1 to SQ3 |
 
-`circuits/README.md`, `data/README.md` and `analysis/README.md` describe the files in detail. Every pre-specified
-protocol is published with the SHA-256 hash that was recorded before its data were collected.
+`circuits/README.md`, `data/README.md` and `analysis/README.md` describe the files in detail. The protocols of the mining study, the checks before
+commitment and their confirmation are published with the SHA-256 hashes recorded before their data were collected.
 
 ## EvoZK Explorer
 
