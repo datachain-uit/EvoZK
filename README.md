@@ -29,9 +29,34 @@ turns documents into records. The data folders keep the names of the experiments
 | `data/governance/` | Contributor time of published circuit-specific setup ceremonies, the scale of a regeneration's cost | SQ2, Section 5.2 |
 | `data/rq3_llm/` | Extraction outcomes of the deterministic and LLM adapters, checks before commitment and their pre-specified confirmation | SQ3, Section 5.3 |
 | `analysis/` | Analysis code of the mining study, the checks before commitment and the ceremony scale, as run | Sections 4 and 5 |
+| `app/` | EvoZK Explorer, a one-page application of the results, with its builders and inputs | SQ1 to SQ3 |
 
 `circuits/README.md`, `data/README.md` and `analysis/README.md` describe the files in detail. Every pre-specified
 protocol is published with the SHA-256 hash that was recorded before its data were collected.
+
+## EvoZK Explorer
+
+`app/index.html` is a one-page application of the results for the maintainer of a verifier. It runs in any browser,
+offline, and reads every value from the paper's generated results (see `app/README.md`).
+
+![The verifier's design, not the version label, decides what a release breaks](docs/screenshots/explorer-header.png)
+
+**Release map (SQ1).** Every release of a standard is a station on the line of each design. A filled station means
+that the release forces a new circuit, new keys and a new verifier for that design. A release whose version label
+misjudges a design is marked, and selecting it shows what changed.
+
+![Release map](docs/screenshots/explorer-releases.png)
+
+**Design planner (SQ2).** Choose a standard, a prover, the proof volume and the governance cost of each regeneration,
+such as the contributor time of a setup ceremony. The planner says which of the statement-field and merklized designs
+is cheaper, where the break-even lies and how much proving time the choice saves.
+
+![Design planner](docs/screenshots/explorer-planner.png)
+
+**Adapter risk (SQ3).** How often an accepted proof would certify a wrong value when a language model turns documents
+into records, and how many of these errors a second model's agreement removes before commitment.
+
+![Adapter risk](docs/screenshots/explorer-adapter.png)
 
 ## Requirements
 
@@ -40,5 +65,6 @@ The analyser and the planner are Python 3 packages; the lifecycle model also use
 
 ## License
 
-Code (`circuits/`, `evozk/`, `analysis/`): MIT, see `LICENSE`.
+Code (`circuits/`, `evozk/`, `analysis/`, `app/`): MIT, see `LICENSE`. The fonts in `app/fonts/` are under the SIL Open
+Font License 1.1.
 Data (`data/`): CC BY 4.0, see `LICENSE-DATA.md`.

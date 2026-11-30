@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EvoZK Explorer</title>
+<style>
+/* VOICE work: a maintainer's tool, dense and exact, like a newspaper graphics desk
+   IDEA a transit map: every verifier design is a line, every release of the standard a station it breaks at or passes
+   PICTURE the release map of the chosen standard, the decision map of the planner, the certified-wrong bars
+   COLOUR ice ground, deep ink, hot pink only where a version label misleads; design colours as in the paper's figures
+   TYPE Space Grotesk for titles and figures, Inter for text
+   LAYOUT top band with the finding; three tool bands, each picture full width with its controls above or beside it; stacked on phones */
+@font-face{font-family:"Space Grotesk";font-weight:500;font-display:swap;src:url(data:font/woff2;base64,__SG500__) format("woff2")}
+@font-face{font-family:"Space Grotesk";font-weight:700;font-display:swap;src:url(data:font/woff2;base64,__SG700__) format("woff2")}
+@font-face{font-family:"Inter";font-weight:400;font-display:swap;src:url(data:font/woff2;base64,__IN400__) format("woff2")}
+@font-face{font-family:"Inter";font-weight:600;font-display:swap;src:url(data:font/woff2;base64,__IN600__) format("woff2")}
+:root{color-scheme:light dark;--bg:light-dark(#dff1f7,#06222e);--panel:light-dark(#ffffff,#0b3040);--ink:light-dark(#06222e,#e4f4f9);--mute:light-dark(#3d5a66,#9fc3cf);--rule:light-dark(#b7d6e0,#1f4a5a);--pink:#ff2e7e;--sb:#4477AA;--tr:#3fb6d8;--ss:#AA3377;--px:#228833;--mr:#EE7733;--a1:#8a8a8a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.big{font-family:"Space Grotesk",Inter,sans-serif;letter-spacing:-.02em;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,4.6vw,52px);font-weight:700;text-wrap:balance}
+h2{font-size:clamp(26px,3vw,34px);font-weight:700;text-wrap:balance}
+p{margin:0}
+a{color:inherit}
+.band{padding:clamp(26px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.top{background:var(--ink);color:var(--bg)}
+.top .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:36px;align-items:center}
+.top p.lead{font-size:17px;margin-top:14px;max-width:62ch;opacity:.9}
+.top nav{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end}
+.hk{display:grid;gap:26px}
+.hkpis{display:grid;gap:14px}
+.hkpis div{display:grid;grid-template-columns:9.6rem minmax(0,1fr);gap:14px;align-items:baseline;border-top:1px solid color-mix(in srgb,var(--bg) 35%,transparent);padding-top:10px}
+.hkpis b{font:700 34px "Space Grotesk",sans-serif;white-space:nowrap}
+.hkpis span{font-size:15px;opacity:.85}
+.top nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1.5px solid color-mix(in srgb,var(--bg) 60%,transparent);border-radius:22px;text-decoration:none;font-weight:600}
+.top nav a:hover,.top nav a:focus-visible{background:var(--pink);border-color:var(--pink);color:#fff;outline:none}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;align-items:end;margin-bottom:18px}
+.head p{color:var(--mute);max-width:70ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:600 15px Inter,sans-serif;min-height:44px;padding:0 14px;border-radius:22px;border:1.5px solid var(--rule);background:var(--panel);color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+.panel{background:var(--panel);border:1px solid var(--rule);border-radius:14px;padding:18px}
+.scroll{overflow-x:auto}
+.map{display:block}
+.map text{font:13px Inter,sans-serif;fill:var(--ink)}
+.map .lab{font:600 13px Inter,sans-serif}
+.map .col{cursor:pointer}
+.map .col:hover rect.hit{fill:color-mix(in srgb,var(--pink) 8%,transparent)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;color:var(--mute);font-size:14px;margin-top:10px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.dot{width:12px;height:12px;border-radius:50%;display:inline-block}
+.detail{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:18px;margin-top:16px}
+.detail h3{font:700 22px "Space Grotesk",sans-serif;margin:0 0 6px}
+.facts{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 14px;font-size:15px}
+.facts dt{color:var(--mute)}.facts dd{margin:0}
+.verdict{font-size:15px;list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.verdict li{display:grid;grid-template-columns:14px minmax(0,1fr);gap:10px;align-items:baseline}
+.warn{color:var(--pink);font-weight:600}
+.tag{display:inline-block;font:600 13px Inter,sans-serif;padding:2px 9px;border-radius:10px;background:color-mix(in srgb,var(--ink) 10%,transparent)}
+.tag.bad{background:var(--pink);color:#fff}
+.planner{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:22px;align-items:start}
+.ctl{display:grid;gap:16px}
+.ctl label{display:block;font-weight:600;font-size:15px;margin-bottom:6px}
+select{font:16px Inter,sans-serif;width:100%;min-height:44px;padding:0 10px;border-radius:10px;border:1.5px solid var(--rule);background:var(--panel);color:var(--ink)}
+input[type=range]{width:100%;accent-color:var(--pink);height:32px}
+.val{font:600 15px Inter,sans-serif;white-space:nowrap}
+.result{display:grid;gap:12px}
+.big{font-size:clamp(30px,3.6vw,44px);font-weight:700}
+.sub{color:var(--mute);font-size:15px}
+.fig{position:relative;min-height:340px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.fig text{font:13px Inter,sans-serif;fill:var(--mute)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:12px}
+.kpi{border-top:3px solid var(--ink);padding-top:8px}
+.kpi b{display:block;font:700 28px "Space Grotesk",sans-serif;white-space:nowrap}
+.kpi span{color:var(--mute);font-size:14px}
+.adapter{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:22px;align-items:start}
+.bars{display:grid;gap:12px}
+.bar{display:grid;grid-template-columns:8.5em minmax(0,1fr) 3.6em;gap:4px 10px;align-items:center;font-size:14px}
+.bar .name{grid-row:span 2;font-weight:600}
+.track{height:14px;background:color-mix(in srgb,var(--ink) 7%,transparent);border-radius:7px;position:relative}
+.fill{height:100%;border-radius:7px}
+.margin{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--pink)}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.check{display:grid;gap:14px}
+.flow{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.flow .big{font-size:40px}
+.foot{font-size:14px;color:var(--mute)}
+@media(max-width:860px){.top .wrap,.planner,.adapter,.detail{grid-template-columns:minmax(0,1fr)}.top nav{justify-content:flex-start}}
+@media(max-width:600px){.bar{grid-template-columns:6.5em minmax(0,1fr) 3.4em}}
+@media(prefers-reduced-motion:no-preference){.fill{transition:width .4s ease}}
+</style>
+</head>
+<body>
+<header class="band top">
+ <div class="wrap">
+  <div>
+   <h1>The verifier's design, not the version label, decides what a release breaks</h1>
+   <p class="lead">EvoZK Explorer runs on the results of the paper: 22 releases of five data standards and a control, a proving campaign on four backends and an experiment with a language-model adapter.</p>
+  </div>
+  <div class="hk"><div class="hkpis" id="hkpis"></div><nav aria-label="Sections"><a href="#releases">Releases</a><a href="#planner">Design planner</a><a href="#adapter">Adapter risk</a></nav></div>
+ </div>
+</header>
+
+<section class="band" id="releases">
+ <div class="wrap">
+  <div class="head">
+   <div><h2 id="rel-title">Release map</h2><p id="rel-sub">Each line is a verifier design and each station a release. A filled station means the release forces a new circuit, keys and verifier for that design.</p></div>
+   <div class="chips" id="hist-chips" role="group" aria-label="Standard"></div>
+  </div>
+  <div class="panel">
+   <div class="scroll"><svg class="map" id="map" role="img" aria-label="Release map"></svg></div>
+   <div class="legend" id="legend"></div>
+   <div class="detail" id="detail"></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="planner" style="background:var(--panel)">
+ <div class="wrap">
+  <div class="head"><div><h2>Design planner</h2><p>Statement-field or merklized design, for your proof volume and the governance cost of each regeneration. The model and every input come from the paper's decision map.</p></div></div>
+  <div class="planner">
+   <div class="ctl panel">
+    <div><label for="p-hist">Standard, and how often its history regenerates the statement-field design</label><select id="p-hist"></select></div>
+    <div><label>Prover</label><div class="chips" id="p-back" role="group" aria-label="Prover"></div></div>
+    <div><label for="p-vol">Proofs over the history <span class="val" id="p-vol-v"></span></label><input type="range" id="p-vol" min="1" max="8" step="0.05" value="4.3"></div>
+    <div><label for="p-gov">Governance per regeneration <span class="val" id="p-gov-v"></span></label><input type="range" id="p-gov" min="0" max="7" step="1" value="3"></div>
+    <p class="sub">Regenerations are counted as the analyser counts them. Governance is priced in hours of proving, so contributor time of a setup ceremony adds directly.</p>
+   </div>
+   <div class="result">
+    <div><div class="big" id="p-verdict"></div><p class="sub" id="p-why"></p></div>
+    <div class="fig" id="p-fig"><svg id="p-svg" role="img" aria-label="Decision map"></svg></div>
+    <div class="kpis" id="p-kpis"></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="adapter">
+ <div class="wrap">
+  <div class="head">
+   <div><h2>Adapter risk</h2><p>When a language model turns documents into records, an accepted proof certifies whatever it extracted. Share of synthetic documents whose proof would certify a wrong value.</p></div>
+   <div class="chips" id="a-ctl" role="group" aria-label="Model and decoding"></div>
+  </div>
+  <div class="adapter">
+   <div class="panel"><div class="legend" style="margin:0 0 12px"><span><i class="dot" style="background:var(--px)"></i>statement-field design: a wrong statement field</span><span><i class="dot" style="background:var(--sb)"></i>whole-record designs: any wrong field</span><span><i class="dot" style="background:var(--pink);border-radius:1px;width:3px"></i>margin 5 %</span></div><div class="bars" id="a-bars"></div></div>
+   <div class="panel check" id="a-check"></div>
+  </div>
+ </div>
+</section>
+
+<footer class="band foot">
+ <div class="wrap">
+  <p>K. T. Vo and T.-A. Nguyen-Hoang, EvoZK: Design-Aware Change Impact Analysis for Unpatchable Zero-Knowledge Verifiers under Evolving Data Standards. Manuscript under review, 2026. Code and data: <a href="https://github.com/datachain-uit/EvoZK">github.com/datachain-uit/EvoZK</a>. Every value on this page is read from the paper's generated results. The planner applies the exploratory model of the paper's decision map and prices only one party's computing, so its volumes are lower bounds.</p>
+ </div>
+</footer>
+
+<script>
+{
+const D=__DATA__;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const NAME={A0_tight:"schema-bound",A0_pad_TR:"padded (tight-refit)",A0_pad_SS:"padded (structural-step)",PX:"statement-field",MR:"merklized",A1:"opaque commitment"};
+const COL={A0_tight:"var(--sb)",A0_pad_TR:"var(--tr)",A0_pad_SS:"var(--ss)",PX:"var(--px)",MR:"var(--mr)",A1:"var(--a1)"};
+const STEP={patch:"patch",minor:"minor",major:"major",variant:"variant","non-SemVer":"no SemVer"};
+const fmt=n=>n>=1e6?(n/1e6).toFixed(n>=1e7?0:1).replace(/\.0$/,"")+" M":n>=1e4?Math.round(n/1e3)+" k":Math.round(n).toLocaleString("en-US");
+const hours=s=>s>=86400?(s/86400).toFixed(s>=864000?0:1).replace(/\.0$/,"")+" d":s>=3600?(s/3600).toFixed(1).replace(/\.0$/,"")+" h":Math.round(s/60)+" min";
+const mis=r=>{const u=[],o=[];for(const d of D.designs){const g=r.regen[d];if((r.step==="patch"||r.step==="minor")&&g)u.push(d);if(r.step==="major"&&!g)o.push(d)}return{u,o}};
+let H="ukob",sel=null;
+const SHORT={open_badges:"Open Badges",fhir:"HL7 FHIR",ukob:"UK Open Banking",epcis:"GS1 EPCIS",xbrl:"xBRL-JSON",datacite:"DataCite (control)"};
+const and=a=>a.length<2?a.join(""):a.slice(0,-1).join(", ")+" and "+a[a.length-1];
+const chips=document.getElementById("hist-chips");
+chips.innerHTML=Object.entries(D.histories).map(([k,v])=>`<button class="chip" id="h-${k}" data-h="${k}" aria-pressed="false">${esc(SHORT[k])}</button>`).join("");
+chips.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;H=b.dataset.h;sel=null;drawMap()});
+document.getElementById("legend").innerHTML=D.designs.map(d=>`<span><i class="dot" style="background:${COL[d]}"></i>${NAME[d]}</span>`).join("")+`<span><i class="dot" style="border:2px solid var(--px)"></i>statement-field only under the strict reading</span><span><span class="tag bad">label</span>the label misjudges at least one design</span>`;
+function drawMap(){
+ for(const b of chips.children)b.setAttribute("aria-pressed",b.dataset.h===H);
+ const R=D.releases.filter(r=>r.h===H);
+ if(sel===null){const i=R.findIndex(r=>{const m=mis(r);return m.u.length||m.o.length});sel=i<0?0:i}
+ const s=document.getElementById("map"),left=172,colW=Math.max(78,Math.min(120,(document.querySelector("#releases .panel").clientWidth-40-left)/R.length)),top=70,rowH=34;
+ const W=left+colW*R.length+10,Hh=top+rowH*D.designs.length+8;
+ s.setAttribute("width",W);s.setAttribute("height",Hh);s.setAttribute("viewBox",`0 0 ${W} ${Hh}`);
+ let g="";
+ R.forEach((r,i)=>{const x=left+colW*(i+.5),m=mis(r),bad=m.u.length||m.o.length;
+  g+=`<g class="col" data-i="${i}"><rect class="hit" x="${x-colW/2}" y="0" width="${colW}" height="${Hh}" fill="${i===sel?"color-mix(in srgb,var(--pink) 12%,transparent)":"transparent"}"/>`;
+  g+=`<text x="${x}" y="18" text-anchor="middle" class="lab">${esc(r.to.length>11?r.to.slice(0,10)+"…":r.to)}</text>`;
+  g+=`<rect x="${x-34}" y="28" width="68" height="22" rx="11" fill="${bad?"var(--pink)":"color-mix(in srgb,var(--ink) 10%,transparent)"}"/><text x="${x}" y="43" text-anchor="middle" style="fill:${bad?"#fff":"var(--ink)"};font-weight:600">${STEP[r.step]||esc(r.step)}</text></g>`});
+ D.designs.forEach((d,j)=>{const y=top+rowH*(j+.5);
+  g+=`<text x="${left-14}" y="${y+4}" text-anchor="end">${NAME[d]}</text><line x1="${left}" x2="${W-10}" y1="${y}" y2="${y}" stroke="${COL[d]}" stroke-width="5" stroke-linecap="round"/>`;
+  R.forEach((r,i)=>{const x=left+colW*(i+.5);
+   if(r.regen[d])g+=`<circle cx="${x}" cy="${y}" r="10" fill="${COL[d]}" stroke="var(--panel)" stroke-width="3"/>`;
+   else if(d==="PX"&&r.px_strict)g+=`<circle cx="${x}" cy="${y}" r="8" fill="var(--panel)" stroke="${COL[d]}" stroke-width="3"/>`;
+   else g+=`<circle cx="${x}" cy="${y}" r="4" fill="var(--panel)" stroke="${COL[d]}" stroke-width="2"/>`})});
+ s.innerHTML=g;
+ s.querySelectorAll(".col").forEach(c=>c.addEventListener("click",()=>{sel=+c.dataset.i;drawMap()}));
+ const r=R[sel],m=mis(r),br=D.designs.filter(d=>r.regen[d]);
+ const sf=[r.st_add.length?`statement field added: ${r.st_add.join(", ")}`:"",r.st_rem.length?`statement field removed: ${r.st_rem.join(", ")}`:"",r.st_fmt.length?`statement field format changed: ${r.st_fmt.join(", ")}`:"",r.st_code.length?`code list extended: ${r.st_code.join(", ")}`:""].filter(Boolean);
+ const lines=[];
+ if(m.u.length)lines.push(`<li><i class="dot" style="background:var(--pink)"></i><span class="warn">Labelled ${STEP[r.step]}, yet it breaks the ${and(m.u.map(d=>NAME[d]))} design${m.u.length>1?"s":""}.</span></li>`);
+ if(m.o.length)lines.push(`<li><i class="dot" style="background:var(--pink)"></i><span class="warn">Labelled major, yet the ${and(m.o.map(d=>NAME[d]))} design${m.o.length>1?"s stay":" stays"} intact.</span></li>`);
+ D.designs.forEach(d=>lines.push(`<li><i class="dot" style="background:${COL[d]}"></i><span>${NAME[d]}: ${r.regen[d]?"<b>new circuit, keys and verifier</b>":"keeps its verifier"}</span></li>`));
+ document.getElementById("detail").innerHTML=`<div><h3>${esc(r.frm)} → ${esc(r.to)}</h3><dl class="facts"><dt>Label</dt><dd><span class="tag ${m.u.length||m.o.length?"bad":""}">${STEP[r.step]||esc(r.step)}</span></dd><dt>Encoded slots</dt><dd>${r.s_from} → ${r.s_to} (${r.ds>=0?"+":""}${r.ds})</dd><dt>Leaf paths</dt><dd>${r.added} added, ${r.removed} removed${r.retyped?", "+r.retyped+" retyped":""}</dd><dt>Statement fields</dt><dd>${sf.length?sf.map(esc).join("<br>"):"unchanged"}</dd><dt>Breaks</dt><dd>${br.length} of 6 designs</dd></dl></div><ul class="verdict">${lines.join("")}</ul>`;
+ document.getElementById("rel-title").textContent=`Release map: ${D.histories[H]}`;
+}
+const PH={open_badges:"Open Badges",ukob:"UK Open Banking",epcis:"GS1 EPCIS",fhir:"HL7 FHIR",xbrl:"xBRL-JSON"},GOV=[0,60,600,3600,28800,86400,604800,2592000],GOVL=["none","1 min","10 min","1 hour","8 hours","1 day","1 week","30 days"];
+let B="groth16";
+const ph=document.getElementById("p-hist");ph.innerHTML=Object.keys(D.planner.per_history).map(k=>`<option value="${k}">${PH[k]}, ${D.planner.per_history[k].R} regeneration${D.planner.per_history[k].R===1?"":"s"}</option>`).join("");
+const pb=document.getElementById("p-back");pb.innerHTML=[["groth16","Groth16, snarkjs"],["rapidsnark","Groth16, rapidsnark"]].map(([k,v])=>`<button class="chip" id="b-${k}" data-b="${k}" aria-pressed="false">${v}</button>`).join("");
+pb.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;B=b.dataset.b;plan()});
+const vol=document.getElementById("p-vol"),gov=document.getElementById("p-gov");
+[ph,vol,gov].forEach(el=>el.addEventListener("input",plan));
+const svg=document.getElementById("p-svg");let last=null;
+function plan(){
+ for(const b of pb.children)b.setAttribute("aria-pressed",b.dataset.b===B);
+ const h=D.planner.per_history[ph.value],dc=D.planner.dc_seconds[B],V=10**(+vol.value),G=GOV[+gov.value];
+ const vs=g=>h.v0[B]+h.R*g/dc,Vs=vs(G),px=V>=Vs,gain=Math.abs(dc*(V-Vs));
+ document.getElementById("p-vol-v").textContent=fmt(V);document.getElementById("p-gov-v").textContent=GOVL[+gov.value];
+ document.getElementById("p-verdict").innerHTML=px?`<span style="color:var(--px)">Statement-field design</span> is cheaper`:`<span style="color:var(--mr)">Merklized design</span> is cheaper`;
+ document.getElementById("p-why").textContent=h.R===0?`In ${PH[ph.value]} the statement-field design never regenerates, so it is cheaper from the first proof.`:`Break-even at ${fmt(Vs)} proofs. At ${fmt(V)} proofs the ${px?"statement-field":"merklized"} design saves about ${hours(gain)} of proving over the history.`;
+ last={h,dc,V,G,vs};drawPlan();
+ document.getElementById("p-kpis").innerHTML=[[`${D.planner.ratio_mr_px[B].toFixed(2)}×`,`merklized time per proof against statement-field, ${B==="groth16"?"snarkjs":"rapidsnark"}`],[`${fmt(h.v0[B])}`,"break-even proofs with no governance cost"],[`${D.planner.agree_pct[B].toFixed(1)} %`,"volumes where the paper's planner picks the cheapest design"]].map(([a,b])=>`<div class="kpi"><b>${a}</b><span>${b}</span></div>`).join("");
+}
+function drawPlan(){
+ if(!last)return;const {h,V,G,vs}=last,W=svg.clientWidth,Hh=svg.clientHeight,m={l:62,r:16,t:14,b:44},x0=1,x1=8,y0=Math.log10(60),y1=Math.log10(2592000);
+ const X=v=>m.l+(Math.log10(Math.max(v,10))-x0)/(x1-x0)*(W-m.l-m.r),Y=g=>Hh-m.b-(Math.log10(Math.max(g,60))-y0)/(y1-y0)*(Hh-m.t-m.b);
+ let pts=[],d="";for(let k=0;k<=60;k++){const g=10**(y0+(y1-y0)*k/60);pts.push([Math.min(X(vs(g)),W-m.r),Y(g)])}
+ d=`M${m.l},${Hh-m.b} `+pts.map(p=>`L${p[0].toFixed(1)},${p[1].toFixed(1)}`).join(" ")+` L${m.l},${m.t} Z`;
+ const dR=`M${W-m.r},${Hh-m.b} `+pts.map(p=>`L${p[0].toFixed(1)},${p[1].toFixed(1)}`).join(" ")+` L${W-m.r},${m.t} Z`;
+ let t=`<path d="${dR}" fill="color-mix(in srgb,var(--px) 22%,transparent)"/><path d="${d}" fill="color-mix(in srgb,var(--mr) 22%,transparent)"/>`;
+ if(h.R>0)t+=`<path d="M${pts.map(p=>p.join(",")).join(" L")}" fill="none" stroke="var(--ink)" stroke-width="2.5"/>`;
+ for(let e=1;e<=8;e++){const x=X(10**e);t+=`<line x1="${x}" x2="${x}" y1="${m.t}" y2="${Hh-m.b}" stroke="var(--rule)"/>`;if(W>520||e%2===0)t+=`<text x="${x}" y="${Hh-m.b+18}" text-anchor="middle">${["","10","100","1k","10k","100k","1M","10M","100M"][e]}</text>`}
+ [[60,"1 min"],[3600,"1 h"],[86400,"1 day"],[604800,"1 wk"]].forEach(([g,l])=>{const y=Y(g);t+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y}" y2="${y}" stroke="var(--rule)" stroke-dasharray="3 4"/><text x="${m.l-8}" y="${y+4}" text-anchor="end">${l}</text>`});
+ t+=`<text x="${(m.l+W-m.r)/2}" y="${Hh-8}" text-anchor="middle">proofs over the history</text>`;
+ t+=`<text x="${W-m.r-8}" y="${Hh-m.b-12}" text-anchor="end" style="fill:var(--px);font-weight:600">statement-field cheaper</text>`;
+ if(h.R>0)t+=`<text x="${m.l+10}" y="${m.t+20}" style="fill:var(--mr);font-weight:600">merklized cheaper</text>`;
+ t+=`<circle cx="${X(V)}" cy="${Y(G)}" r="9" fill="var(--pink)" stroke="var(--panel)" stroke-width="3"/>`;
+ svg.innerHTML=t;
+}
+const rp=new ResizeObserver(drawPlan);rp.observe(svg);
+let AM="primary",AC="constrained";
+const ac=document.getElementById("a-ctl");
+ac.innerHTML=[["m","primary","Primary model"],["m","secondary","Secondary model"],["c","constrained","Constrained decoding"],["c","unconstrained","Unconstrained"]].map(([k,v,l])=>`<button class="chip" id="a-${v}" data-k="${k}" data-v="${v}" aria-pressed="false">${l}</button>`).join("");
+ac.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;if(b.dataset.k==="m")AM=b.dataset.v;else AC=b.dataset.v;adapter()});
+function adapter(){
+ for(const b of ac.children)b.setAttribute("aria-pressed",b.dataset.v===AM||b.dataset.v===AC);
+ const C=D.adapter.cells.filter(c=>c.model===AM&&c.cond===AC),keys=[...new Set(C.map(c=>c.dom+"|"+c.ver))],mx=.7;
+ document.getElementById("a-bars").innerHTML=keys.map(k=>{const[dm,v]=k.split("|"),p=C.find(c=>c.dom===dm&&c.ver===v&&c.scope==="PX"),f=C.find(c=>c.dom===dm&&c.ver===v&&c.scope==="full");
+  const row=(c,col)=>`<div class="track"><div class="fill" style="width:${(c.p/mx*100).toFixed(1)}%;background:${col}"></div><div class="margin" style="left:${(.05/mx*100).toFixed(1)}%"></div></div><div class="num">${(c.p*100).toFixed(1)} %</div>`;
+  return `<div class="bar"><div class="name">${esc(D.adapter.domains[dm])} ${esc(v)}</div>${row(p,"var(--px)")}${row(f,"var(--sb)")}</div>`}).join("");
+ const k=D.adapter.check,r=k.registered,c=k.confirmation;
+ document.getElementById("a-check").innerHTML=`<h3 style="font:700 22px 'Space Grotesk',sans-serif;margin:0">A second model's agreement removes nearly all of them before commitment</h3><p class="sub">A record of the primary model is committed only if the secondary model extracts the same statement-field values. Constrained decoding.</p><div><p class="sub">Registered records</p><div class="flow"><span class="big" style="color:var(--pink)">${r.before}</span><span>→</span><span class="big" style="color:var(--px)">${r.after}</span><span class="sub">certified-wrong of ${r.n.toLocaleString("en-US")}, ${(r.routed/r.n*100).toFixed(1)} % sent to review</span></div></div><div><p class="sub">Fresh documents, pre-specified confirmation</p><div class="flow"><span class="big" style="color:var(--pink)">${c.before}</span><span>→</span><span class="big" style="color:var(--px)">${c.after}</span><span class="sub">certified-wrong of ${c.n.toLocaleString("en-US")}, ${(c.routed/c.n*100).toFixed(1)} % sent to review</span></div></div>`;
+}
+{const R=D.releases,P=R.filter(r=>r.step==="patch"),M=R.filter(r=>r.step==="major"),split=R.filter(r=>{const v=["A0_tight","PX","MR"].map(d=>r.regen[d]);return v.some(x=>x)&&v.some(x=>!x)}).length,c=D.adapter.check.confirmation;
+ document.getElementById("hkpis").innerHTML=[[`${split} / ${R.length}`,"releases break one of the schema-bound, statement-field and merklized designs and spare another"],[`${P.filter(r=>r.regen.A0_tight).length} / ${P.length}`,"patch releases break the schema-bound design"],[`${M.filter(r=>!r.regen.PX).length} / ${M.length}`,"major releases leave the statement-field design intact"],[`${c.before} → ${c.after}`,"certified-wrong extractions in fresh documents once a second model must agree"]].map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join("")}
+drawMap();plan();adapter();
+window.addEventListener("resize",()=>drawMap());
+}
+</script>
+</body>
+</html>
